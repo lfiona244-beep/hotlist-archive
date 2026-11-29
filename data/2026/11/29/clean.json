@@ -1,0 +1,192 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T17:51:15.011452+08:00",
+  "total_raw": 60,
+  "total_cleaned": 58,
+  "category_stats": {
+    "其他": 44,
+    "体育": 3,
+    "娱乐": 5,
+    "科技": 4,
+    "社会": 2
+  },
+  "hotspot": [
+    {
+      "title": "A股重要调整明起实施",
+      "platforms": [
+        "douyin",
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "国考多岗位无人报名",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "杨瀚森确诊左脚踝高位扭伤",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "火箭131:93大胜76人",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "高交会意向成交额超1750亿元",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "神舟二十三号返回在即救护队备勤",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "韩国主播直播时iPhone Duo爆屏漏液",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "曼联主场0:4不敌布伦特福德",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "国考公共科目笔试今天开考",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "权威数读观中国",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "湘超半决赛长沙vs永州",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "体育"
+    },
+    {
+      "title": "比玩捏捏更过瘾的是自己做捏捏",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "和伍六七一起守护小鸡岛",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "LVG第二阶段两连败",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "直20F首次公开亮相",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "王子异现身蔡徐坤香港演唱会",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "娱乐"
+    },
+    {
+      "title": "“氨糖”是治关节炎“神药”吗",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "ArcZip：更关心「下一步」的解压工具",
+    "「黑五」值得买：不容错过的数码硬件优惠",
+    "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
+    "本周看什么 | 最近值得一看的 8 部作品",
+    "「黑五」值得买：不容错过的 App 和服务优惠",
+    "派早报：1Password 确认内部系统遭入侵等",
+    "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
+    "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "我不仅用了屏障，还修改了Minecraft",
+      "author": "晓晨Momore",
+      "play": 1341732
+    },
+    {
+      "title": "deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
+      "author": "星落落_oi",
+      "play": 476637
+    },
+    {
+      "title": "饥饿站台",
+      "author": "Pepper_LBJ",
+      "play": 1200361
+    },
+    {
+      "title": "【独家】牧神记 第111集 神船",
+      "author": "哔哩哔哩国创",
+      "play": 864544
+    },
+    {
+      "title": "从航天城的高处来",
+      "author": "杨齐家_",
+      "play": 141035
+    },
+    {
+      "title": "【异环】这是开了！？直接给9999999骰子！！？？？",
+      "author": "卡特亚",
+      "play": 374096
+    },
+    {
+      "title": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」主题曲制作幕后专访：汉斯·季默｜“星空”与“工业”",
+      "author": "明日方舟终末地",
+      "play": 842390
+    },
+    {
+      "title": "“有些缘分命中注定”",
+      "author": "我爱吃派大星",
+      "play": 3301099
+    }
+  ],
+  "zhihu_daily": []
+}

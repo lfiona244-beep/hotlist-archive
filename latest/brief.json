@@ -1,7 +1,32 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T17:47:06.718729+08:00",
-  "weather": null,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T17:51:04.087259+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-11-29T17:45",
+    "current": {
+      "temperature": 20.6,
+      "feels_like": 20.5,
+      "humidity": 56,
+      "condition": "晴",
+      "weather_code": 0,
+      "wind_speed": 4.0,
+      "wind_direction": 87
+    },
+    "today": {
+      "temp_min": 14.1,
+      "temp_max": 24.2,
+      "precipitation_probability": 0,
+      "uv_index": 5.65,
+      "sunrise": "2026-11-29T06:49",
+      "sunset": "2026-11-29T17:40"
+    }
+  },
   "fuel": [
     {
       "name": "广东92#汽油",
@@ -20,77 +45,77 @@
       "price": "7.69"
     }
   ],
-  "fuel_changed": true,
-  "fuel_change_detail": "{'广东92#汽油': '8.39', '广东95#汽油': '9.09', '广东98#汽油': '11.09', '广东0#柴油': '8.06'} → {'广东92#汽油': '8.04', '广东95#汽油': '8.71', '广东98#汽油': '10.71', '广东0#柴油': '7.69'}",
+  "fuel_changed": false,
+  "fuel_change_detail": "",
   "news": [
+    "ArcZip：更关心「下一步」的解压工具",
     "「黑五」值得买：不容错过的数码硬件优惠",
     "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
     "本周看什么 | 最近值得一看的 8 部作品",
     "「黑五」值得买：不容错过的 App 和服务优惠",
     "派早报：1Password 确认内部系统遭入侵等",
     "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-    "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-    "我用AI做了一张两千年的中国历史地图"
+    "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "巴方官员同巴基斯坦航天员通话"
+      "title": "杨瀚森确诊左脚踝高位扭伤"
     },
     {
       "platform": "抖音",
-      "title": "U17国足将迎战塞尔维亚"
+      "title": "火箭131:93大胜76人"
     },
     {
       "platform": "抖音",
-      "title": "养老托育两头难有了国家级解法"
+      "title": "高交会意向成交额超1750亿元"
     },
     {
       "platform": "抖音",
-      "title": "马刺逆转湖人"
+      "title": "神舟二十三号返回在即救护队备勤"
     },
     {
       "platform": "抖音",
-      "title": "76人大胜步行者晋级淘汰赛"
+      "title": "曼联主场0:4不敌布伦特福德"
     },
     {
       "platform": "头条",
-      "title": "警方提级调查50人采摘蜜桔仅留10元"
+      "title": "A股重要调整明起实施"
     },
     {
       "platform": "头条",
-      "title": "丁肇中第九次回乡日照"
+      "title": "韩国主播直播时iPhone Duo爆屏漏液"
     },
     {
       "platform": "头条",
-      "title": "我国河湖面貌发生历史性改善"
+      "title": "权威数读观中国"
     },
     {
       "platform": "头条",
-      "title": "司机捡手机要100元辛苦费 乘客报警"
+      "title": "意大利总理怼泽连斯基：我受够了"
     },
     {
       "platform": "头条",
-      "title": "明史专家谈朱瞻基的历史功过"
+      "title": "日本前首相为日本侵略历史道歉"
     },
     {
       "platform": "百度",
-      "title": "从河长制看河长治"
+      "title": "匠心护非遗 文脉续新篇"
     }
   ],
   "today_in_history": [
     {
-      "year": "819",
-      "title": "唐朝文学家柳宗元逝世"
+      "year": "1427",
+      "title": "明朝第六代皇帝朱祁镇出生"
     },
     {
-      "year": "936",
-      "title": "石敬瑭被辽太宗册封为后晋皇帝"
+      "year": "1544",
+      "title": "朝鲜王朝第11代国王李怿去世"
     },
     {
-      "year": "1293",
-      "title": "元朝皇帝元泰定帝孛儿只斤·也孙铁木儿出生"
+      "year": "1835",
+      "title": "清穆宗同治帝的生母慈禧太后出生"
     }
   ]
 }
