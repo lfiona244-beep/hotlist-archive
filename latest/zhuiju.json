@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "total": 130,
-  "available": 77,
-  "available_rate": 59.2,
+  "available": 72,
+  "available_rate": 55.4,
   "categories": {
     "online_video": 52,
     "video_app": 5,
@@ -20,9 +20,9 @@
     "看看鸭",
     "搜TV啦",
     "白嫖者联盟",
+    "APP影院",
     "爱电影",
-    "Auete影视",
-    "电影人生"
+    "Auete影视"
   ],
   "restricted": [
     {
@@ -35,10 +35,6 @@
     },
     {
       "name": "蛋蛋魔法",
-      "status": "受限 HTTP 403"
-    },
-    {
-      "name": "APP影院",
       "status": "受限 HTTP 403"
     },
     {
@@ -64,6 +60,10 @@
     {
       "name": "Kodi",
       "status": "受限 HTTP 403"
+    },
+    {
+      "name": "BD影视聚合",
+      "status": "受限 HTTP 403"
     }
   ],
   "broken": [
@@ -76,11 +76,35 @@
       "status": "unreachable"
     },
     {
+      "name": "创享影视",
+      "status": "unreachable"
+    },
+    {
+      "name": "POMO",
+      "status": "unreachable"
+    },
+    {
+      "name": "追影",
+      "status": "unreachable"
+    },
+    {
       "name": "歪比巴卜",
       "status": "unreachable"
     },
     {
+      "name": "开心影院",
+      "status": "unreachable"
+    },
+    {
       "name": "可可影视",
+      "status": "unreachable"
+    },
+    {
+      "name": "创享影视",
+      "status": "unreachable"
+    },
+    {
+      "name": "影夕视频",
       "status": "unreachable"
     }
   ]
