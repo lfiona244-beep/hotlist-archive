@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T19:03:10.778151+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-11-30T19:00",
+    "current": {
+      "temperature": 21.8,
+      "feels_like": 24.3,
+      "humidity": 78,
+      "condition": "晴",
+      "weather_code": 0,
+      "wind_speed": 1.9,
+      "wind_direction": 331
+    },
+    "today": {
+      "temp_min": 16.8,
+      "temp_max": 24.8,
+      "precipitation_probability": 0,
+      "uv_index": 5.45,
+      "sunrise": "2026-11-30T06:50",
+      "sunset": "2026-11-30T17:40"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "8.04"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.71"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.71"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.69"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "派评 | 近期值得关注的 App",
+    "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
+    "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+    "思维导图：要自己「画」，不要「读」别人的",
+    "派早报：Anthropic 否认 Claude 故意破坏行为",
+    "ArcZip：更关心「下一步」的解压工具",
+    "「黑五」值得买：不容错过的数码硬件优惠",
+    "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "金正恩将访华"
+    },
+    {
+      "platform": "抖音",
+      "title": "中国男篮致歉"
+    },
+    {
+      "platform": "抖音",
+      "title": "同奏长三角一体化澎湃的时代交响"
+    },
+    {
+      "platform": "抖音",
+      "title": "神舟二十三号返回全记录"
+    },
+    {
+      "platform": "抖音",
+      "title": "巴基斯坦航天员顺利出舱"
+    },
+    {
+      "platform": "头条",
+      "title": "一元人民币上的贵州女子已66岁"
+    },
+    {
+      "platform": "头条",
+      "title": "外交部介绍金正恩访华安排"
+    },
+    {
+      "platform": "头条",
+      "title": "前10月交通运输经济运行总体平稳"
+    },
+    {
+      "platform": "头条",
+      "title": "华为昇腾芯片中国市场份额已超英伟达"
+    },
+    {
+      "platform": "头条",
+      "title": "女生捡14万戒指归还后陷酬谢纠纷"
+    },
+    {
+      "platform": "百度",
+      "title": "把法律交给人民 让法治深入人心"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1602",
+      "title": "日本战国女城主立花訚千代逝世"
+    },
+    {
+      "year": "1603",
+      "title": "英国物理学家威廉·吉尔伯特逝世"
+    },
+    {
+      "year": "1621",
+      "title": "奢安之乱发生"
+    }
+  ]
+}
