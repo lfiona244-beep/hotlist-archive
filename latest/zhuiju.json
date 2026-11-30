@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "total": 130,
-  "available": 72,
-  "available_rate": 55.4,
+  "available": 73,
+  "available_rate": 56.2,
   "categories": {
     "online_video": 52,
     "video_app": 5,
@@ -76,11 +76,11 @@
       "status": "unreachable"
     },
     {
-      "name": "创享影视",
+      "name": "VMA",
       "status": "unreachable"
     },
     {
-      "name": "POMO",
+      "name": "创享影视",
       "status": "unreachable"
     },
     {
@@ -101,10 +101,6 @@
     },
     {
       "name": "创享影视",
-      "status": "unreachable"
-    },
-    {
-      "name": "影夕视频",
       "status": "unreachable"
     }
   ]
