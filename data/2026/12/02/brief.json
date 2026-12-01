@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T02:37:04.068492+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-02T02:30",
+    "current": {
+      "temperature": 19.2,
+      "feels_like": 21.5,
+      "humidity": 92,
+      "condition": "晴",
+      "weather_code": 0,
+      "wind_speed": 3.7,
+      "wind_direction": 125
+    },
+    "today": {
+      "temp_min": 18.3,
+      "temp_max": 25.8,
+      "precipitation_probability": 0,
+      "uv_index": 5.2,
+      "sunrise": "2026-12-02T06:51",
+      "sunset": "2026-12-02T17:40"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "8.04"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.71"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.71"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.69"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+    "往返日本数次，这是我的东京购物地图",
+    "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
+    "派早报：英伟达扩大国家安全与出口管制合规措施等",
+    "派评 | 近期值得关注的 App",
+    "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
+    "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+    "思维导图：要自己「画」，不要「读」别人的"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "“中餐”申遗成功"
+    },
+    {
+      "platform": "抖音",
+      "title": "U17世界杯国少2:4塞尔维亚"
+    },
+    {
+      "platform": "抖音",
+      "title": "发展智能经济新形态新趋势"
+    },
+    {
+      "platform": "抖音",
+      "title": "2026旅行最快乐瞬间"
+    },
+    {
+      "platform": "抖音",
+      "title": "亚冠北京国安0:1拉查武里"
+    },
+    {
+      "platform": "头条",
+      "title": "中央决定任职 省委书记为何还要选举"
+    },
+    {
+      "platform": "头条",
+      "title": "日本被美国敲了一笔大竹杠"
+    },
+    {
+      "platform": "头条",
+      "title": "“中餐”申遗成功 带你解码中式生活"
+    },
+    {
+      "platform": "头条",
+      "title": "24岁女主播深夜遭人入室杀害"
+    },
+    {
+      "platform": "头条",
+      "title": "英伟达准备把整柜超算塞进火箭上天"
+    },
+    {
+      "platform": "百度",
+      "title": "习近平同金正恩会谈"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1135",
+      "title": "英国国王亨利一世逝世"
+    },
+    {
+      "year": "1716",
+      "title": "法国雕塑家法尔科内出生"
+    },
+    {
+      "year": "1792",
+      "title": "俄罗斯数学家尼古拉斯·伊万诺维奇·罗巴切夫斯基出生"
+    }
+  ]
+}

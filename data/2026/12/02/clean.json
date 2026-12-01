@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T02:37:15.048575+08:00",
+  "total_raw": 60,
+  "total_cleaned": 58,
+  "category_stats": {
+    "其他": 51,
+    "体育": 1,
+    "财经": 1,
+    "科技": 4,
+    "社会": 1
+  },
+  "hotspot": [
+    {
+      "title": "中央决定任职 省委书记为何还要选举",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "24岁女主播深夜遭人入室杀害",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "中央决定任职 省委书记为何还要选举",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "日本被美国敲了一笔大竹杠",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "“中餐”申遗成功 带你解码中式生活",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "24岁女主播深夜遭人入室杀害",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "英伟达准备把整柜超算塞进火箭上天",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "青年学生每年新发艾滋超3000例",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "金店老板：一天300单销量超级无敌好",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "于东来余承东聚餐",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "“中餐”申遗成功",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "9岁和16岁孩子相继患上肾衰竭",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "U17世界杯国少2:4塞尔维亚",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "体育"
+    },
+    {
+      "title": "发展智能经济新形态新趋势",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "2026旅行最快乐瞬间",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "亚冠北京国安0:1拉查武里",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "金正恩抵达北京",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+    "往返日本数次，这是我的东京购物地图",
+    "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
+    "派早报：英伟达扩大国家安全与出口管制合规措施等",
+    "派评 | 近期值得关注的 App",
+    "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
+    "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+    "思维导图：要自己「画」，不要「读」别人的"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "「小白」华为Mate X8体验：这屏幕太舒服了",
+      "author": "小白测评",
+      "play": 490122
+    },
+    {
+      "title": "⚡逆 天 擎 天 柱⚡",
+      "author": "瑄羽猫",
+      "play": 1313874
+    },
+    {
+      "title": "倘若我不用墨写字呢？",
+      "author": "千屿安-",
+      "play": 1266063
+    },
+    {
+      "title": "【纪录片】蓝色星球 第三季 05 幽暗深海",
+      "author": "哔哩哔哩纪录片",
+      "play": 523621
+    },
+    {
+      "title": "遗憾吗",
+      "author": "故人多难留",
+      "play": 1167483
+    },
+    {
+      "title": "当灭世灾异降临修仙世界，文明会如何发展？（1）",
+      "author": "末影大黑",
+      "play": 1433348
+    },
+    {
+      "title": "绝区零fes一小时集邮751人，现场一镜到底！！！",
+      "author": "六二二同学w",
+      "play": 79638
+    },
+    {
+      "title": "都是因为漫画，才让我遇见你啊",
+      "author": "画漫画的蒜头人",
+      "play": 754470
+    }
+  ],
+  "zhihu_daily": [
+    {
+      "title": "原子内部几乎全是虚空，为什么组成的物体却很实在？"
+    },
+    {
+      "title": "世界上有哪些吃绝户史学现象？"
+    },
+    {
+      "title": "为什么 LLM 仅预测下一词，就能「涌现」出高级能力？"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽"
+    }
+  ]
+}
