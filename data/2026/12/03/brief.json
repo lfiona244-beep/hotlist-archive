@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T07:52:24.399465+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-03T07:45",
+    "current": {
+      "temperature": 20.6,
+      "feels_like": 23.0,
+      "humidity": 88,
+      "condition": "多云",
+      "weather_code": 1,
+      "wind_speed": 4.4,
+      "wind_direction": 60
+    },
+    "today": {
+      "temp_min": 19.7,
+      "temp_max": 28.8,
+      "precipitation_probability": 0,
+      "uv_index": 5.3,
+      "sunrise": "2026-12-03T06:52",
+      "sunset": "2026-12-03T17:40"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "8.04"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.71"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.71"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.69"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+    "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+    "入门到精通：从今天开始成为感冒专家",
+    "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+    "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+    "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+    "往返日本数次，这是我的东京购物地图",
+    "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "东部战区就东海战备巡航发声"
+    },
+    {
+      "platform": "抖音",
+      "title": "为这口中国味道打call"
+    },
+    {
+      "platform": "抖音",
+      "title": "中国首次迈入极高人类发展水平"
+    },
+    {
+      "platform": "抖音",
+      "title": "4名中国人涉贩卖人口在菲被捕"
+    },
+    {
+      "platform": "抖音",
+      "title": "巴萨2:1马竞"
+    },
+    {
+      "platform": "头条",
+      "title": "DeepSeek交出国产芯片最需要的命脉"
+    },
+    {
+      "platform": "头条",
+      "title": "王兴兴：人已经打不过机器人了"
+    },
+    {
+      "platform": "头条",
+      "title": "文明交通 共启新程"
+    },
+    {
+      "platform": "头条",
+      "title": "黄仁勋现身英伟达GTC大会"
+    },
+    {
+      "platform": "头条",
+      "title": "男子中千万大奖瞒妻12年 法院判了"
+    },
+    {
+      "platform": "百度",
+      "title": "读懂中国关键要读懂中国共产党"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1859",
+      "title": "美国废奴运动的代表约翰·布朗逝世"
+    },
+    {
+      "year": "1869",
+      "title": "美国华盛顿州的港口城市西雅图市建立"
+    },
+    {
+      "year": "1899",
+      "title": "英国指挥家和大提琴演奏家约翰·巴比罗利出生"
+    }
+  ]
+}
