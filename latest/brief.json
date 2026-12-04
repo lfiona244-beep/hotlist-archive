@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T07:52:24.399465+08:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T10:51:21.483472+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,23 +8,23 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-03T07:45",
+    "fetched_at": "2026-12-04T10:45",
     "current": {
-      "temperature": 20.6,
-      "feels_like": 23.0,
-      "humidity": 88,
-      "condition": "多云",
-      "weather_code": 1,
-      "wind_speed": 4.4,
-      "wind_direction": 60
+      "temperature": 26.2,
+      "feels_like": 27.6,
+      "humidity": 60,
+      "condition": "阴",
+      "weather_code": 2,
+      "wind_speed": 9.8,
+      "wind_direction": 118
     },
     "today": {
-      "temp_min": 19.7,
-      "temp_max": 28.8,
-      "precipitation_probability": 0,
-      "uv_index": 5.3,
-      "sunrise": "2026-12-03T06:52",
-      "sunset": "2026-12-03T17:40"
+      "temp_min": 21.7,
+      "temp_max": 28.0,
+      "precipitation_probability": 18,
+      "uv_index": 5.35,
+      "sunrise": "2026-12-04T06:53",
+      "sunset": "2026-12-04T17:40"
     }
   },
   "fuel": [
@@ -48,74 +48,74 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "派早报：微信适配液态玻璃和 iPhone Duo 等",
+    "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+    "新玩意 257｜少数派的编辑们最近买了啥？",
+    "Oura Ring 5 体验：一枚替代不了手表的戒指",
     "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
     "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
     "入门到精通：从今天开始成为感冒专家",
-    "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
-    "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
-    "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-    "往返日本数次，这是我的东京购物地图",
-    "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA"
+    "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "东部战区就东海战备巡航发声"
+      "title": "张安达6:1赵心童"
     },
     {
       "platform": "抖音",
-      "title": "为这口中国味道打call"
+      "title": "见到真的乌鸦喝水了"
     },
     {
       "platform": "抖音",
-      "title": "中国首次迈入极高人类发展水平"
+      "title": "了不起的中餐正在被世界看见"
     },
     {
       "platform": "抖音",
-      "title": "4名中国人涉贩卖人口在菲被捕"
+      "title": "唐钱婷获短池世锦赛中国队首金"
     },
     {
       "platform": "抖音",
-      "title": "巴萨2:1马竞"
+      "title": "哈尔滨迎入冬以来首场大雪"
     },
     {
       "platform": "头条",
-      "title": "DeepSeek交出国产芯片最需要的命脉"
+      "title": "河南省委书记代省长先后调研胖东来"
     },
     {
       "platform": "头条",
-      "title": "王兴兴：人已经打不过机器人了"
+      "title": "金正恩结束访华 站车门前挥手作别"
     },
     {
       "platform": "头条",
-      "title": "文明交通 共启新程"
+      "title": "非遗万象 美美与共"
     },
     {
       "platform": "头条",
-      "title": "黄仁勋现身英伟达GTC大会"
+      "title": "张展硕破尘封14年世界纪录夺冠"
     },
     {
       "platform": "头条",
-      "title": "男子中千万大奖瞒妻12年 法院判了"
+      "title": "DeepSeek联手华为硬气"
     },
     {
       "platform": "百度",
-      "title": "读懂中国关键要读懂中国共产党"
+      "title": "总书记这些用典意蕴深远"
     }
   ],
   "today_in_history": [
     {
-      "year": "1859",
-      "title": "美国废奴运动的代表约翰·布朗逝世"
+      "year": "1892",
+      "title": "军事家刘伯承出生"
     },
     {
-      "year": "1869",
-      "title": "美国华盛顿州的港口城市西雅图市建立"
+      "year": "1894",
+      "title": "中国金融家宋子文出生"
     },
     {
-      "year": "1899",
-      "title": "英国指挥家和大提琴演奏家约翰·巴比罗利出生"
+      "year": "1895",
+      "title": "中国著名哲学家冯友兰出生"
     }
   ]
 }

@@ -1,42 +1,18 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T07:52:34.425806+08:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T10:51:30.803797+08:00",
   "total_raw": 60,
-  "total_cleaned": 56,
+  "total_cleaned": 59,
   "category_stats": {
-    "其他": 45,
-    "科技": 3,
-    "娱乐": 3,
-    "生活": 4,
-    "社会": 1
+    "其他": 48,
+    "体育": 2,
+    "科技": 7,
+    "社会": 1,
+    "娱乐": 1
   },
   "hotspot": [
     {
-      "title": "湖南省委原书记沈晓明被查",
-      "platforms": [
-        "douyin",
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "DeepSeek交出国产芯片最需要的命脉",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "科技"
-    },
-    {
-      "title": "“金沙江畔有人偷拆成昆铁路”不实",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "多所高校宣布调整外语学院",
+      "title": "河南省委书记代省长先后调研胖东来",
       "platforms": [
         "toutiao",
         "baidu"
@@ -46,71 +22,7 @@
   ],
   "top_trending": [
     {
-      "title": "DeepSeek交出国产芯片最需要的命脉",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "科技"
-    },
-    {
-      "title": "王兴兴：人已经打不过机器人了",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "科技"
-    },
-    {
-      "title": "文明交通 共启新程",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "社会"
-    },
-    {
-      "title": "黄仁勋现身英伟达GTC大会",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "男子中千万大奖瞒妻12年 法院判了",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "多地或出现罕见暴雨打雷天气",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "生活"
-    },
-    {
-      "title": "乌克兰首都基辅遭袭已致9死59伤",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "退役军人向妻子汇报申请回家",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "美股道指豪取七连涨",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "“金沙江畔有人偷拆成昆铁路”不实",
+      "title": "河南省委书记代省长先后调研胖东来",
       "platforms": [
         "toutiao",
         "baidu"
@@ -118,103 +30,166 @@
       "category": "其他"
     },
     {
-      "title": "王力宏称李靓蕾威胁结婚时拳打脚踢",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "娱乐"
-    },
-    {
-      "title": "东部战区就东海战备巡航发声",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "方程豹鲨鱼21.68万",
+      "title": "金正恩结束访华 站车门前挥手作别",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "为这口中国味道打call",
+      "title": "非遗万象 美美与共",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "张展硕破尘封14年世界纪录夺冠",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "DeepSeek联手华为硬气",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "华为第二代超薄手机开售",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "颜宁回应团队论文被质疑篡改数据",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "日民众上街喊话煽动仇华的议员辞职",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "张安达6:1赵心童",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "中国首次迈入极高人类发展水平",
+      "title": "游泳世界纪录为啥吹弹可破",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "体育"
+    },
+    {
+      "title": "见到真的乌鸦喝水了",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
+    },
+    {
+      "title": "了不起的中餐正在被世界看见",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "唐钱婷获短池世锦赛中国队首金",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "哈尔滨迎入冬以来首场大雪",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "阿什拉夫当选非洲最佳球员",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "体育"
     }
   ],
   "news": [
+    "派早报：微信适配液态玻璃和 iPhone Duo 等",
+    "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+    "新玩意 257｜少数派的编辑们最近买了啥？",
+    "Oura Ring 5 体验：一枚替代不了手表的戒指",
     "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
     "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
     "入门到精通：从今天开始成为感冒专家",
-    "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
-    "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
-    "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-    "往返日本数次，这是我的东京购物地图",
-    "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA"
+    "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "《我乘着风飞过来》素不相识的网友一人一句",
-      "author": "别叫我虚哥up",
-      "play": 928964
+      "title": "买瓜剧组的日常",
+      "author": "猫屎花生",
+      "play": 643956
     },
     {
-      "title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
-      "author": "需要一个亿",
-      "play": 1178635
+      "title": "异人之下游戏 | 联动PV | 中式异能宇宙",
+      "author": "异人之下游戏",
+      "play": 644017
     },
     {
-      "title": "【明日方舟】莫菲丝实战测评：实力为真神已至！至此明日方舟迎来了它最高的山，向下俯瞰众人吧，这是属于你的王朝！强烈推荐抽取！",
-      "author": "人好嘴甜凯尔希",
-      "play": 240716
+      "title": "《不完全燃烧》首曝PV | 原爆点",
+      "author": "不完全燃烧",
+      "play": 4765055
     },
     {
-      "title": "DMSO为什么总是除不掉?",
-      "author": "马橘英",
-      "play": 1042994
+      "title": "【纪录片】人生一串 第四季 05 往事回味",
+      "author": "哔哩哔哩纪录片",
+      "play": 877486
     },
     {
-      "title": "请出示证件！你面对的可能不是人类！",
-      "author": "与山0v0",
-      "play": 713814
+      "title": "【BLG】Viper·新的约定",
+      "author": "BLG电子竞技俱乐部",
+      "play": 1155648
     },
     {
-      "title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
-      "author": "超绝可爱无邪酱",
-      "play": 143871
+      "title": "挑战那些年我们拍过的写真，还记得当年这些风格吗？",
+      "author": "李如儒也是李蠕蠕",
+      "play": 691113
     },
     {
-      "title": "今天吃梵高的蛋炒饭~~",
-      "author": "MrSaucy",
-      "play": 1284205
+      "title": "即使只是感觉，也要义无反顾",
+      "author": "画漫画的蒜头人",
+      "play": 248568
     },
     {
-      "title": "大肥鱼适合做女朋友吗？（4）",
-      "author": "学姐圆",
-      "play": 418888
+      "title": "巴铁憋笑上天，印度酸到破防！论文化，我们不输出，只溢出【毒舌的南瓜】",
+      "author": "毒舌的南瓜",
+      "play": 819487
     }
   ],
   "zhihu_daily": [
     {
-      "title": "南极和北极都是极，为什么温度环境相差如此之大？"
+      "title": "为什么鱼类在水中高速游动身后却不会留下空泡尾迹，而潜艇和鱼雷却动静很大？对舰艇设计有怎样的借鉴？"
     },
     {
-      "title": "已知的耐高温物种有哪些？有没有能耐得住100度高温的生物？"
+      "title": "为什么电影从窄银幕进化成宽银幕，现在又以窄银幕的IMAX为尊？"
     },
     {
-      "title": "哪些经典的西餐菜品背后有鲜明的人文历史故事？"
+      "title": "哪个科的植物贡献了人类最多的食物？"
     },
     {
       "title": "瞎扯 · 如何正确地吐槽"
