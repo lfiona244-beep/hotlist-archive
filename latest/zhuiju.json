@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "total": 130,
   "available": 74,
   "available_rate": 56.9,
@@ -76,7 +76,7 @@
       "status": "unreachable"
     },
     {
-      "name": "VMA",
+      "name": "小马",
       "status": "unreachable"
     },
     {
