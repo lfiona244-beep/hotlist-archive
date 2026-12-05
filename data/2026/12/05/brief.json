@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T18:11:22.830695+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-05T18:00",
+    "current": {
+      "temperature": 25.7,
+      "feels_like": 29.3,
+      "humidity": 83,
+      "condition": "毛毛雨",
+      "weather_code": 51,
+      "wind_speed": 10.8,
+      "wind_direction": 147
+    },
+    "today": {
+      "temp_min": 22.2,
+      "temp_max": 28.4,
+      "precipitation_probability": 88,
+      "uv_index": 5.15,
+      "sunrise": "2026-12-05T06:53",
+      "sunset": "2026-12-05T17:41"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "8.04"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.71"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.71"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.69"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+    "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+    "本周看什么 | 最近值得一看的 9 部作品",
+    "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+    "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+    "派早报：微信适配液态玻璃和 iPhone Duo 等",
+    "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+    "新玩意 257｜少数派的编辑们最近买了啥？"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "隧道内起火应该怎么办"
+    },
+    {
+      "platform": "抖音",
+      "title": "沈海高速隧道起火事故被挂牌督办"
+    },
+    {
+      "platform": "抖音",
+      "title": "世界最快高铁列车完成设计定型"
+    },
+    {
+      "platform": "抖音",
+      "title": "看不出化了妆的伪素颜"
+    },
+    {
+      "platform": "抖音",
+      "title": "山西阳城特色火锅暖到心坎"
+    },
+    {
+      "platform": "头条",
+      "title": "国务院安委会挂牌督办26死隧道事故"
+    },
+    {
+      "platform": "头条",
+      "title": "南京博物院院长王奇志被免职"
+    },
+    {
+      "platform": "头条",
+      "title": "我国机械工业加速向“新”"
+    },
+    {
+      "platform": "头条",
+      "title": "华人厨师在纽约地铁被殴打身亡"
+    },
+    {
+      "platform": "头条",
+      "title": "C罗988球"
+    },
+    {
+      "platform": "百度",
+      "title": "“人民的苹果”映照为民初心"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1492",
+      "title": "欧洲航海家哥伦布率领船队首次在海地岛登陆"
+    },
+    {
+      "year": "1757",
+      "title": "普鲁士与奥匈帝国间的洛伊滕之战爆发"
+    },
+    {
+      "year": "1791",
+      "title": "维也纳古典乐派的代表人物莫扎特逝世"
+    }
+  ]
+}
