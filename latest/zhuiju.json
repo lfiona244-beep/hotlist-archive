@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "total": 130,
-  "available": 76,
-  "available_rate": 58.5,
+  "available": 74,
+  "available_rate": 56.9,
   "categories": {
     "online_video": 52,
     "video_app": 5,
@@ -19,10 +19,10 @@
     "好片严选",
     "看看鸭",
     "搜TV啦",
-    "白嫖者联盟",
+    "APP影院",
     "爱电影",
-    "爱壹帆",
-    "Auete影视"
+    "Auete影视",
+    "电影人生"
   ],
   "restricted": [
     {
@@ -38,7 +38,7 @@
       "status": "受限 HTTP 403"
     },
     {
-      "name": "APP影院",
+      "name": "爱壹帆",
       "status": "受限 HTTP 403"
     },
     {
@@ -68,11 +68,19 @@
   ],
   "broken": [
     {
+      "name": "白嫖者联盟",
+      "status": "unreachable"
+    },
+    {
       "name": "好好看",
       "status": "unreachable"
     },
     {
       "name": "字幕库",
+      "status": "unreachable"
+    },
+    {
+      "name": "创享影视",
       "status": "unreachable"
     },
     {
