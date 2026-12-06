@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T17:53:19.807767+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-06T17:45",
+    "current": {
+      "temperature": 26.9,
+      "feels_like": 28.9,
+      "humidity": 70,
+      "condition": "阴",
+      "weather_code": 2,
+      "wind_speed": 16.2,
+      "wind_direction": 172
+    },
+    "today": {
+      "temp_min": 23.2,
+      "temp_max": 30.2,
+      "precipitation_probability": 4,
+      "uv_index": 4.35,
+      "sunrise": "2026-12-06T06:54",
+      "sunset": "2026-12-06T17:41"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "8.04"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.71"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.71"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.69"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+    "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+    "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+    "本周看什么 | 最近值得一看的 9 部作品",
+    "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+    "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+    "派早报：微信适配液态玻璃和 iPhone Duo 等",
+    "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "吴宜泽成首位00后斯诺克世界第一"
+    },
+    {
+      "platform": "抖音",
+      "title": "大同古城落雪氛围感拉满"
+    },
+    {
+      "platform": "抖音",
+      "title": "文化中国行至味是中餐"
+    },
+    {
+      "platform": "抖音",
+      "title": "大声安利诸暨美食次坞打面"
+    },
+    {
+      "platform": "抖音",
+      "title": "北京下雪"
+    },
+    {
+      "platform": "头条",
+      "title": "男子毕业22年后偶遇老师被喊出名字"
+    },
+    {
+      "platform": "头条",
+      "title": "中纪委网站：沈晓明被查表明有腐必反"
+    },
+    {
+      "platform": "头条",
+      "title": "外媒关注中国航空航天技术进步"
+    },
+    {
+      "platform": "头条",
+      "title": "纽约万人游行为遇害华人厨师讨公道"
+    },
+    {
+      "platform": "头条",
+      "title": "万吨大驱183舰命名为珠海舰"
+    },
+    {
+      "platform": "百度",
+      "title": "新质生产力加速发展"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1863",
+      "title": "美国铝业大王查尔斯·马丁·霍尔出生"
+    },
+    {
+      "year": "1877",
+      "title": "《华盛顿邮报》开始出版"
+    },
+    {
+      "year": "1877",
+      "title": "发明大王爱迪生展出世界上第一台留声机"
+    }
+  ]
+}

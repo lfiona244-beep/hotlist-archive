@@ -1,208 +1,189 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T18:11:34.494398+08:00",
-  "total_raw": 60,
-  "total_cleaned": 58,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T17:53:37.981148+08:00",
+  "total_raw": 59,
+  "total_cleaned": 59,
   "category_stats": {
-    "其他": 45,
-    "社会": 7,
-    "动漫": 1,
-    "娱乐": 2,
+    "其他": 49,
+    "生活": 2,
     "体育": 2,
-    "科技": 1
+    "动漫": 1,
+    "科技": 1,
+    "社会": 4
   },
-  "hotspot": [
+  "hotspot": [],
+  "top_trending": [
     {
-      "title": "南京博物院院长王奇志被免职",
+      "title": "男子毕业22年后偶遇老师被喊出名字",
       "platforms": [
-        "toutiao",
-        "baidu"
+        "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "又一批沉睡17年的比特币地址被激活",
+      "title": "中纪委网站：沈晓明被查表明有腐必反",
       "platforms": [
-        "toutiao",
-        "baidu"
+        "toutiao"
       ],
       "category": "其他"
-    }
-  ],
-  "top_trending": [
+    },
     {
-      "title": "国务院安委会挂牌督办26死隧道事故",
+      "title": "纽约万人游行为遇害华人厨师讨公道",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "万吨大驱183舰命名为珠海舰",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "珠海发布致全体市民的倡议书",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "高铁一等座女乘客脱鞋翘脚上桌板",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "采访结束后孙颖莎顺走熊猫玩偶",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "四川舰即将加入海军战斗序列",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "北京下雪了",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "宁德市委书记：尽快查清事故直接原因",
       "platforms": [
         "toutiao"
       ],
       "category": "社会"
     },
     {
-      "title": "南京博物院院长王奇志被免职",
+      "title": "大连警方辟谣老人遭男子呵斥殴打",
       "platforms": [
-        "toutiao",
-        "baidu"
+        "toutiao"
       ],
-      "category": "其他"
+      "category": "社会"
     },
     {
-      "title": "我国机械工业加速向“新”",
+      "title": "故宫红墙白雪美如画",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "华人厨师在纽约地铁被殴打身亡",
+      "title": "陈妍希分享儿子走秀首秀",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "C罗988球",
+      "title": "张雪机车2027MXGP出征仪式举行",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "被困大巴乘客：当时听到两声巨响",
+      "title": "宝马被指铁了心保售价",
       "platforms": [
         "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "遭围殴致死华人厨师每天工作11小时",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "金乌战机首次亮相珠海国际航展中心",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "短袖配银杏 杭州热破58年纪录",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "广西甘蔗丰收现场有多壮观",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "南昌某地起火致3名消防员牺牲？假",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "郑丽文喊话2028年只许成功",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "又一批沉睡17年的比特币地址被激活",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "人类为啥至今无法根治糖尿病",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "隧道内起火应该怎么办",
-      "platforms": [
-        "douyin"
       ],
       "category": "其他"
     }
   ],
   "news": [
+    "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
     "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
     "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
     "本周看什么 | 最近值得一看的 9 部作品",
     "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
     "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
     "派早报：微信适配液态玻璃和 iPhone Duo 等",
-    "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
-    "新玩意 257｜少数派的编辑们最近买了啥？"
+    "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "嵌 套 机 枪",
-      "author": "童话小责",
-      "play": 2062828
+      "title": "网络热传生物鉴定 第66期",
+      "author": "无穷小亮的科普日常",
+      "play": 250525
     },
     {
-      "title": "请回到你日常生活的城市，与他相见……【世界之外 | 此情久长】",
-      "author": "世界之外官方",
-      "play": 925193
+      "title": "告诉两个豆包对面是假豆包，看谁能最先拆穿对方",
+      "author": "王高兴A",
+      "play": 3196426
     },
     {
-      "title": "【GTA6播客】已婚人士觉得gta6是有优点的（下）",
-      "author": "STN工作室",
-      "play": 142865
+      "title": "【抢先版】别人政客忙着捞选票， 我刷民生顺便狂赚美金!!!",
+      "author": "星祈动漫",
+      "play": 1717144
     },
     {
-      "title": "【独家】《凡人修仙传之慕兰之战》第27集【总第203集】",
+      "title": "【独家】牧神记 第112集 陷阱",
       "author": "哔哩哔哩国创",
-      "play": 3123696
+      "play": 1411585
     },
     {
-      "title": "全网首发《雨爱》活司凤版⚡现代最燃vs史上最燃⚡【新宿决战完整版】",
-      "author": "BLUE屿蓝",
-      "play": 666118
+      "title": "当山东话说唱遇到山东炒鸡——《勾芡的炒鸡》【新世代音乐人】",
+      "author": "小思孩子啊",
+      "play": 644089
     },
     {
-      "title": "肥鱼，你校园跑怎么跑出第一宇宙速度的？【人和肥鱼07】【AI演绎小剧场】",
-      "author": "双叶吸咖喱",
-      "play": 1122885
+      "title": "白墙的反光有 20000 尼特，而最亮的屏幕只有……",
+      "author": "老奇好好奇",
+      "play": 304465
     },
     {
-      "title": "循环歌单|《钢铁意志の小曲》Call your name",
-      "author": "XFinds寻宝",
-      "play": 1528044
+      "title": "我去了趟琉球，怎么到处都是汉字啊？？",
+      "author": "有山先生",
+      "play": 1301440
     },
     {
-      "title": "【胀相无伤宿傩】看好了，这就是你们的大哥！【B站AI创造公开赛】",
-      "author": "超绝可爱无邪酱",
-      "play": 118850
+      "title": "《G T A : 上 海》",
+      "author": "册那队长",
+      "play": 2424555
     }
   ],
   "zhihu_daily": [
     {
-      "title": "猫真的比蛇反应快吗？"
+      "title": "自然界中为什么没有带咸味的可食用植物？"
     },
     {
-      "title": "如果红衣主教在闭门选教皇的过程中被团灭，那么新的教皇要怎么产生？"
+      "title": "山东威海发现加拿大飞来的干饭雪雁，威海不是号称雪窝子吗？为啥候鸟会选择在这过冬？"
     },
     {
-      "title": "人类有两个肺，为什么没有进化成一个肺一个鳃？"
+      "title": "古代没有各种科技与狠活，食物真的都是纯天然的吗？"
     },
     {
-      "title": "为什么波特曼的中庭式酒店建筑被淘汰了？"
+      "title": "海南省有哪些冷知识？"
     }
   ]
 }

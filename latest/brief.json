@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T18:11:22.830695+08:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T17:53:19.807767+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,23 +8,23 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-05T18:00",
+    "fetched_at": "2026-12-06T17:45",
     "current": {
-      "temperature": 25.7,
-      "feels_like": 29.3,
-      "humidity": 83,
-      "condition": "毛毛雨",
-      "weather_code": 51,
-      "wind_speed": 10.8,
-      "wind_direction": 147
+      "temperature": 26.9,
+      "feels_like": 28.9,
+      "humidity": 70,
+      "condition": "阴",
+      "weather_code": 2,
+      "wind_speed": 16.2,
+      "wind_direction": 172
     },
     "today": {
-      "temp_min": 22.2,
-      "temp_max": 28.4,
-      "precipitation_probability": 88,
-      "uv_index": 5.15,
-      "sunrise": "2026-12-05T06:53",
-      "sunset": "2026-12-05T17:41"
+      "temp_min": 23.2,
+      "temp_max": 30.2,
+      "precipitation_probability": 4,
+      "uv_index": 4.35,
+      "sunrise": "2026-12-06T06:54",
+      "sunset": "2026-12-06T17:41"
     }
   },
   "fuel": [
@@ -48,74 +48,74 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
     "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
     "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
     "本周看什么 | 最近值得一看的 9 部作品",
     "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
     "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
     "派早报：微信适配液态玻璃和 iPhone Duo 等",
-    "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
-    "新玩意 257｜少数派的编辑们最近买了啥？"
+    "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "隧道内起火应该怎么办"
+      "title": "吴宜泽成首位00后斯诺克世界第一"
     },
     {
       "platform": "抖音",
-      "title": "沈海高速隧道起火事故被挂牌督办"
+      "title": "大同古城落雪氛围感拉满"
     },
     {
       "platform": "抖音",
-      "title": "世界最快高铁列车完成设计定型"
+      "title": "文化中国行至味是中餐"
     },
     {
       "platform": "抖音",
-      "title": "看不出化了妆的伪素颜"
+      "title": "大声安利诸暨美食次坞打面"
     },
     {
       "platform": "抖音",
-      "title": "山西阳城特色火锅暖到心坎"
+      "title": "北京下雪"
     },
     {
       "platform": "头条",
-      "title": "国务院安委会挂牌督办26死隧道事故"
+      "title": "男子毕业22年后偶遇老师被喊出名字"
     },
     {
       "platform": "头条",
-      "title": "南京博物院院长王奇志被免职"
+      "title": "中纪委网站：沈晓明被查表明有腐必反"
     },
     {
       "platform": "头条",
-      "title": "我国机械工业加速向“新”"
+      "title": "外媒关注中国航空航天技术进步"
     },
     {
       "platform": "头条",
-      "title": "华人厨师在纽约地铁被殴打身亡"
+      "title": "纽约万人游行为遇害华人厨师讨公道"
     },
     {
       "platform": "头条",
-      "title": "C罗988球"
+      "title": "万吨大驱183舰命名为珠海舰"
     },
     {
       "platform": "百度",
-      "title": "“人民的苹果”映照为民初心"
+      "title": "新质生产力加速发展"
     }
   ],
   "today_in_history": [
     {
-      "year": "1492",
-      "title": "欧洲航海家哥伦布率领船队首次在海地岛登陆"
+      "year": "1863",
+      "title": "美国铝业大王查尔斯·马丁·霍尔出生"
     },
     {
-      "year": "1757",
-      "title": "普鲁士与奥匈帝国间的洛伊滕之战爆发"
+      "year": "1877",
+      "title": "《华盛顿邮报》开始出版"
     },
     {
-      "year": "1791",
-      "title": "维也纳古典乐派的代表人物莫扎特逝世"
+      "year": "1877",
+      "title": "发明大王爱迪生展出世界上第一台留声机"
     }
   ]
 }
