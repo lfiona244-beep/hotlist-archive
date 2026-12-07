@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T17:53:19.807767+08:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T18:58:23.964400+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,23 +8,23 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-06T17:45",
+    "fetched_at": "2026-12-07T18:45",
     "current": {
-      "temperature": 26.9,
-      "feels_like": 28.9,
-      "humidity": 70,
-      "condition": "阴",
-      "weather_code": 2,
-      "wind_speed": 16.2,
-      "wind_direction": 172
+      "temperature": 25.5,
+      "feels_like": 29.7,
+      "humidity": 90,
+      "condition": "毛毛雨",
+      "weather_code": 51,
+      "wind_speed": 11.6,
+      "wind_direction": 154
     },
     "today": {
-      "temp_min": 23.2,
-      "temp_max": 30.2,
-      "precipitation_probability": 4,
-      "uv_index": 4.35,
-      "sunrise": "2026-12-06T06:54",
-      "sunset": "2026-12-06T17:41"
+      "temp_min": 23.5,
+      "temp_max": 29.1,
+      "precipitation_probability": 96,
+      "uv_index": 3.6,
+      "sunrise": "2026-12-07T06:55",
+      "sunset": "2026-12-07T17:41"
     }
   },
   "fuel": [
@@ -48,74 +48,70 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "派评 | 近期值得关注的 App",
+    "工作多年后，还有必要再读一个硕士吗？",
+    "LaunchOS：原生的启动台，给念旧的你",
+    "派早报：特斯拉 FSD 在中国落地",
     "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
     "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
     "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
-    "本周看什么 | 最近值得一看的 9 部作品",
-    "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
-    "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
-    "派早报：微信适配液态玻璃和 iPhone Duo 等",
-    "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊"
+    "本周看什么 | 最近值得一看的 9 部作品"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "吴宜泽成首位00后斯诺克世界第一"
+      "title": "张国清兼任上海市委书记"
     },
     {
       "platform": "抖音",
-      "title": "大同古城落雪氛围感拉满"
+      "title": "第十六届中国航展"
     },
     {
       "platform": "抖音",
-      "title": "文化中国行至味是中餐"
+      "title": "中国服务业扩能提质"
     },
     {
       "platform": "抖音",
-      "title": "大声安利诸暨美食次坞打面"
+      "title": "今日大雪"
     },
     {
       "platform": "抖音",
-      "title": "北京下雪"
+      "title": "圣诞出片穿搭来了"
     },
     {
       "platform": "头条",
-      "title": "男子毕业22年后偶遇老师被喊出名字"
+      "title": "官方证实：梁杰财是中国公民"
     },
     {
       "platform": "头条",
-      "title": "中纪委网站：沈晓明被查表明有腐必反"
+      "title": "2026中国经济新数据"
     },
     {
       "platform": "头条",
-      "title": "外媒关注中国航空航天技术进步"
+      "title": "中央政治局：完善资本市场稳市机制"
     },
     {
       "platform": "头条",
-      "title": "纽约万人游行为遇害华人厨师讨公道"
-    },
-    {
-      "platform": "头条",
-      "title": "万吨大驱183舰命名为珠海舰"
+      "title": "解放军挎包挂“一定要解放台湾”徽章"
     },
     {
       "platform": "百度",
-      "title": "新质生产力加速发展"
+      "title": "习近平主持召开中共中央政治局会议"
     }
   ],
   "today_in_history": [
     {
-      "year": "1863",
-      "title": "美国铝业大王查尔斯·马丁·霍尔出生"
+      "year": "1889",
+      "title": "第一个充气轮胎受专利保护"
     },
     {
-      "year": "1877",
-      "title": "《华盛顿邮报》开始出版"
+      "year": "1896",
+      "title": "中国现代小说家、散文家郁达夫出生"
     },
     {
-      "year": "1877",
-      "title": "发明大王爱迪生展出世界上第一台留声机"
+      "year": "1902",
+      "title": "美国政治漫画家托马斯·纳斯特逝世"
     }
   ]
 }

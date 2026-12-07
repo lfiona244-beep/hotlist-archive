@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T18:58:38.648911+08:00",
+  "total_raw": 60,
+  "total_cleaned": 56,
+  "category_stats": {
+    "其他": 45,
+    "科技": 3,
+    "生活": 1,
+    "动漫": 1,
+    "游戏": 1,
+    "社会": 4,
+    "财经": 1
+  },
+  "hotspot": [
+    {
+      "title": "张国清兼任上海市委书记",
+      "platforms": [
+        "douyin",
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "国家数据集团发布严正声明",
+      "platforms": [
+        "douyin",
+        "baidu"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "中央政治局：完善资本市场稳市机制",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "官方证实：梁杰财是中国公民",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "2026中国经济新数据",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "中央政治局：完善资本市场稳市机制",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "解放军挎包挂“一定要解放台湾”徽章",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "江西烟花厂爆炸现场挖掘机被炸得漆黑",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "于东来发文自剖：35岁前心眼小爱计较",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "泽连斯基激怒美方",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "甲亢哥与卤鹅哥再见面激动相拥",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "邹市明为纽约遇袭身亡华人厨师发声",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "小猫穿羽绒服出门赏雪",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "张国清兼任上海市委书记",
+      "platforms": [
+        "douyin",
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "第十六届中国航展",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "中国服务业扩能提质",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "国家数据集团：网传文件印章系伪造",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "今日大雪",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "派评 | 近期值得关注的 App",
+    "工作多年后，还有必要再读一个硕士吗？",
+    "LaunchOS：原生的启动台，给念旧的你",
+    "派早报：特斯拉 FSD 在中国落地",
+    "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+    "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+    "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+    "本周看什么 | 最近值得一看的 9 部作品"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "是你 我才幸福 有你 才叫我们",
+      "author": "李默ovo",
+      "play": 1135749
+    },
+    {
+      "title": "二十年前的儿童饮料广告，背后竟然隐藏着....",
+      "author": "某幻君",
+      "play": 927354
+    },
+    {
+      "title": "卷！接着卷！",
+      "author": "十五的月亮廿九圆",
+      "play": 1360132
+    },
+    {
+      "title": "【纪录片】蓝色和声 01 蓝色",
+      "author": "哔哩哔哩纪录片",
+      "play": 1833642
+    },
+    {
+      "title": "全新剧情《分歧点》宣传片正式上线！",
+      "author": "网易第五人格手游",
+      "play": 559686
+    },
+    {
+      "title": "《无限速》首曝PV&实机演示 | 飞驰！极光坠落之前",
+      "author": "无限速官方",
+      "play": 1619115
+    },
+    {
+      "title": "【登陆少年】《ō、ó、ǒ、ò、o！》EP44 桌游大作战",
+      "author": "登陆少年组合",
+      "play": 157891
+    },
+    {
+      "title": "白墙的反光有 20000 尼特，而最亮的屏幕只有……",
+      "author": "老奇好好奇",
+      "play": 2519780
+    }
+  ],
+  "zhihu_daily": [
+    {
+      "title": "辣椒明朝时才传入中国，那么明朝之前的四川人湖南人吃什么？"
+    },
+    {
+      "title": "海昏侯墓有10余吨铜钱和海量黄金青铜玉器，为何能完整保存两千年未被盗掘？"
+    },
+    {
+      "title": "有什么玄学理论可以被数学解释？"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽"
+    }
+  ]
+}
