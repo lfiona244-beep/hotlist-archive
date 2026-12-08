@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T20:48:47.221391+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-08T20:45",
+    "current": {
+      "temperature": 23.5,
+      "feels_like": 28.5,
+      "humidity": 97,
+      "condition": "毛毛雨",
+      "weather_code": 53,
+      "wind_speed": 3.9,
+      "wind_direction": 114
+    },
+    "today": {
+      "temp_min": 22.8,
+      "temp_max": 28.5,
+      "precipitation_probability": 100,
+      "uv_index": 5.1,
+      "sunrise": "2026-12-08T06:55",
+      "sunset": "2026-12-08T17:41"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "8.04"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.71"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.71"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.69"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+    "我的 2026 年度好物",
+    "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+    "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+    "派评 | 近期值得关注的 App",
+    "工作多年后，还有必要再读一个硕士吗？",
+    "LaunchOS：原生的启动台，给念旧的你",
+    "派早报：特斯拉 FSD 在中国落地"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "欧冠巴萨vs曼城"
+    },
+    {
+      "platform": "抖音",
+      "title": "第十六届中国航展"
+    },
+    {
+      "platform": "抖音",
+      "title": "前11月货物贸易进出口增长20.8%"
+    },
+    {
+      "platform": "抖音",
+      "title": "推动中国经济航船破浪前行"
+    },
+    {
+      "platform": "抖音",
+      "title": "勇士120:119险胜鹈鹕"
+    },
+    {
+      "platform": "头条",
+      "title": "官方回应学生盛2碗米饭被批违纪"
+    },
+    {
+      "platform": "头条",
+      "title": "为什么说2027年日子会明显好起来"
+    },
+    {
+      "platform": "头条",
+      "title": "我国部署服务业发展促就业行动"
+    },
+    {
+      "platform": "头条",
+      "title": "谷爱凌声援遇害中国厨师"
+    },
+    {
+      "platform": "头条",
+      "title": "珠海原市长被开除党籍：使用假身份证"
+    },
+    {
+      "platform": "百度",
+      "title": "坚持和加强党对文艺工作的领导"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1765",
+      "title": "美国轧棉机的发明者伊莱·惠特尼出生"
+    },
+    {
+      "year": "1861",
+      "title": "法国早期电影艺术家梅里爱出生"
+    },
+    {
+      "year": "1900",
+      "title": "中国抗日名将孙立人出生"
+    }
+  ]
+}

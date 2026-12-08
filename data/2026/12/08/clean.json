@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T20:48:59.106457+08:00",
+  "total_raw": 60,
+  "total_cleaned": 58,
+  "category_stats": {
+    "其他": 43,
+    "社会": 6,
+    "体育": 3,
+    "财经": 2,
+    "生活": 1,
+    "科技": 3
+  },
+  "hotspot": [
+    {
+      "title": "珠海原市长被开除党籍：使用假身份证",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "警惕虚假天气信息、事故谣言",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "社会"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "官方回应学生盛2碗米饭被批违纪",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "为什么说2027年日子会明显好起来",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "我国部署服务业发展促就业行动",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "谷爱凌声援遇害中国厨师",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "珠海原市长被开除党籍：使用假身份证",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "“养了128个人”不是霸座的理由",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "黑人法官宽慰梁杰财案嫌犯引众怒",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "军迷看到“天山”发动机激动不已",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "女子列车上霸座自称养128个人",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "海军舰艇心愿墙写收复台湾祖国统一",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "今天大A为何这么提气",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "甲亢哥正对唱中文情歌 男子一脸尴尬",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "警惕虚假天气信息、事故谣言",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "欧冠巴萨vs曼城",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "体育"
+    },
+    {
+      "title": "第十六届中国航展",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+    "我的 2026 年度好物",
+    "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+    "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+    "派评 | 近期值得关注的 App",
+    "工作多年后，还有必要再读一个硕士吗？",
+    "LaunchOS：原生的启动台，给念旧的你",
+    "派早报：特斯拉 FSD 在中国落地"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "《无限大》游戏内容介绍",
+      "author": "无限大",
+      "play": 4822999
+    },
+    {
+      "title": "《归环》「再日谈测试」招募实机PV",
+      "author": "归环",
+      "play": 2614081
+    },
+    {
+      "title": "陈翔六点半：有人卖炒饭，有人在“炒饭”",
+      "author": "陈翔六点半",
+      "play": 2245635
+    },
+    {
+      "title": "【纪录片】蓝色星球 第三季 06 未来海洋",
+      "author": "哔哩哔哩纪录片",
+      "play": 486910
+    },
+    {
+      "title": "探境勃朗峰｜朱亚文林更新戴军消失的五天",
+      "author": "KOLONSPORT可隆",
+      "play": 703319
+    },
+    {
+      "title": "麻了英国想公投入欧",
+      "author": "燕三嘤嘤嘤",
+      "play": 992064
+    },
+    {
+      "title": "我的世界：bro小时候的审美be like",
+      "author": "Minecraft白熊",
+      "play": 929402
+    },
+    {
+      "title": "《阴阳师》刻世命CG丨命局无归（CV：小野友树）",
+      "author": "网易阴阳师手游",
+      "play": 995318
+    }
+  ],
+  "zhihu_daily": [
+    {
+      "title": "美国麻将推广者抹去所有中国元素，称有百年历史，改编是自然的文化演变，我们如何看待这种自然的文化演变？"
+    },
+    {
+      "title": "我国有哪些「反向入侵」到其他国家的本土物种？"
+    },
+    {
+      "title": "中国二三线城市寺庙里的僧侣靠什么维持生活？"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽"
+    }
+  ]
+}
