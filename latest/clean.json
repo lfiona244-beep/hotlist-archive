@@ -1,65 +1,38 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T20:48:59.106457+08:00",
-  "total_raw": 60,
-  "total_cleaned": 58,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T22:15:40.103234+08:00",
+  "total_raw": 58,
+  "total_cleaned": 56,
   "category_stats": {
-    "其他": 43,
-    "社会": 6,
+    "其他": 34,
     "体育": 3,
-    "财经": 2,
-    "生活": 1,
-    "科技": 3
+    "游戏": 1,
+    "科技": 7,
+    "生活": 2,
+    "社会": 7,
+    "娱乐": 2
   },
   "hotspot": [
     {
-      "title": "珠海原市长被开除党籍：使用假身份证",
+      "title": "“22亿巨贪”杨有林被执行死刑",
+      "platforms": [
+        "douyin",
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "中纪委连打三“虎”",
       "platforms": [
         "toutiao",
         "baidu"
       ],
       "category": "其他"
-    },
-    {
-      "title": "警惕虚假天气信息、事故谣言",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "社会"
     }
   ],
   "top_trending": [
     {
-      "title": "官方回应学生盛2碗米饭被批违纪",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "社会"
-    },
-    {
-      "title": "为什么说2027年日子会明显好起来",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "我国部署服务业发展促就业行动",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "谷爱凌声援遇害中国厨师",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "珠海原市长被开除党籍：使用假身份证",
+      "title": "中纪委连打三“虎”",
       "platforms": [
         "toutiao",
         "baidu"
@@ -67,68 +40,81 @@
       "category": "其他"
     },
     {
-      "title": "“养了128个人”不是霸座的理由",
+      "title": "纽约被捅77刀女工儿子不相信妈妈去世",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "黑人法官宽慰梁杰财案嫌犯引众怒",
+      "title": "科技向新 动能更新",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "纽约强奸犯假释期间刺死华人女工",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "军迷看到“天山”发动机激动不已",
+      "title": "顺丰回应货到付款事件",
       "platforms": [
         "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "女子列车上霸座自称养128个人",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "海军舰艇心愿墙写收复台湾祖国统一",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "今天大A为何这么提气",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "甲亢哥正对唱中文情歌 男子一脸尴尬",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "警惕虚假天气信息、事故谣言",
-      "platforms": [
-        "toutiao",
-        "baidu"
       ],
       "category": "社会"
     },
     {
-      "title": "欧冠巴萨vs曼城",
+      "title": "学生添多一碗饭违的是什么“纪”",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "媒体：对巨贪适用死刑击碎腐败侥幸",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "男子6年给生猪打肾上腺素获刑15年",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "莎头组合把对手打笑了",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "茶楼伤人案致9死警情通报系伪造",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "WTT香港总决赛今日开赛",
       "platforms": [
         "douyin"
       ],
       "category": "体育"
+    },
+    {
+      "title": "全红婵滑雪刹不住直冲过来被女子抱住",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
     },
     {
       "title": "第十六届中国航展",
@@ -136,73 +122,74 @@
         "douyin"
       ],
       "category": "其他"
+    },
+    {
+      "title": "建设统一大市场如何让百姓有感有得",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "拜仁3:5不敌布拉格斯拉维亚",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
     }
   ],
   "news": [
+    "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+    "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+    "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+    "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
     "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
     "我的 2026 年度好物",
     "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
-    "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
-    "派评 | 近期值得关注的 App",
-    "工作多年后，还有必要再读一个硕士吗？",
-    "LaunchOS：原生的启动台，给念旧的你",
-    "派早报：特斯拉 FSD 在中国落地"
+    "派早报：英国政府将于明年五月启动社交平台未成年人禁令等"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "《无限大》游戏内容介绍",
-      "author": "无限大",
-      "play": 4822999
+      "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+      "author": "岩罗Crv",
+      "play": 1054786
     },
     {
-      "title": "《归环》「再日谈测试」招募实机PV",
-      "author": "归环",
-      "play": 2614081
+      "title": "《异环》异能者群像丨造访格赫罗斯岛",
+      "author": "异环",
+      "play": 410776
     },
     {
-      "title": "陈翔六点半：有人卖炒饭，有人在“炒饭”",
-      "author": "陈翔六点半",
-      "play": 2245635
+      "title": "去了一趟杭州。",
+      "author": "影视飓风",
+      "play": 609693
     },
     {
-      "title": "【纪录片】蓝色星球 第三季 06 未来海洋",
-      "author": "哔哩哔哩纪录片",
-      "play": 486910
+      "title": "《原神》达妮卡角色PV——「冰锋海」",
+      "author": "原神",
+      "play": 1251080
     },
     {
-      "title": "探境勃朗峰｜朱亚文林更新戴军消失的五天",
-      "author": "KOLONSPORT可隆",
-      "play": 703319
+      "title": "《异环》1.6版本前瞻特别节目回顾",
+      "author": "异环",
+      "play": 276949
     },
     {
-      "title": "麻了英国想公投入欧",
-      "author": "燕三嘤嘤嘤",
-      "play": 992064
+      "title": "行吧",
+      "author": "俊俊和朗朗",
+      "play": 2909154
     },
     {
-      "title": "我的世界：bro小时候的审美be like",
-      "author": "Minecraft白熊",
-      "play": 929402
+      "title": "什么？宗门师兄师姐为守护小师妹，全国各地飞来开启最强形态",
+      "author": "良田田田",
+      "play": 1177964
     },
     {
-      "title": "《阴阳师》刻世命CG丨命局无归（CV：小野友树）",
-      "author": "网易阴阳师手游",
-      "play": 995318
+      "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
+      "author": "至冬zhidong",
+      "play": 1184152
     }
   ],
-  "zhihu_daily": [
-    {
-      "title": "美国麻将推广者抹去所有中国元素，称有百年历史，改编是自然的文化演变，我们如何看待这种自然的文化演变？"
-    },
-    {
-      "title": "我国有哪些「反向入侵」到其他国家的本土物种？"
-    },
-    {
-      "title": "中国二三线城市寺庙里的僧侣靠什么维持生活？"
-    },
-    {
-      "title": "瞎扯 · 如何正确地吐槽"
-    }
-  ]
+  "zhihu_daily": []
 }

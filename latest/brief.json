@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T20:48:47.221391+08:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T22:15:29.273033+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,23 +8,23 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-08T20:45",
+    "fetched_at": "2026-12-09T22:15",
     "current": {
-      "temperature": 23.5,
-      "feels_like": 28.5,
-      "humidity": 97,
-      "condition": "毛毛雨",
-      "weather_code": 53,
-      "wind_speed": 3.9,
-      "wind_direction": 114
+      "temperature": 16.8,
+      "feels_like": 15.0,
+      "humidity": 68,
+      "condition": "阴",
+      "weather_code": 3,
+      "wind_speed": 13.5,
+      "wind_direction": 13
     },
     "today": {
-      "temp_min": 22.8,
-      "temp_max": 28.5,
+      "temp_min": 15.6,
+      "temp_max": 24.3,
       "precipitation_probability": 100,
-      "uv_index": 5.1,
-      "sunrise": "2026-12-08T06:55",
-      "sunset": "2026-12-08T17:41"
+      "uv_index": 2.45,
+      "sunrise": "2026-12-09T06:56",
+      "sunset": "2026-12-09T17:41"
     }
   },
   "fuel": [
@@ -48,20 +48,20 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+    "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+    "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+    "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
     "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
     "我的 2026 年度好物",
     "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
-    "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
-    "派评 | 近期值得关注的 App",
-    "工作多年后，还有必要再读一个硕士吗？",
-    "LaunchOS：原生的启动台，给念旧的你",
-    "派早报：特斯拉 FSD 在中国落地"
+    "派早报：英国政府将于明年五月启动社交平台未成年人禁令等"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "欧冠巴萨vs曼城"
+      "title": "WTT香港总决赛今日开赛"
     },
     {
       "platform": "抖音",
@@ -69,53 +69,53 @@
     },
     {
       "platform": "抖音",
-      "title": "前11月货物贸易进出口增长20.8%"
+      "title": "建设统一大市场如何让百姓有感有得"
     },
     {
       "platform": "抖音",
-      "title": "推动中国经济航船破浪前行"
+      "title": "拜仁3:5不敌布拉格斯拉维亚"
     },
     {
       "platform": "抖音",
-      "title": "勇士120:119险胜鹈鹕"
+      "title": "异环1.6版本前瞻"
     },
     {
       "platform": "头条",
-      "title": "官方回应学生盛2碗米饭被批违纪"
+      "title": "中纪委连打三“虎”"
     },
     {
       "platform": "头条",
-      "title": "为什么说2027年日子会明显好起来"
+      "title": "纽约被捅77刀女工儿子不相信妈妈去世"
     },
     {
       "platform": "头条",
-      "title": "我国部署服务业发展促就业行动"
+      "title": "科技向新 动能更新"
     },
     {
       "platform": "头条",
-      "title": "谷爱凌声援遇害中国厨师"
+      "title": "“22亿巨贪”杨有林被执行死刑"
     },
     {
       "platform": "头条",
-      "title": "珠海原市长被开除党籍：使用假身份证"
+      "title": "纽约强奸犯假释期间刺死华人女工"
     },
     {
       "platform": "百度",
-      "title": "坚持和加强党对文艺工作的领导"
+      "title": "中央军委主席习近平签署命令"
     }
   ],
   "today_in_history": [
     {
-      "year": "1765",
-      "title": "美国轧棉机的发明者伊莱·惠特尼出生"
+      "year": "1608",
+      "title": "英国作家、诗人约翰·弥尔顿出生"
     },
     {
-      "year": "1861",
-      "title": "法国早期电影艺术家梅里爱出生"
+      "year": "1882",
+      "title": "中国清代数学家李善兰逝世"
     },
     {
       "year": "1900",
-      "title": "中国抗日名将孙立人出生"
+      "title": "英国科学史学家李约瑟出生"
     }
   ]
 }
