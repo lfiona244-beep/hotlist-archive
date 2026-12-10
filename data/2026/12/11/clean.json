@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:21:31.327704+08:00",
+  "total_raw": 59,
+  "total_cleaned": 55,
+  "category_stats": {
+    "社会": 4,
+    "生活": 2,
+    "其他": 40,
+    "财经": 4,
+    "游戏": 1,
+    "科技": 2,
+    "体育": 1,
+    "娱乐": 1
+  },
+  "hotspot": [
+    {
+      "title": "中央定调生育政策",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "纽约华人靠不好惹的穿搭默默自保",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "生活"
+    },
+    {
+      "title": "网传“家电国补告急”不实",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "中央经济工作会议再提降准降息",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "财经"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "适当提高退休人员基本养老金",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "俄遭大规模袭击8死78伤",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "开局之年新场景里看活力",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "中央定调生育政策",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "纽约华人靠不好惹的穿搭默默自保",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "生活"
+    },
+    {
+      "title": "夫妻结伴熬夜半年内双双确诊癌症",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "中央定调明年继续国补",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "发改委宣布油价本次不作调整",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "英伟达回应黄仁勋降薪",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "2026中国经济热词来了",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "巴克莱预测美联储明年3月再加息",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "普京披露俄罗斯援助伊朗内幕",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "大学英语四六级考前必看",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "大量印度民众排队申请赴华签证",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "用非遗好物接住新年好运",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "一日一技｜借 ESP8266 实现 NAS 远程开机",
+    "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+    "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+    "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+    "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+    "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+    "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+    "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "【萌黄一槽】旗木卡卡西·宇智波带土[神威连结]全技能爆料！神威空间接力选手上线！",
+      "author": "火影忍者手游情报君",
+      "play": 540205
+    },
+    {
+      "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+      "author": "原神",
+      "play": 2162220
+    },
+    {
+      "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+      "author": "岩罗Crv",
+      "play": 5700308
+    },
+    {
+      "title": "【纪录片】人生一串 第四季 06 相契相忘",
+      "author": "哔哩哔哩纪录片",
+      "play": 797822
+    },
+    {
+      "title": "一觉醒来，无限大的哥们变御姐了",
+      "author": "企鹅带带北极熊",
+      "play": 1021007
+    },
+    {
+      "title": "日月双轮弹指改，“扎啤”二字逐家寻",
+      "author": "绘梦的Aigc",
+      "play": 2784282
+    },
+    {
+      "title": "老戴《无限大》最新实机玩法初窥，能看到多少熟悉的影子？",
+      "author": "老戴在此",
+      "play": 677694
+    },
+    {
+      "title": "全网首发《心似烟火》活司凤版⚡全都是借口！司凤音乐就由我来终结⚡【乙骨忧太の小曲】",
+      "author": "BLUE屿蓝",
+      "play": 507743
+    }
+  ],
+  "zhihu_daily": [
+    {
+      "title": "有哪些美食是在传播过程中因为当地人「误解」了最初做法，反而创造出了更受欢迎的本土版本？"
+    },
+    {
+      "title": "俄罗斯沙皇的一天是怎样度过的？"
+    },
+    {
+      "title": "你有没有想过自己开发一个有趣的、实用的程序？"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽"
+    }
+  ]
+}

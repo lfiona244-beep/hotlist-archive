@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T22:15:29.273033+08:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:21:20.216785+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,23 +8,23 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-09T22:15",
+    "fetched_at": "2026-12-11T00:15",
     "current": {
-      "temperature": 16.8,
-      "feels_like": 15.0,
-      "humidity": 68,
+      "temperature": 15.6,
+      "feels_like": 14.1,
+      "humidity": 70,
       "condition": "阴",
       "weather_code": 3,
-      "wind_speed": 13.5,
-      "wind_direction": 13
+      "wind_speed": 10.0,
+      "wind_direction": 9
     },
     "today": {
-      "temp_min": 15.6,
-      "temp_max": 24.3,
-      "precipitation_probability": 100,
-      "uv_index": 2.45,
-      "sunrise": "2026-12-09T06:56",
-      "sunset": "2026-12-09T17:41"
+      "temp_min": 12.9,
+      "temp_max": 16.9,
+      "precipitation_probability": 87,
+      "uv_index": 0.85,
+      "sunrise": "2026-12-11T06:57",
+      "sunset": "2026-12-11T17:42"
     }
   },
   "fuel": [
@@ -48,74 +48,74 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "一日一技｜借 ESP8266 实现 NAS 远程开机",
+    "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+    "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
     "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
     "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
     "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
     "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-    "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
-    "我的 2026 年度好物",
-    "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
-    "派早报：英国政府将于明年五月启动社交平台未成年人禁令等"
+    "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "WTT香港总决赛今日开赛"
+      "title": "发改委宣布油价本次不作调整"
     },
     {
       "platform": "抖音",
-      "title": "第十六届中国航展"
+      "title": "英伟达回应黄仁勋降薪"
     },
     {
       "platform": "抖音",
-      "title": "建设统一大市场如何让百姓有感有得"
+      "title": "2026中国经济热词来了"
     },
     {
       "platform": "抖音",
-      "title": "拜仁3:5不敌布拉格斯拉维亚"
+      "title": "巴克莱预测美联储明年3月再加息"
     },
     {
       "platform": "抖音",
-      "title": "异环1.6版本前瞻"
+      "title": "日本高度关注四川舰即将入列"
     },
     {
       "platform": "头条",
-      "title": "中纪委连打三“虎”"
+      "title": "适当提高退休人员基本养老金"
     },
     {
       "platform": "头条",
-      "title": "纽约被捅77刀女工儿子不相信妈妈去世"
+      "title": "俄遭大规模袭击8死78伤"
     },
     {
       "platform": "头条",
-      "title": "科技向新 动能更新"
+      "title": "开局之年新场景里看活力"
     },
     {
       "platform": "头条",
-      "title": "“22亿巨贪”杨有林被执行死刑"
+      "title": "中央定调生育政策"
     },
     {
       "platform": "头条",
-      "title": "纽约强奸犯假释期间刺死华人女工"
+      "title": "纽约华人靠不好惹的穿搭默默自保"
     },
     {
       "platform": "百度",
-      "title": "中央军委主席习近平签署命令"
+      "title": "中央经济工作会议在北京举行"
     }
   ],
   "today_in_history": [
     {
-      "year": "1608",
-      "title": "英国作家、诗人约翰·弥尔顿出生"
+      "year": "1791",
+      "title": "德国建筑师弗里德里希·冯·格尔特纳出生"
     },
     {
-      "year": "1882",
-      "title": "中国清代数学家李善兰逝世"
+      "year": "1815",
+      "title": "计算机科学先驱阿达·洛芙莱斯出生"
     },
     {
-      "year": "1900",
-      "title": "英国科学史学家李约瑟出生"
+      "year": "1830",
+      "title": "美国女诗人艾米莉·狄金森出生"
     }
   ]
 }
