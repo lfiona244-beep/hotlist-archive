@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-10",
-  "total": 130,
-  "available": 71,
-  "available_rate": 54.6,
+  "date": "2026-12-12",
+  "total": 134,
+  "available": 76,
+  "available_rate": 56.7,
   "categories": {
-    "online_video": 52,
-    "video_app": 5,
+    "online_video": 54,
+    "video_app": 6,
     "subtitles": 4,
     "player": 8,
     "subscription": 5,
     "tvbox_config": 17,
     "magnet_search": 16,
     "cloud_search": 4,
-    "open_source": 19
+    "open_source": 20
   },
   "available_samples": [
     "多多影视",
@@ -20,9 +20,9 @@
     "看看鸭",
     "搜TV啦",
     "爱电影",
-    "爱壹帆",
     "Auete影视",
-    "电影人生"
+    "电影人生",
+    "奈菲影视"
   ],
   "restricted": [
     {
@@ -39,6 +39,10 @@
     },
     {
       "name": "APP影院",
+      "status": "受限 HTTP 403"
+    },
+    {
+      "name": "爱壹帆",
       "status": "受限 HTTP 403"
     },
     {
@@ -60,10 +64,6 @@
     {
       "name": "Kodi",
       "status": "受限 HTTP 403"
-    },
-    {
-      "name": "无名",
-      "status": "受限 HTTP 401"
     }
   ],
   "broken": [
@@ -77,10 +77,6 @@
     },
     {
       "name": "字幕库",
-      "status": "unreachable"
-    },
-    {
-      "name": "创享影视",
       "status": "unreachable"
     },
     {
@@ -101,10 +97,6 @@
     },
     {
       "name": "可可影视",
-      "status": "unreachable"
-    },
-    {
-      "name": "创享影视",
       "status": "unreachable"
     }
   ]
