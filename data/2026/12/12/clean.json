@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:38:28.904480+08:00",
+  "total_raw": 60,
+  "total_cleaned": 60,
+  "category_stats": {
+    "其他": 47,
+    "体育": 2,
+    "游戏": 1,
+    "财经": 4,
+    "社会": 3,
+    "娱乐": 2,
+    "科技": 1
+  },
+  "hotspot": [],
+  "top_trending": [
+    {
+      "title": "沙特1万亿美元对美投资承诺恐落空",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "湖北原省长王晓东被双开",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "“数”读中央经济工作会议",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "女子衣服被车门夹住遭高铁拖行",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "中方回应普京最新涉华表态",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "G20迈阿密峰会邀请名单的“门道”",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "纽约大批民众法院外声援梁杰财",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "女子收420万彩礼结婚不到一年离婚",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "娱乐"
+    },
+    {
+      "title": "邵永灵谈内塔尼亚胡下台后油价下跌",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "王晓东被双开 湖北省委表态",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "“乌鲁木齐停车费无上限”不实",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "王菲谢霆锋一起低调返京",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "习近平将赴美出席G20峰会",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "张萌吃鱼生感染肝吸虫",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "第十六届中国航展",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "本周看什么 | 最近值得一看的 11 部作品",
+    "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+    "AI 时代，孩子还需要培养阅读能力吗？",
+    "派早报：小米推出多款新品等",
+    "一日一技｜借 ESP8266 实现 NAS 远程开机",
+    "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+    "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+    "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "《崩坏：星穹铁道》无名底片PV：「终点站：第1场」",
+      "author": "崩坏星穹铁道",
+      "play": 2239185
+    },
+    {
+      "title": "【考前一晚速通四六级】蒙题技巧、抢分秘诀",
+      "author": "晓艳英语考研",
+      "play": 1212063
+    },
+    {
+      "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
+      "author": "疯狂AI阁",
+      "play": 4999499
+    },
+    {
+      "title": "尸潮将至｜《喋血复仇2》首曝PV",
+      "author": "喋血复仇2",
+      "play": 2742893
+    },
+    {
+      "title": "【独家】《镇魂街 第五季》第1集 王国行动【12月国创】",
+      "author": "哔哩哔哩国创",
+      "play": 2810948
+    },
+    {
+      "title": "这天气德爷跟贝爷来了也得喊爸爸",
+      "author": "刘教户外",
+      "play": 490676
+    },
+    {
+      "title": "【25分钟速通四六级】听读写译⚡️抢分焚决⚡️",
+      "author": "英语老师晓艳",
+      "play": 1224878
+    },
+    {
+      "title": "【逆水寒×洛天依】新歌首曝 |《跳出虚拟》：我想要站在你面前！",
+      "author": "网易逆水寒",
+      "play": 579632
+    }
+  ],
+  "zhihu_daily": [
+    {
+      "title": "为什么 12306 不买 https 证书？"
+    },
+    {
+      "title": "大连一公交雪天打滑，司机指挥全车人一起蹦让车往前出溜，为什么这样会有用？除了全车蹦迪还有其它好办法吗？"
+    },
+    {
+      "title": "有没有一种可能，现在的大语言模型已经发展得接近极限了？"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽"
+    }
+  ]
+}

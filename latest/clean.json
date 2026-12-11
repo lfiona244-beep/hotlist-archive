@@ -1,155 +1,119 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T00:21:31.327704+08:00",
-  "total_raw": 59,
-  "total_cleaned": 55,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:38:28.904480+08:00",
+  "total_raw": 60,
+  "total_cleaned": 60,
   "category_stats": {
-    "社会": 4,
-    "生活": 2,
-    "其他": 40,
-    "财经": 4,
+    "其他": 47,
+    "体育": 2,
     "游戏": 1,
-    "科技": 2,
-    "体育": 1,
-    "娱乐": 1
+    "财经": 4,
+    "社会": 3,
+    "娱乐": 2,
+    "科技": 1
   },
-  "hotspot": [
-    {
-      "title": "中央定调生育政策",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "社会"
-    },
-    {
-      "title": "纽约华人靠不好惹的穿搭默默自保",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "生活"
-    },
-    {
-      "title": "网传“家电国补告急”不实",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "中央经济工作会议再提降准降息",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "财经"
-    }
-  ],
+  "hotspot": [],
   "top_trending": [
     {
-      "title": "适当提高退休人员基本养老金",
+      "title": "沙特1万亿美元对美投资承诺恐落空",
       "platforms": [
         "toutiao"
-      ],
-      "category": "社会"
-    },
-    {
-      "title": "俄遭大规模袭击8死78伤",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "开局之年新场景里看活力",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "中央定调生育政策",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "社会"
-    },
-    {
-      "title": "纽约华人靠不好惹的穿搭默默自保",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "生活"
-    },
-    {
-      "title": "夫妻结伴熬夜半年内双双确诊癌症",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "中央定调明年继续国补",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "发改委宣布油价本次不作调整",
-      "platforms": [
-        "douyin"
       ],
       "category": "财经"
     },
     {
-      "title": "英伟达回应黄仁勋降薪",
+      "title": "湖北原省长王晓东被双开",
       "platforms": [
-        "douyin"
+        "toutiao"
       ],
-      "category": "社会"
+      "category": "其他"
     },
     {
-      "title": "2026中国经济热词来了",
+      "title": "“数”读中央经济工作会议",
       "platforms": [
-        "douyin"
+        "toutiao"
       ],
       "category": "财经"
     },
     {
-      "title": "巴克莱预测美联储明年3月再加息",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "普京披露俄罗斯援助伊朗内幕",
+      "title": "女子衣服被车门夹住遭高铁拖行",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "大学英语四六级考前必看",
+      "title": "中方回应普京最新涉华表态",
       "platforms": [
-        "douyin"
+        "toutiao"
       ],
-      "category": "其他"
+      "category": "社会"
     },
     {
-      "title": "大量印度民众排队申请赴华签证",
+      "title": "G20迈阿密峰会邀请名单的“门道”",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "用非遗好物接住新年好运",
+      "title": "纽约大批民众法院外声援梁杰财",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "女子收420万彩礼结婚不到一年离婚",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "娱乐"
+    },
+    {
+      "title": "邵永灵谈内塔尼亚胡下台后油价下跌",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "王晓东被双开 湖北省委表态",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "“乌鲁木齐停车费无上限”不实",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "王菲谢霆锋一起低调返京",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "习近平将赴美出席G20峰会",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "张萌吃鱼生感染肝吸虫",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "第十六届中国航展",
       "platforms": [
         "douyin"
       ],
@@ -157,67 +121,67 @@
     }
   ],
   "news": [
+    "本周看什么 | 最近值得一看的 11 部作品",
+    "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+    "AI 时代，孩子还需要培养阅读能力吗？",
+    "派早报：小米推出多款新品等",
     "一日一技｜借 ESP8266 实现 NAS 远程开机",
     "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
     "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
-    "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
-    "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-    "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
-    "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-    "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票"
+    "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "【萌黄一槽】旗木卡卡西·宇智波带土[神威连结]全技能爆料！神威空间接力选手上线！",
-      "author": "火影忍者手游情报君",
-      "play": 540205
+      "title": "《崩坏：星穹铁道》无名底片PV：「终点站：第1场」",
+      "author": "崩坏星穹铁道",
+      "play": 2239185
     },
     {
-      "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
-      "author": "原神",
-      "play": 2162220
+      "title": "【考前一晚速通四六级】蒙题技巧、抢分秘诀",
+      "author": "晓艳英语考研",
+      "play": 1212063
     },
     {
-      "title": "沈腾·斯内普在霍格沃茨的第一堂课",
-      "author": "岩罗Crv",
-      "play": 5700308
+      "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
+      "author": "疯狂AI阁",
+      "play": 4999499
     },
     {
-      "title": "【纪录片】人生一串 第四季 06 相契相忘",
-      "author": "哔哩哔哩纪录片",
-      "play": 797822
+      "title": "尸潮将至｜《喋血复仇2》首曝PV",
+      "author": "喋血复仇2",
+      "play": 2742893
     },
     {
-      "title": "一觉醒来，无限大的哥们变御姐了",
-      "author": "企鹅带带北极熊",
-      "play": 1021007
+      "title": "【独家】《镇魂街 第五季》第1集 王国行动【12月国创】",
+      "author": "哔哩哔哩国创",
+      "play": 2810948
     },
     {
-      "title": "日月双轮弹指改，“扎啤”二字逐家寻",
-      "author": "绘梦的Aigc",
-      "play": 2784282
+      "title": "这天气德爷跟贝爷来了也得喊爸爸",
+      "author": "刘教户外",
+      "play": 490676
     },
     {
-      "title": "老戴《无限大》最新实机玩法初窥，能看到多少熟悉的影子？",
-      "author": "老戴在此",
-      "play": 677694
+      "title": "【25分钟速通四六级】听读写译⚡️抢分焚决⚡️",
+      "author": "英语老师晓艳",
+      "play": 1224878
     },
     {
-      "title": "全网首发《心似烟火》活司凤版⚡全都是借口！司凤音乐就由我来终结⚡【乙骨忧太の小曲】",
-      "author": "BLUE屿蓝",
-      "play": 507743
+      "title": "【逆水寒×洛天依】新歌首曝 |《跳出虚拟》：我想要站在你面前！",
+      "author": "网易逆水寒",
+      "play": 579632
     }
   ],
   "zhihu_daily": [
     {
-      "title": "有哪些美食是在传播过程中因为当地人「误解」了最初做法，反而创造出了更受欢迎的本土版本？"
+      "title": "为什么 12306 不买 https 证书？"
     },
     {
-      "title": "俄罗斯沙皇的一天是怎样度过的？"
+      "title": "大连一公交雪天打滑，司机指挥全车人一起蹦让车往前出溜，为什么这样会有用？除了全车蹦迪还有其它好办法吗？"
     },
     {
-      "title": "你有没有想过自己开发一个有趣的、实用的程序？"
+      "title": "有没有一种可能，现在的大语言模型已经发展得接近极限了？"
     },
     {
       "title": "瞎扯 · 如何正确地吐槽"

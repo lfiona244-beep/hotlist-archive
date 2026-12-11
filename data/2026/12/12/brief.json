@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:38:16.614909+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-12T01:30",
+    "current": {
+      "temperature": 14.1,
+      "feels_like": 13.6,
+      "humidity": 85,
+      "condition": "晴",
+      "weather_code": 0,
+      "wind_speed": 6.5,
+      "wind_direction": 23
+    },
+    "today": {
+      "temp_min": 13.3,
+      "temp_max": 22.0,
+      "precipitation_probability": 51,
+      "uv_index": 4.7,
+      "sunrise": "2026-12-12T06:58",
+      "sunset": "2026-12-12T17:42"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "8.04"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.71"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.71"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.69"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "本周看什么 | 最近值得一看的 11 部作品",
+    "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+    "AI 时代，孩子还需要培养阅读能力吗？",
+    "派早报：小米推出多款新品等",
+    "一日一技｜借 ESP8266 实现 NAS 远程开机",
+    "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+    "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+    "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "习近平将赴美出席G20峰会"
+    },
+    {
+      "platform": "抖音",
+      "title": "第十六届中国航展"
+    },
+    {
+      "platform": "抖音",
+      "title": "金砖国家治国理政研讨会举办"
+    },
+    {
+      "platform": "抖音",
+      "title": "AG战胜VIT晋级决赛"
+    },
+    {
+      "platform": "抖音",
+      "title": "在阿勒泰这样玩雪才有意思"
+    },
+    {
+      "platform": "头条",
+      "title": "沙特1万亿美元对美投资承诺恐落空"
+    },
+    {
+      "platform": "头条",
+      "title": "湖北原省长王晓东被双开"
+    },
+    {
+      "platform": "头条",
+      "title": "“数”读中央经济工作会议"
+    },
+    {
+      "platform": "头条",
+      "title": "女子衣服被车门夹住遭高铁拖行"
+    },
+    {
+      "platform": "头条",
+      "title": "中方回应普京最新涉华表态"
+    },
+    {
+      "platform": "百度",
+      "title": "习近平主席为全球经济治理把脉开方"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1754",
+      "title": "清代小说家吴敬梓逝世"
+    },
+    {
+      "year": "1803",
+      "title": "法国作曲家艾克托尔·路易·柏辽兹出生"
+    },
+    {
+      "year": "1911",
+      "title": "“中国航天之父” 钱学森出生"
+    }
+  ]
+}

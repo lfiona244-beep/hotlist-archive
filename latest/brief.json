@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T00:21:20.216785+08:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:38:16.614909+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,23 +8,23 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-11T00:15",
+    "fetched_at": "2026-12-12T01:30",
     "current": {
-      "temperature": 15.6,
-      "feels_like": 14.1,
-      "humidity": 70,
-      "condition": "阴",
-      "weather_code": 3,
-      "wind_speed": 10.0,
-      "wind_direction": 9
+      "temperature": 14.1,
+      "feels_like": 13.6,
+      "humidity": 85,
+      "condition": "晴",
+      "weather_code": 0,
+      "wind_speed": 6.5,
+      "wind_direction": 23
     },
     "today": {
-      "temp_min": 12.9,
-      "temp_max": 16.9,
-      "precipitation_probability": 87,
-      "uv_index": 0.85,
-      "sunrise": "2026-12-11T06:57",
-      "sunset": "2026-12-11T17:42"
+      "temp_min": 13.3,
+      "temp_max": 22.0,
+      "precipitation_probability": 51,
+      "uv_index": 4.7,
+      "sunrise": "2026-12-12T06:58",
+      "sunset": "2026-12-12T17:42"
     }
   },
   "fuel": [
@@ -48,74 +48,74 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "本周看什么 | 最近值得一看的 11 部作品",
+    "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+    "AI 时代，孩子还需要培养阅读能力吗？",
+    "派早报：小米推出多款新品等",
     "一日一技｜借 ESP8266 实现 NAS 远程开机",
     "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
     "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
-    "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
-    "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-    "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
-    "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-    "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票"
+    "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "发改委宣布油价本次不作调整"
+      "title": "习近平将赴美出席G20峰会"
     },
     {
       "platform": "抖音",
-      "title": "英伟达回应黄仁勋降薪"
+      "title": "第十六届中国航展"
     },
     {
       "platform": "抖音",
-      "title": "2026中国经济热词来了"
+      "title": "金砖国家治国理政研讨会举办"
     },
     {
       "platform": "抖音",
-      "title": "巴克莱预测美联储明年3月再加息"
+      "title": "AG战胜VIT晋级决赛"
     },
     {
       "platform": "抖音",
-      "title": "日本高度关注四川舰即将入列"
+      "title": "在阿勒泰这样玩雪才有意思"
     },
     {
       "platform": "头条",
-      "title": "适当提高退休人员基本养老金"
+      "title": "沙特1万亿美元对美投资承诺恐落空"
     },
     {
       "platform": "头条",
-      "title": "俄遭大规模袭击8死78伤"
+      "title": "湖北原省长王晓东被双开"
     },
     {
       "platform": "头条",
-      "title": "开局之年新场景里看活力"
+      "title": "“数”读中央经济工作会议"
     },
     {
       "platform": "头条",
-      "title": "中央定调生育政策"
+      "title": "女子衣服被车门夹住遭高铁拖行"
     },
     {
       "platform": "头条",
-      "title": "纽约华人靠不好惹的穿搭默默自保"
+      "title": "中方回应普京最新涉华表态"
     },
     {
       "platform": "百度",
-      "title": "中央经济工作会议在北京举行"
+      "title": "习近平主席为全球经济治理把脉开方"
     }
   ],
   "today_in_history": [
     {
-      "year": "1791",
-      "title": "德国建筑师弗里德里希·冯·格尔特纳出生"
+      "year": "1754",
+      "title": "清代小说家吴敬梓逝世"
     },
     {
-      "year": "1815",
-      "title": "计算机科学先驱阿达·洛芙莱斯出生"
+      "year": "1803",
+      "title": "法国作曲家艾克托尔·路易·柏辽兹出生"
     },
     {
-      "year": "1830",
-      "title": "美国女诗人艾米莉·狄金森出生"
+      "year": "1911",
+      "title": "“中国航天之父” 钱学森出生"
     }
   ]
 }
