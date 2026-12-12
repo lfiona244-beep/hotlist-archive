@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:38:16.614909+08:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:29:28.182792+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,23 +8,23 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-12T01:30",
+    "fetched_at": "2026-12-13T00:15",
     "current": {
-      "temperature": 14.1,
-      "feels_like": 13.6,
-      "humidity": 85,
-      "condition": "晴",
-      "weather_code": 0,
-      "wind_speed": 6.5,
-      "wind_direction": 23
+      "temperature": 19.1,
+      "feels_like": 20.5,
+      "humidity": 89,
+      "condition": "毛毛雨",
+      "weather_code": 51,
+      "wind_speed": 7.6,
+      "wind_direction": 75
     },
     "today": {
-      "temp_min": 13.3,
-      "temp_max": 22.0,
-      "precipitation_probability": 51,
-      "uv_index": 4.7,
-      "sunrise": "2026-12-12T06:58",
-      "sunset": "2026-12-12T17:42"
+      "temp_min": 16.9,
+      "temp_max": 24.0,
+      "precipitation_probability": 100,
+      "uv_index": 1.9,
+      "sunrise": "2026-12-13T06:58",
+      "sunset": "2026-12-13T17:43"
     }
   },
   "fuel": [
@@ -48,74 +48,74 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "如何看待可穿戴设备给出的健康建议？",
+    "2026 全球主流 AI 大模型实测盘点",
     "本周看什么 | 最近值得一看的 11 部作品",
     "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
     "AI 时代，孩子还需要培养阅读能力吗？",
     "派早报：小米推出多款新品等",
     "一日一技｜借 ESP8266 实现 NAS 远程开机",
-    "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
-    "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
-    "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法"
+    "冬天也不用裹成球，这是你需要了解的冬季穿衣指南"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "习近平将赴美出席G20峰会"
+      "title": "六级作文"
     },
     {
       "platform": "抖音",
-      "title": "第十六届中国航展"
+      "title": "四级翻译"
     },
     {
       "platform": "抖音",
-      "title": "金砖国家治国理政研讨会举办"
+      "title": "中国为全球经济注入新动能"
     },
     {
       "platform": "抖音",
-      "title": "AG战胜VIT晋级决赛"
+      "title": "我的冬日雪景已上线"
     },
     {
       "platform": "抖音",
-      "title": "在阿勒泰这样玩雪才有意思"
+      "title": "六级听力"
     },
     {
       "platform": "头条",
-      "title": "沙特1万亿美元对美投资承诺恐落空"
+      "title": "塞尔维亚爆炸致14名中国公民留院治疗"
     },
     {
       "platform": "头条",
-      "title": "湖北原省长王晓东被双开"
+      "title": "重庆市委：坚决拥护党中央决定"
     },
     {
       "platform": "头条",
-      "title": "“数”读中央经济工作会议"
+      "title": "培育和激发内需潜力，我们有底气"
     },
     {
       "platform": "头条",
-      "title": "女子衣服被车门夹住遭高铁拖行"
+      "title": "中纪委回应一周打6虎"
     },
     {
       "platform": "头条",
-      "title": "中方回应普京最新涉华表态"
+      "title": "女副部卢小青被查"
     },
     {
       "platform": "百度",
-      "title": "习近平主席为全球经济治理把脉开方"
+      "title": "聚焦发展 “G20时间”的中国声音"
     }
   ],
   "today_in_history": [
     {
-      "year": "1754",
-      "title": "清代小说家吴敬梓逝世"
+      "year": "1642",
+      "title": "荷兰航海家亚伯·塔斯曼发现新西兰"
     },
     {
-      "year": "1803",
-      "title": "法国作曲家艾克托尔·路易·柏辽兹出生"
+      "year": "1821",
+      "title": "法国著名作家居斯塔夫·福楼拜出生"
     },
     {
-      "year": "1911",
-      "title": "“中国航天之父” 钱学森出生"
+      "year": "1863",
+      "title": "挪威印象派画家爱德华·蒙克出生"
     }
   ]
 }

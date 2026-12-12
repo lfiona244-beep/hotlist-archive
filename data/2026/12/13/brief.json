@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:29:28.182792+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-13T00:15",
+    "current": {
+      "temperature": 19.1,
+      "feels_like": 20.5,
+      "humidity": 89,
+      "condition": "毛毛雨",
+      "weather_code": 51,
+      "wind_speed": 7.6,
+      "wind_direction": 75
+    },
+    "today": {
+      "temp_min": 16.9,
+      "temp_max": 24.0,
+      "precipitation_probability": 100,
+      "uv_index": 1.9,
+      "sunrise": "2026-12-13T06:58",
+      "sunset": "2026-12-13T17:43"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "8.04"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.71"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.71"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.69"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "如何看待可穿戴设备给出的健康建议？",
+    "2026 全球主流 AI 大模型实测盘点",
+    "本周看什么 | 最近值得一看的 11 部作品",
+    "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+    "AI 时代，孩子还需要培养阅读能力吗？",
+    "派早报：小米推出多款新品等",
+    "一日一技｜借 ESP8266 实现 NAS 远程开机",
+    "冬天也不用裹成球，这是你需要了解的冬季穿衣指南"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "六级作文"
+    },
+    {
+      "platform": "抖音",
+      "title": "四级翻译"
+    },
+    {
+      "platform": "抖音",
+      "title": "中国为全球经济注入新动能"
+    },
+    {
+      "platform": "抖音",
+      "title": "我的冬日雪景已上线"
+    },
+    {
+      "platform": "抖音",
+      "title": "六级听力"
+    },
+    {
+      "platform": "头条",
+      "title": "塞尔维亚爆炸致14名中国公民留院治疗"
+    },
+    {
+      "platform": "头条",
+      "title": "重庆市委：坚决拥护党中央决定"
+    },
+    {
+      "platform": "头条",
+      "title": "培育和激发内需潜力，我们有底气"
+    },
+    {
+      "platform": "头条",
+      "title": "中纪委回应一周打6虎"
+    },
+    {
+      "platform": "头条",
+      "title": "女副部卢小青被查"
+    },
+    {
+      "platform": "百度",
+      "title": "聚焦发展 “G20时间”的中国声音"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1642",
+      "title": "荷兰航海家亚伯·塔斯曼发现新西兰"
+    },
+    {
+      "year": "1821",
+      "title": "法国著名作家居斯塔夫·福楼拜出生"
+    },
+    {
+      "year": "1863",
+      "title": "挪威印象派画家爱德华·蒙克出生"
+    }
+  ]
+}
