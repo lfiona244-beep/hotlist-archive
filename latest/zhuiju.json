@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
   "total": 134,
-  "available": 76,
-  "available_rate": 56.7,
+  "available": 72,
+  "available_rate": 53.7,
   "categories": {
     "online_video": 54,
     "video_app": 6,
@@ -77,6 +77,14 @@
     },
     {
       "name": "字幕库",
+      "status": "unreachable"
+    },
+    {
+      "name": "小马",
+      "status": "unreachable"
+    },
+    {
+      "name": "创享影视",
       "status": "unreachable"
     },
     {
