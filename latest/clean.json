@@ -1,191 +1,190 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T00:29:38.178751+08:00",
-  "total_raw": 60,
-  "total_cleaned": 60,
+  "generated_at": "2026-12-13T23:31:40.551259+08:00",
+  "total_raw": 59,
+  "total_cleaned": 59,
   "category_stats": {
-    "其他": 42,
-    "财经": 2,
+    "其他": 48,
+    "体育": 5,
     "游戏": 1,
     "生活": 1,
-    "体育": 5,
-    "娱乐": 7,
     "科技": 1,
-    "社会": 1
+    "财经": 1,
+    "社会": 2
   },
   "hotspot": [],
   "top_trending": [
     {
-      "title": "塞尔维亚爆炸致14名中国公民留院治疗",
+      "title": "湖北安徽等地将有暴雪大暴雪",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "重庆市委：坚决拥护党中央决定",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "培育和激发内需潜力，我们有底气",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "中纪委回应一周打6虎",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "社会"
-    },
-    {
-      "title": "女副部卢小青被查",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "20余名中企员工在塞军工厂爆炸中受伤",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "中国电车渗透率破72%意味着什么",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "“莎头”首夺WTT总决赛混双冠军",
+      "title": "孙颖莎夺WTT总决赛女单冠军",
       "platforms": [
         "toutiao"
       ],
       "category": "体育"
     },
     {
-      "title": "六级作文",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "四级翻译",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "中国为全球经济注入新动能",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "财经"
-    },
-    {
-      "title": "我的冬日雪景已上线",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "游戏"
-    },
-    {
-      "title": "航拍塞尔维亚爆炸现场",
+      "title": "从APEC到G20，中国方案汇聚发展合力",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "六级听力",
+      "title": "一场大雪把徐州写成了诗",
       "platforms": [
-        "douyin"
+        "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "盘点航展多国飞行队名场面",
+      "title": "90后女子靠AI宠物视频月入超10万",
       "platforms": [
-        "douyin"
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "豪车集体大降价",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "马尔代夫遭遇150年来首个气旋风暴",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "山东邹城市发生3.3级地震",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "多项举措推动经济持续向新向优向好",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "哈尔滨大雪人“更胖了”",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "全麻一次记忆力退三年？真相来了",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "医生：冬天不戴帽像暖壶不盖盖",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "陈雨菲领奖时奖金支票不慎滑落",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "奥迪A6L价格低至26万",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "霍启刚致辞郭晶晶帮拿酒杯",
+      "platforms": [
+        "toutiao"
       ],
       "category": "其他"
     }
   ],
   "news": [
+    "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
     "如何看待可穿戴设备给出的健康建议？",
     "2026 全球主流 AI 大模型实测盘点",
     "本周看什么 | 最近值得一看的 11 部作品",
     "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
     "AI 时代，孩子还需要培养阅读能力吗？",
     "派早报：小米推出多款新品等",
-    "一日一技｜借 ESP8266 实现 NAS 远程开机",
-    "冬天也不用裹成球，这是你需要了解的冬季穿衣指南"
+    "一日一技｜借 ESP8266 实现 NAS 远程开机"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "大家四六级考试顺利",
-      "author": "快乐法师-",
-      "play": 1089149
+      "title": "被嫌弃的番茄的一生：它到底背过多少黑锅？",
+      "author": "大圆镜科普",
+      "play": 1363745
     },
     {
-      "title": "《猫咪代码解析》",
-      "author": "龙馍馍",
-      "play": 1571652
+      "title": "【睡前消息1143】 媒体的吹牛税   两碗米饭还回去了",
+      "author": "马督工",
+      "play": 61269
     },
     {
-      "title": "【独家】《凡人修仙传之慕兰之战》第28集【总第204集】",
-      "author": "哔哩哔哩国创",
-      "play": 4420478
+      "title": "【速凌宇宙大结局上】最终决战开启！暗星燃料计划浮出水面！凌霄近战模式！黑狼开启极限超载！",
+      "author": "高司令-速凌电竞",
+      "play": 59686
     },
     {
-      "title": "鲁迅在今天，会成为顶流还是被骂到退网？",
-      "author": "啊粥粥啊粥",
-      "play": 1373436
+      "title": "【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）",
+      "author": "哔哩哔哩纪录片",
+      "play": 3987529
     },
     {
-      "title": "不是武峰不给面子",
-      "author": "二哥他怕痒",
-      "play": 1612687
+      "title": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕",
+      "author": "喵工智能KONG",
+      "play": 1166180
     },
     {
-      "title": "《鸣潮：永明的烬焰》PV｜Time to Dream",
-      "author": "鸣潮",
-      "play": 1760536
+      "title": "如何造假一件国宝？",
+      "author": "南翔",
+      "play": 1795579
     },
     {
-      "title": "【逆水寒×洛天依】新歌首曝 |《跳出虚拟》：我想要站在你面前！",
-      "author": "网易逆水寒",
-      "play": 1246760
+      "title": "Justin Bieber《库奇玛齐以给给，废废已废废》",
+      "author": "你是我的脸0",
+      "play": 513335
     },
     {
-      "title": "异种危机，死亡潜伏 |《穿越火线：潜伏》 TGA 宣传视频",
-      "author": "穿越火线潜伏",
-      "play": 4098029
+      "title": "悟空：我留下的证据",
+      "author": "动漫夯大力",
+      "play": 546735
     }
   ],
   "zhihu_daily": [
     {
-      "title": "如何评价《流浪地球 3》首支片段？"
+      "title": "为什么《红楼梦》几乎没有正面「宅斗」，却仍然是中国最残酷的权力叙事？"
     },
     {
-      "title": "人类历史上衰落速度最快的城市是哪个？"
+      "title": "在云南看到成片大棚养蚂蚱：大棚关得住大部分，但逃逸肯定有，为什么不会酿成蝗灾？"
     },
     {
-      "title": "印象中秦地干旱苍莽，《蒹葭》却把它写得烟水迷离，为什么？"
+      "title": "如何看待江西在古代名人辈出，而现在却没有什么存在感了？"
     },
     {
-      "title": "古代有哪些政权之间存在着面积不小的荒芜隙地？"
+      "title": "风力发电机为什么会被迷信者称为「斩龙钉」？"
     }
   ]
 }

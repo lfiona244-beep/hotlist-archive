@@ -5,21 +5,21 @@
     "lat": 23.13,
     "lon": 113.26
   },
-  "fetched_at": "2026-12-13T00:15",
+  "fetched_at": "2026-12-13T23:30",
   "current": {
-    "temperature": 19.1,
-    "feels_like": 20.5,
-    "humidity": 89,
-    "condition": "毛毛雨",
-    "weather_code": 51,
-    "wind_speed": 7.6,
-    "wind_direction": 75
+    "temperature": 18.0,
+    "feels_like": 16.9,
+    "humidity": 73,
+    "condition": "多云",
+    "weather_code": 1,
+    "wind_speed": 14.2,
+    "wind_direction": 9
   },
   "today": {
-    "temp_min": 16.9,
-    "temp_max": 24.0,
+    "temp_min": 17.7,
+    "temp_max": 23.6,
     "precipitation_probability": 100,
-    "uv_index": 1.9,
+    "uv_index": 2.15,
     "sunrise": "2026-12-13T06:58",
     "sunset": "2026-12-13T17:43"
   }

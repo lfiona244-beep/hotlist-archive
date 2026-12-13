@@ -2,6 +2,10 @@
   "data": {
     "news": [
       {
+        "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+        "url": "https://sspai.com/post/118271"
+      },
+      {
         "title": "如何看待可穿戴设备给出的健康建议？",
         "url": "https://sspai.com/post/120336"
       },
@@ -36,10 +40,6 @@
       {
         "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
         "url": "https://sspai.com/post/120288"
-      },
-      {
-        "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
-        "url": "https://sspai.com/post/120244"
       }
     ],
     "tip": null
