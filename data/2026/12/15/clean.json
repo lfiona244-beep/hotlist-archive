@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T00:51:56.114974+08:00",
+  "total_raw": 60,
+  "total_cleaned": 59,
+  "category_stats": {
+    "其他": 43,
+    "社会": 8,
+    "生活": 1,
+    "游戏": 1,
+    "科技": 1,
+    "财经": 3,
+    "体育": 1,
+    "动漫": 1
+  },
+  "hotspot": [
+    {
+      "title": "迈阿密迎来G20峰会时刻",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "金价大跌 有人3万多买金饰",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "美方称特朗普没时间与高市早苗会谈",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "迈阿密迎来G20峰会时刻",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "财政部：明年适当提高养老金",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "G20峰会两只中国媒体包同框",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "震前政府已为甘肃会宁40.16万人投保",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "于立军任全国工商联党组书记",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "消费税改革和你的钱包有多大关系",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "多方救援力量抵达甘肃会宁震中",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "甘肃发布会为地震遇难者默哀",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "铁路畅行积分31日统一清零？不实",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "男子便秘5年猛吃香蕉西瓜反而加重",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "GPT6.3复原圆明园",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "救援人员怕村民吃不饱让多拿几个",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "黑龙江省省长梁惠玲进京履新",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "派评 | 近期值得关注的 App",
+    "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+    "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+    "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+    "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+    "如何看待可穿戴设备给出的健康建议？",
+    "2026 全球主流 AI 大模型实测盘点",
+    "本周看什么 | 最近值得一看的 11 部作品"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+      "author": "高坂大芥末",
+      "play": 1038983
+    },
+    {
+      "title": "断眉劝你别读博",
+      "author": "馄饨皮茄总",
+      "play": 3052720
+    },
+    {
+      "title": "“福尔摩斯”会不会请神上身？【小约翰】",
+      "author": "小约翰可汗",
+      "play": 1691716
+    },
+    {
+      "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
+      "author": "原神",
+      "play": 1760543
+    },
+    {
+      "title": "悟空：我留下的证据【AI全民制作人】",
+      "author": "动漫夯大力",
+      "play": 3910673
+    },
+    {
+      "title": "假如你每年增长一岁，会怎样？",
+      "author": "永恒世界服务器",
+      "play": 3090095
+    },
+    {
+      "title": "【真人版】假如绝区零里也有短视频",
+      "author": "橙絮搅拌机",
+      "play": 711702
+    },
+    {
+      "title": "如何造假一件国宝？",
+      "author": "南翔",
+      "play": 2751219
+    }
+  ],
+  "zhihu_daily": [
+    {
+      "title": "三颗恒星以上的恒星系系统能运转的起来吗 ？"
+    },
+    {
+      "title": "五线谱是屎山代码吗?"
+    },
+    {
+      "title": "历史上有没有那种面积特别大但是知名度却很小的帝国？"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽"
+    }
+  ]
+}

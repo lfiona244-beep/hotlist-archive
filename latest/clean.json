@@ -1,119 +1,130 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T23:31:40.551259+08:00",
-  "total_raw": 59,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T00:51:56.114974+08:00",
+  "total_raw": 60,
   "total_cleaned": 59,
   "category_stats": {
-    "其他": 48,
-    "体育": 5,
-    "游戏": 1,
+    "其他": 43,
+    "社会": 8,
     "生活": 1,
+    "游戏": 1,
     "科技": 1,
-    "财经": 1,
-    "社会": 2
+    "财经": 3,
+    "体育": 1,
+    "动漫": 1
   },
-  "hotspot": [],
+  "hotspot": [
+    {
+      "title": "迈阿密迎来G20峰会时刻",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    }
+  ],
   "top_trending": [
     {
-      "title": "湖北安徽等地将有暴雪大暴雪",
+      "title": "金价大跌 有人3万多买金饰",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "孙颖莎夺WTT总决赛女单冠军",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "体育"
-    },
-    {
-      "title": "从APEC到G20，中国方案汇聚发展合力",
+      "title": "美方称特朗普没时间与高市早苗会谈",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "一场大雪把徐州写成了诗",
+      "title": "迈阿密迎来G20峰会时刻",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "财政部：明年适当提高养老金",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "G20峰会两只中国媒体包同框",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "90后女子靠AI宠物视频月入超10万",
+      "title": "震前政府已为甘肃会宁40.16万人投保",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "于立军任全国工商联党组书记",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "消费税改革和你的钱包有多大关系",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "多方救援力量抵达甘肃会宁震中",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "甘肃发布会为地震遇难者默哀",
       "platforms": [
         "toutiao"
       ],
       "category": "科技"
     },
     {
-      "title": "豪车集体大降价",
+      "title": "铁路畅行积分31日统一清零？不实",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "马尔代夫遭遇150年来首个气旋风暴",
+      "title": "男子便秘5年猛吃香蕉西瓜反而加重",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "山东邹城市发生3.3级地震",
+      "title": "GPT6.3复原圆明园",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "多项举措推动经济持续向新向优向好",
+      "title": "救援人员怕村民吃不饱让多拿几个",
       "platforms": [
         "toutiao"
       ],
-      "category": "财经"
+      "category": "社会"
     },
     {
-      "title": "哈尔滨大雪人“更胖了”",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "全麻一次记忆力退三年？真相来了",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "医生：冬天不戴帽像暖壶不盖盖",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "陈雨菲领奖时奖金支票不慎滑落",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "奥迪A6L价格低至26万",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "霍启刚致辞郭晶晶帮拿酒杯",
+      "title": "黑龙江省省长梁惠玲进京履新",
       "platforms": [
         "toutiao"
       ],
@@ -121,70 +132,70 @@
     }
   ],
   "news": [
+    "派评 | 近期值得关注的 App",
+    "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+    "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+    "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
     "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
     "如何看待可穿戴设备给出的健康建议？",
     "2026 全球主流 AI 大模型实测盘点",
-    "本周看什么 | 最近值得一看的 11 部作品",
-    "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
-    "AI 时代，孩子还需要培养阅读能力吗？",
-    "派早报：小米推出多款新品等",
-    "一日一技｜借 ESP8266 实现 NAS 远程开机"
+    "本周看什么 | 最近值得一看的 11 部作品"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "被嫌弃的番茄的一生：它到底背过多少黑锅？",
-      "author": "大圆镜科普",
-      "play": 1363745
+      "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+      "author": "高坂大芥末",
+      "play": 1038983
     },
     {
-      "title": "【睡前消息1143】 媒体的吹牛税   两碗米饭还回去了",
-      "author": "马督工",
-      "play": 61269
+      "title": "断眉劝你别读博",
+      "author": "馄饨皮茄总",
+      "play": 3052720
     },
     {
-      "title": "【速凌宇宙大结局上】最终决战开启！暗星燃料计划浮出水面！凌霄近战模式！黑狼开启极限超载！",
-      "author": "高司令-速凌电竞",
-      "play": 59686
+      "title": "“福尔摩斯”会不会请神上身？【小约翰】",
+      "author": "小约翰可汗",
+      "play": 1691716
     },
     {
-      "title": "【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）",
-      "author": "哔哩哔哩纪录片",
-      "play": 3987529
+      "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
+      "author": "原神",
+      "play": 1760543
     },
     {
-      "title": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕",
-      "author": "喵工智能KONG",
-      "play": 1166180
+      "title": "悟空：我留下的证据【AI全民制作人】",
+      "author": "动漫夯大力",
+      "play": 3910673
+    },
+    {
+      "title": "假如你每年增长一岁，会怎样？",
+      "author": "永恒世界服务器",
+      "play": 3090095
+    },
+    {
+      "title": "【真人版】假如绝区零里也有短视频",
+      "author": "橙絮搅拌机",
+      "play": 711702
     },
     {
       "title": "如何造假一件国宝？",
       "author": "南翔",
-      "play": 1795579
-    },
-    {
-      "title": "Justin Bieber《库奇玛齐以给给，废废已废废》",
-      "author": "你是我的脸0",
-      "play": 513335
-    },
-    {
-      "title": "悟空：我留下的证据",
-      "author": "动漫夯大力",
-      "play": 546735
+      "play": 2751219
     }
   ],
   "zhihu_daily": [
     {
-      "title": "为什么《红楼梦》几乎没有正面「宅斗」，却仍然是中国最残酷的权力叙事？"
+      "title": "三颗恒星以上的恒星系系统能运转的起来吗 ？"
     },
     {
-      "title": "在云南看到成片大棚养蚂蚱：大棚关得住大部分，但逃逸肯定有，为什么不会酿成蝗灾？"
+      "title": "五线谱是屎山代码吗?"
     },
     {
-      "title": "如何看待江西在古代名人辈出，而现在却没有什么存在感了？"
+      "title": "历史上有没有那种面积特别大但是知名度却很小的帝国？"
     },
     {
-      "title": "风力发电机为什么会被迷信者称为「斩龙钉」？"
+      "title": "瞎扯 · 如何正确地吐槽"
     }
   ]
 }
