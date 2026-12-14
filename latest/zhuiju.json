@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "total": 136,
-  "available": 76,
-  "available_rate": 55.9,
+  "available": 78,
+  "available_rate": 57.4,
   "categories": {
     "online_video": 54,
     "video_app": 7,
@@ -62,8 +62,8 @@
       "status": "受限 HTTP 403"
     },
     {
-      "name": "无名",
-      "status": "受限 HTTP 401"
+      "name": "BD影视聚合",
+      "status": "受限 HTTP 403"
     }
   ],
   "broken": [
@@ -81,10 +81,6 @@
     },
     {
       "name": "创享影视",
-      "status": "unreachable"
-    },
-    {
-      "name": "嗷呜",
       "status": "unreachable"
     },
     {
