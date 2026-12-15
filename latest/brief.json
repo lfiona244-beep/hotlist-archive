@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T00:51:43.042092+08:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T05:12:11.419305+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,23 +8,23 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-15T00:45",
+    "fetched_at": "2026-12-16T05:00",
     "current": {
-      "temperature": 13.4,
-      "feels_like": 11.5,
-      "humidity": 72,
-      "condition": "多云",
-      "weather_code": 1,
-      "wind_speed": 10.1,
-      "wind_direction": 10
+      "temperature": 13.2,
+      "feels_like": 12.1,
+      "humidity": 87,
+      "condition": "毛毛雨",
+      "weather_code": 53,
+      "wind_speed": 9.5,
+      "wind_direction": 14
     },
     "today": {
-      "temp_min": 12.8,
-      "temp_max": 19.7,
-      "precipitation_probability": 8,
-      "uv_index": 5.15,
-      "sunrise": "2026-12-15T07:00",
-      "sunset": "2026-12-15T17:43"
+      "temp_min": 12.0,
+      "temp_max": 16.3,
+      "precipitation_probability": 76,
+      "uv_index": 2.75,
+      "sunrise": "2026-12-16T07:00",
+      "sunset": "2026-12-16T17:44"
     }
   },
   "fuel": [
@@ -48,74 +48,74 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+    "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+    "这个跨年夜，来贵阳和科技一起过节",
+    "国行 Apple 智能正式发布：这些功能已经准备好",
+    "派早报：vivo 发布 vivo S70 系列新机等",
     "派评 | 近期值得关注的 App",
     "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
-    "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-    "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
-    "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
-    "如何看待可穿戴设备给出的健康建议？",
-    "2026 全球主流 AI 大模型实测盘点",
-    "本周看什么 | 最近值得一看的 11 部作品"
+    "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "甘肃会宁救援持续进行中"
+      "title": "一条视频带你回顾2026"
     },
     {
       "platform": "抖音",
-      "title": "请选择你的跨年穿搭"
+      "title": "国防部批日本推进新型军国主义"
     },
     {
       "platform": "抖音",
-      "title": "带你了解二十国集团"
+      "title": "G20经贸合作应因时而生与时俱进"
     },
     {
       "platform": "抖音",
-      "title": "哈尔滨网红大雪人限定回归"
+      "title": "我的年度总结是吃好玩好"
     },
     {
       "platform": "抖音",
-      "title": "会宁震后第一夜"
+      "title": "湖北宜昌多条高速因大雪管制"
     },
     {
       "platform": "头条",
-      "title": "金价大跌 有人3万多买金饰"
+      "title": "G20“合照热”"
     },
     {
       "platform": "头条",
-      "title": "美方称特朗普没时间与高市早苗会谈"
+      "title": "国防部：日本公然撕下和平假面"
     },
     {
       "platform": "头条",
-      "title": "迈阿密迎来G20峰会时刻"
+      "title": "回顾展望G20贸易投资"
     },
     {
       "platform": "头条",
-      "title": "财政部：明年适当提高养老金"
+      "title": "高市早苗求见特朗普为何被拒"
     },
     {
       "platform": "头条",
-      "title": "G20峰会两只中国媒体包同框"
+      "title": "男子肝功能正常却查出肝癌晚期"
     },
     {
       "platform": "百度",
-      "title": "习近平对甘肃会宁地震作出重要指示"
+      "title": "从深圳到迈阿密"
     }
   ],
   "today_in_history": [
     {
-      "year": "1408",
-      "title": "世界著名百科全书《永乐大典》历时5年完工"
+      "year": "1025",
+      "title": "拜占庭皇帝巴西尔二世逝世"
     },
     {
-      "year": "1546",
-      "title": "近代天文学的始祖第谷·布拉赫出生"
+      "year": "1802",
+      "title": "匈牙利数学家波尔约出生"
     },
     {
-      "year": "1799",
-      "title": "美国首任总统乔治·华盛顿逝世"
+      "year": "1852",
+      "title": "天然放射性的发现者亨利·贝克勒尔出生"
     }
   ]
 }
