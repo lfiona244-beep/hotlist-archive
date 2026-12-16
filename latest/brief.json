@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T05:12:11.419305+08:00",
+  "generated_at": "2026-12-16T21:10:31.116432+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,21 +8,21 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-16T05:00",
+    "fetched_at": "2026-12-16T21:00",
     "current": {
-      "temperature": 13.2,
-      "feels_like": 12.1,
-      "humidity": 87,
+      "temperature": 12.0,
+      "feels_like": 10.2,
+      "humidity": 89,
       "condition": "毛毛雨",
-      "weather_code": 53,
-      "wind_speed": 9.5,
-      "wind_direction": 14
+      "weather_code": 51,
+      "wind_speed": 12.4,
+      "wind_direction": 360
     },
     "today": {
-      "temp_min": 12.0,
-      "temp_max": 16.3,
-      "precipitation_probability": 76,
-      "uv_index": 2.75,
+      "temp_min": 11.9,
+      "temp_max": 14.7,
+      "precipitation_probability": 100,
+      "uv_index": 3.55,
       "sunrise": "2026-12-16T07:00",
       "sunset": "2026-12-16T17:44"
     }
@@ -48,28 +48,28 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "有关后量子加密，你值得了解的这些事",
+    "在寒冷的冬天，来一碗热乎乎的汤面吧",
+    "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+    "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
     "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
     "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
     "这个跨年夜，来贵阳和科技一起过节",
-    "国行 Apple 智能正式发布：这些功能已经准备好",
-    "派早报：vivo 发布 vivo S70 系列新机等",
-    "派评 | 近期值得关注的 App",
-    "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
-    "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感"
+    "国行 Apple 智能正式发布：这些功能已经准备好"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "一条视频带你回顾2026"
+      "title": "特朗普：愿向中国出口更多芯片"
     },
     {
       "platform": "抖音",
-      "title": "国防部批日本推进新型军国主义"
+      "title": "一觉醒来抖音火花开花了"
     },
     {
       "platform": "抖音",
-      "title": "G20经贸合作应因时而生与时俱进"
+      "title": "从这些展会读懂中国机遇"
     },
     {
       "platform": "抖音",
@@ -77,45 +77,45 @@
     },
     {
       "platform": "抖音",
-      "title": "湖北宜昌多条高速因大雪管制"
+      "title": "2027KPL春季赛选手大名单"
     },
     {
       "platform": "头条",
-      "title": "G20“合照热”"
+      "title": "国家为何如此重视2027年股市"
     },
     {
       "platform": "头条",
-      "title": "国防部：日本公然撕下和平假面"
+      "title": "高市离开后墨西哥女总统表情亮了"
     },
     {
       "platform": "头条",
-      "title": "回顾展望G20贸易投资"
+      "title": "“六张网”托起热气腾腾的日子"
     },
     {
       "platform": "头条",
-      "title": "高市早苗求见特朗普为何被拒"
+      "title": "湖北5地积雪深度突破12月极值"
     },
     {
       "platform": "头条",
-      "title": "男子肝功能正常却查出肝癌晚期"
+      "title": "特朗普点名赖清德 “台独”遭暴击"
     },
     {
       "platform": "百度",
-      "title": "从深圳到迈阿密"
+      "title": "习近平主席为全球增长提供重要指引"
     }
   ],
   "today_in_history": [
     {
-      "year": "1025",
-      "title": "拜占庭皇帝巴西尔二世逝世"
+      "year": "705",
+      "title": "中国第一位女皇帝武则天逝世"
     },
     {
-      "year": "1802",
-      "title": "匈牙利数学家波尔约出生"
+      "year": "755",
+      "title": "安史之乱爆发"
     },
     {
-      "year": "1852",
-      "title": "天然放射性的发现者亨利·贝克勒尔出生"
+      "year": "1773",
+      "title": "波士顿倾茶事件发生"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "date": "2026-12-16",
-  "fetched_at": "2026-12-16T05:12:11.419305+08:00",
+  "fetched_at": "2026-12-16T21:10:31.116432+08:00",
   "has_hotlist": true,
   "has_news": true,
   "has_weather": true,
   "has_fuel": true,
   "fuel_changed": false,
   "fuel_change_detail": "",
-  "has_zhihu_daily": false,
+  "has_zhihu_daily": true,
   "has_bilibili": true
 }

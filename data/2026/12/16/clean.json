@@ -1,186 +1,199 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T05:12:19.680702+08:00",
-  "total_raw": 60,
-  "total_cleaned": 59,
+  "generated_at": "2026-12-16T21:10:41.281222+08:00",
+  "total_raw": 59,
+  "total_cleaned": 58,
   "category_stats": {
-    "生活": 2,
-    "其他": 49,
-    "娱乐": 2,
-    "财经": 3,
-    "社会": 1,
-    "科技": 2
+    "其他": 47,
+    "科技": 4,
+    "体育": 1,
+    "财经": 1,
+    "生活": 1,
+    "社会": 4
   },
   "hotspot": [
     {
-      "title": "这些降雪天气相关信息都是假的",
+      "title": "高市离开后墨西哥女总统表情亮了",
       "platforms": [
         "toutiao",
         "baidu"
       ],
-      "category": "生活"
+      "category": "其他"
     }
   ],
   "top_trending": [
     {
-      "title": "G20“合照热”",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "国防部：日本公然撕下和平假面",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "回顾展望G20贸易投资",
+      "title": "国家为何如此重视2027年股市",
       "platforms": [
         "toutiao"
       ],
       "category": "财经"
     },
     {
-      "title": "高市早苗求见特朗普为何被拒",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "男子肝功能正常却查出肝癌晚期",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "女子丈夫去世卡内153万被取空",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "男子自制空调房放羊一觉睡丢107只羊",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "特朗普亲自安排G20晚宴座次",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "“十五五”开局动能向新 结构向优",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "治疗糖尿病有望不打胰岛素",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "水均益辟谣抛妻弃子、被央视开除",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "曾毅曾是李玉刚领导",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "这些降雪天气相关信息都是假的",
+      "title": "高市离开后墨西哥女总统表情亮了",
       "platforms": [
         "toutiao",
         "baidu"
       ],
-      "category": "生活"
+      "category": "其他"
     },
     {
-      "title": "一条视频带你回顾2026",
+      "title": "“六张网”托起热气腾腾的日子",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "湖北5地积雪深度突破12月极值",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "特朗普点名赖清德 “台独”遭暴击",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "特朗普：愿向中国出口更多芯片",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "1岁东北虎破冰下水泡起冷水澡",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "一觉醒来抖音火花开花了",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "高市早苗出席晚宴努力凹造型",
+      "title": "从这些展会读懂中国机遇",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "我的年度总结是吃好玩好",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "2027KPL春季赛选手大名单",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "体育"
+    },
+    {
+      "title": "从mj时代进入到rdj时代",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "雨雪天气别让“屁股墩”变成大麻烦",
       "platforms": [
         "toutiao"
+      ],
+      "category": "生活"
+    },
+    {
+      "title": "高市早苗G20记者会避谈无核三原则",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "约基奇莫兰特双双遭驱逐",
+      "platforms": [
+        "douyin"
       ],
       "category": "其他"
     }
   ],
   "news": [
+    "有关后量子加密，你值得了解的这些事",
+    "在寒冷的冬天，来一碗热乎乎的汤面吧",
+    "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+    "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
     "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
     "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
     "这个跨年夜，来贵阳和科技一起过节",
-    "国行 Apple 智能正式发布：这些功能已经准备好",
-    "派早报：vivo 发布 vivo S70 系列新机等",
-    "派评 | 近期值得关注的 App",
-    "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
-    "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感"
+    "国行 Apple 智能正式发布：这些功能已经准备好"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
-      "author": "高坂大芥末",
-      "play": 2421723
+      "title": "以后，人们不再为了效率，去牺牲艺术。",
+      "author": "何大爷课堂",
+      "play": 2444560
     },
     {
-      "title": "《卫青传》实机首曝宣传片",
-      "author": "卫青传",
-      "play": 3067820
+      "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
+      "author": "时命AIGC",
+      "play": 1453177
     },
     {
-      "title": "《原神》角色预告-「达妮卡：锚刃旋游」",
-      "author": "原神",
-      "play": 1738336
+      "title": "《复联5》无剧透点评！哈哈！",
+      "author": "BuriedAlien",
+      "play": 1078876
     },
     {
-      "title": "断眉劝你别读博",
-      "author": "馄饨皮茄总",
-      "play": 4089632
+      "title": "精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】",
+      "author": "综艺哔哔机",
+      "play": 1124239
     },
     {
-      "title": "新 宿 决 战 E01",
-      "author": "熟练丶",
-      "play": 1071244
+      "title": "吴一把！",
+      "author": "卖萌惯犯_",
+      "play": 538085
     },
     {
-      "title": "本期规则：一人只能说一个字！！！",
-      "author": "雨哥到处跑",
-      "play": 475792
+      "title": "“起初人们以为只是一场普通的雪...”",
+      "author": "唯美风景线",
+      "play": 2088569
     },
     {
-      "title": "来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。",
-      "author": "李维刚的日常",
-      "play": 2430410
+      "title": "混乱稀碎！《复联5》看完主观评价！电影到底如何？",
+      "author": "超英队长",
+      "play": 788043
     },
     {
-      "title": "《大通透时代》《看完视频整个人都通透了》",
-      "author": "人类早期纪录片",
-      "play": 2085189
+      "title": "我高先生一尺身，先生高我一昆仑",
+      "author": "李炮炮儿",
+      "play": 1052833
     }
   ],
-  "zhihu_daily": []
+  "zhihu_daily": [
+    {
+      "title": "为什么现在的春天越来越短了呢？"
+    },
+    {
+      "title": "现代医学已经发展到了什么恐怖的水平？"
+    },
+    {
+      "title": "除了公制和英制，世界上还有哪些独特的度量衡体系及其文化渊源？"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽"
+    }
+  ]
 }
