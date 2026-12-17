@@ -1,36 +1,39 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T21:10:41.281222+08:00",
-  "total_raw": 59,
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T16:03:13.662832+08:00",
+  "total_raw": 60,
   "total_cleaned": 58,
   "category_stats": {
-    "其他": 47,
-    "科技": 4,
-    "体育": 1,
-    "财经": 1,
-    "生活": 1,
-    "社会": 4
+    "其他": 42,
+    "科技": 8,
+    "动漫": 1,
+    "生活": 2,
+    "游戏": 1,
+    "财经": 2,
+    "娱乐": 1,
+    "社会": 1
   },
   "hotspot": [
     {
-      "title": "高市离开后墨西哥女总统表情亮了",
+      "title": "羊年春晚官宣",
       "platforms": [
         "toutiao",
         "baidu"
       ],
       "category": "其他"
+    },
+    {
+      "title": "特朗普：若美不卖 中国很快能造好芯片",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "科技"
     }
   ],
   "top_trending": [
     {
-      "title": "国家为何如此重视2027年股市",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "财经"
-    },
-    {
-      "title": "高市离开后墨西哥女总统表情亮了",
+      "title": "羊年春晚官宣",
       "platforms": [
         "toutiao",
         "baidu"
@@ -38,159 +41,167 @@
       "category": "其他"
     },
     {
-      "title": "“六张网”托起热气腾腾的日子",
+      "title": "特朗普建议领导人把玻璃席牌带回家",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "湖北5地积雪深度突破12月极值",
+      "title": "一组“三农”成绩单请查收",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "特朗普点名赖清德 “台独”遭暴击",
+      "title": "特朗普：若美不卖 中国很快能造好芯片",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "高市献媚意总理日官员神情错愕",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "特朗普：愿向中国出口更多芯片",
+      "title": "羊年春晚主题主标识发布",
       "platforms": [
         "douyin"
       ],
       "category": "科技"
     },
     {
-      "title": "1岁东北虎破冰下水泡起冷水澡",
+      "title": "莎拉弹劾案举证环节画上句号",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "一觉醒来抖音火花开花了",
+      "title": "菲副总统莎拉弹劾案今日裁决",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "从这些展会读懂中国机遇",
+      "title": "海南自贸港发布封关一年成绩单",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "谷歌发布新版Gemini智能体",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "火爆AI圈的JEPA到底是什么",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "抖音热点记忆2026",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "我的年度总结是吃好玩好",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "2027KPL春季赛选手大名单",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "体育"
-    },
-    {
-      "title": "从mj时代进入到rdj时代",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "雨雪天气别让“屁股墩”变成大麻烦",
+      "title": "英伟达价值2亿美元芯片被盗",
       "platforms": [
         "toutiao"
       ],
-      "category": "生活"
+      "category": "科技"
     },
     {
-      "title": "高市早苗G20记者会避谈无核三原则",
+      "title": "C罗双响获生涯991球",
       "platforms": [
-        "toutiao"
+        "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "约基奇莫兰特双双遭驱逐",
+      "title": "村支书自制除雪神器连夜清雪",
       "platforms": [
-        "douyin"
+        "toutiao"
       ],
       "category": "其他"
     }
   ],
   "news": [
+    "淘宝开店两年多，我开始用 AI 打理自己的生意",
+    "趁着年底，我们把几款复古周边做成了盲盒",
+    "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+    "派早报：Google 发布决策模型 Gemini Decision 2 等",
     "有关后量子加密，你值得了解的这些事",
     "在寒冷的冬天，来一碗热乎乎的汤面吧",
     "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-    "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
-    "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
-    "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
-    "这个跨年夜，来贵阳和科技一起过节",
-    "国行 Apple 智能正式发布：这些功能已经准备好"
+    "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "以后，人们不再为了效率，去牺牲艺术。",
-      "author": "何大爷课堂",
-      "play": 2444560
+      "title": "大牙 || 27考研政治——分析题抄材料教程！",
+      "author": "大牙考研",
+      "play": 1461087
     },
     {
-      "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
-      "author": "时命AIGC",
-      "play": 1453177
+      "title": "律师盲选大挑战！大家觉得我选的实习律师怎么样？",
+      "author": "郭庆梓律师",
+      "play": 1048806
     },
     {
-      "title": "《复联5》无剧透点评！哈哈！",
-      "author": "BuriedAlien",
-      "play": 1078876
+      "title": "慌啥嘛，车都不要了",
+      "author": "AKG大手办",
+      "play": 608471
     },
     {
-      "title": "精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】",
-      "author": "综艺哔哔机",
-      "play": 1124239
+      "title": "【独家】《第一序列 第二季》第1集 滴水之恩【12月国创】",
+      "author": "哔哩哔哩国创",
+      "play": 691403
     },
     {
-      "title": "吴一把！",
-      "author": "卖萌惯犯_",
-      "play": 538085
+      "title": "《蓝色星原：旅谣》源千代PV | 此身此刃",
+      "author": "蓝色星原旅谣",
+      "play": 1865914
     },
     {
-      "title": "“起初人们以为只是一场普通的雪...”",
-      "author": "唯美风景线",
-      "play": 2088569
+      "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+      "author": "真誠最高",
+      "play": 518769
     },
     {
-      "title": "混乱稀碎！《复联5》看完主观评价！电影到底如何？",
-      "author": "超英队长",
-      "play": 788043
+      "title": "网暴！人肉！【后会友期】这场闹剧什么时候停止？如果你是个好人，你会体会到最深的恶意！",
+      "author": "北极小狐2",
+      "play": 69438
     },
     {
-      "title": "我高先生一尺身，先生高我一昆仑",
-      "author": "李炮炮儿",
-      "play": 1052833
+      "title": "毁灭博士，为什么你要骗我！！！【复联5搞笑二创】",
+      "author": "明灯-专注脑洞一百年",
+      "play": 868801
     }
   ],
   "zhihu_daily": [
     {
-      "title": "为什么现在的春天越来越短了呢？"
+      "title": "现在的互联网上还有哪些 20 年前的遗迹？"
     },
     {
-      "title": "现代医学已经发展到了什么恐怖的水平？"
+      "title": "为什么清朝古宫殿内部这么简陋阴暗毫无美感？"
     },
     {
-      "title": "除了公制和英制，世界上还有哪些独特的度量衡体系及其文化渊源？"
+      "title": "和驴相比，马都有什么优点？"
     },
     {
       "title": "瞎扯 · 如何正确地吐槽"

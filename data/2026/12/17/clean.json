@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T16:03:13.662832+08:00",
+  "total_raw": 60,
+  "total_cleaned": 58,
+  "category_stats": {
+    "其他": 42,
+    "科技": 8,
+    "动漫": 1,
+    "生活": 2,
+    "游戏": 1,
+    "财经": 2,
+    "娱乐": 1,
+    "社会": 1
+  },
+  "hotspot": [
+    {
+      "title": "羊年春晚官宣",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "特朗普：若美不卖 中国很快能造好芯片",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "科技"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "羊年春晚官宣",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "特朗普建议领导人把玻璃席牌带回家",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "一组“三农”成绩单请查收",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "特朗普：若美不卖 中国很快能造好芯片",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "高市献媚意总理日官员神情错愕",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "羊年春晚主题主标识发布",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "莎拉弹劾案举证环节画上句号",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "菲副总统莎拉弹劾案今日裁决",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "海南自贸港发布封关一年成绩单",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "谷歌发布新版Gemini智能体",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "火爆AI圈的JEPA到底是什么",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "抖音热点记忆2026",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "英伟达价值2亿美元芯片被盗",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "C罗双响获生涯991球",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "村支书自制除雪神器连夜清雪",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "淘宝开店两年多，我开始用 AI 打理自己的生意",
+    "趁着年底，我们把几款复古周边做成了盲盒",
+    "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+    "派早报：Google 发布决策模型 Gemini Decision 2 等",
+    "有关后量子加密，你值得了解的这些事",
+    "在寒冷的冬天，来一碗热乎乎的汤面吧",
+    "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+    "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "大牙 || 27考研政治——分析题抄材料教程！",
+      "author": "大牙考研",
+      "play": 1461087
+    },
+    {
+      "title": "律师盲选大挑战！大家觉得我选的实习律师怎么样？",
+      "author": "郭庆梓律师",
+      "play": 1048806
+    },
+    {
+      "title": "慌啥嘛，车都不要了",
+      "author": "AKG大手办",
+      "play": 608471
+    },
+    {
+      "title": "【独家】《第一序列 第二季》第1集 滴水之恩【12月国创】",
+      "author": "哔哩哔哩国创",
+      "play": 691403
+    },
+    {
+      "title": "《蓝色星原：旅谣》源千代PV | 此身此刃",
+      "author": "蓝色星原旅谣",
+      "play": 1865914
+    },
+    {
+      "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+      "author": "真誠最高",
+      "play": 518769
+    },
+    {
+      "title": "网暴！人肉！【后会友期】这场闹剧什么时候停止？如果你是个好人，你会体会到最深的恶意！",
+      "author": "北极小狐2",
+      "play": 69438
+    },
+    {
+      "title": "毁灭博士，为什么你要骗我！！！【复联5搞笑二创】",
+      "author": "明灯-专注脑洞一百年",
+      "play": 868801
+    }
+  ],
+  "zhihu_daily": [
+    {
+      "title": "现在的互联网上还有哪些 20 年前的遗迹？"
+    },
+    {
+      "title": "为什么清朝古宫殿内部这么简陋阴暗毫无美感？"
+    },
+    {
+      "title": "和驴相比，马都有什么优点？"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽"
+    }
+  ]
+}

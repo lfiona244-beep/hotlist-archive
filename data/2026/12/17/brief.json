@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T16:02:53.579938+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-17T16:00",
+    "current": {
+      "temperature": 14.4,
+      "feels_like": 13.2,
+      "humidity": 81,
+      "condition": "毛毛雨",
+      "weather_code": 51,
+      "wind_speed": 10.4,
+      "wind_direction": 359
+    },
+    "today": {
+      "temp_min": 10.7,
+      "temp_max": 14.4,
+      "precipitation_probability": 96,
+      "uv_index": 1.15,
+      "sunrise": "2026-12-17T07:01",
+      "sunset": "2026-12-17T17:44"
+    }
+  },
+  "fuel": null,
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "淘宝开店两年多，我开始用 AI 打理自己的生意",
+    "趁着年底，我们把几款复古周边做成了盲盒",
+    "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+    "派早报：Google 发布决策模型 Gemini Decision 2 等",
+    "有关后量子加密，你值得了解的这些事",
+    "在寒冷的冬天，来一碗热乎乎的汤面吧",
+    "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+    "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "羊年春晚主题主标识发布"
+    },
+    {
+      "platform": "抖音",
+      "title": "菲副总统莎拉弹劾案今日裁决"
+    },
+    {
+      "platform": "抖音",
+      "title": "海南自贸港发布封关一年成绩单"
+    },
+    {
+      "platform": "抖音",
+      "title": "谷歌发布新版Gemini智能体"
+    },
+    {
+      "platform": "抖音",
+      "title": "火爆AI圈的JEPA到底是什么"
+    },
+    {
+      "platform": "头条",
+      "title": "羊年春晚官宣"
+    },
+    {
+      "platform": "头条",
+      "title": "特朗普建议领导人把玻璃席牌带回家"
+    },
+    {
+      "platform": "头条",
+      "title": "一组“三农”成绩单请查收"
+    },
+    {
+      "platform": "头条",
+      "title": "特朗普：若美不卖 中国很快能造好芯片"
+    },
+    {
+      "platform": "头条",
+      "title": "高市献媚意总理日官员神情错愕"
+    },
+    {
+      "platform": "百度",
+      "title": "习近平圆满结束出席G20峰会"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1830",
+      "title": "南美独立战争领袖西蒙·玻利瓦尔逝世"
+    },
+    {
+      "year": "1873",
+      "title": "近代民主革命家徐锡麟出生"
+    },
+    {
+      "year": "1881",
+      "title": "美国社会科学家路易斯·亨利·摩尔根逝世"
+    }
+  ]
+}
