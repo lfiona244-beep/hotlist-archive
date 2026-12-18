@@ -1,0 +1,26 @@
+{
+  "source": "open-meteo",
+  "location": {
+    "name": "广州",
+    "lat": 23.13,
+    "lon": 113.26
+  },
+  "fetched_at": "2026-12-18T15:30",
+  "current": {
+    "temperature": 16.6,
+    "feels_like": 16.1,
+    "humidity": 84,
+    "condition": "毛毛雨",
+    "weather_code": 53,
+    "wind_speed": 11.7,
+    "wind_direction": 346
+  },
+  "today": {
+    "temp_min": 11.9,
+    "temp_max": 17.2,
+    "precipitation_probability": 73,
+    "uv_index": 1.15,
+    "sunrise": "2026-12-18T07:01",
+    "sunset": "2026-12-18T17:45"
+  }
+}

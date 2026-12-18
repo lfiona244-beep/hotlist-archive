@@ -1,39 +1,50 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T16:03:13.662832+08:00",
-  "total_raw": 60,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T15:44:25.309312+08:00",
+  "total_raw": 59,
   "total_cleaned": 58,
   "category_stats": {
-    "其他": 42,
-    "科技": 8,
-    "动漫": 1,
-    "生活": 2,
-    "游戏": 1,
-    "财经": 2,
+    "其他": 45,
+    "科技": 3,
+    "生活": 1,
     "娱乐": 1,
-    "社会": 1
+    "社会": 7,
+    "财经": 1
   },
   "hotspot": [
     {
-      "title": "羊年春晚官宣",
+      "title": "日本通过新版“安保三文件”",
       "platforms": [
         "toutiao",
         "baidu"
       ],
       "category": "其他"
-    },
-    {
-      "title": "特朗普：若美不卖 中国很快能造好芯片",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "科技"
     }
   ],
   "top_trending": [
     {
-      "title": "羊年春晚官宣",
+      "title": "今冬首个暴雪橙警来了",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "李斌：明年计划部署近200家线下门店",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "沃野“耕”新好“丰”景",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "日本通过新版“安保三文件”",
       "platforms": [
         "toutiao",
         "baidu"
@@ -41,167 +52,145 @@
       "category": "其他"
     },
     {
-      "title": "特朗普建议领导人把玻璃席牌带回家",
+      "title": "人民日报谈百万捐款实为1毛",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "一组“三农”成绩单请查收",
+      "title": "离婚没谈拢男子踹死妻子抛尸",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "娱乐"
+    },
+    {
+      "title": "卢卡申科：西方企图在俄开辟第二战线",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "特朗普：若美不卖 中国很快能造好芯片",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "科技"
-    },
-    {
-      "title": "高市献媚意总理日官员神情错愕",
+      "title": "央企高管泄露内幕给准女婿双双获刑",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "羊年春晚主题主标识发布",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "科技"
-    },
-    {
-      "title": "莎拉弹劾案举证环节画上句号",
+      "title": "卢拉称去趟洗手间回来宣言就通过了",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "菲副总统莎拉弹劾案今日裁决",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "海南自贸港发布封关一年成绩单",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "科技"
-    },
-    {
-      "title": "谷歌发布新版Gemini智能体",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "科技"
-    },
-    {
-      "title": "火爆AI圈的JEPA到底是什么",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "科技"
-    },
-    {
-      "title": "抖音热点记忆2026",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "英伟达价值2亿美元芯片被盗",
+      "title": "男子上厕所突发主动脉夹层",
       "platforms": [
         "toutiao"
       ],
-      "category": "科技"
+      "category": "其他"
     },
     {
-      "title": "C罗双响获生涯991球",
+      "title": "编造涉地震谣言 多人被处罚",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "吴宜泽4:0张安达",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "村支书自制除雪神器连夜清雪",
+      "title": "苹果收紧Apple账户限制",
       "platforms": [
-        "toutiao"
+        "douyin"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "今年粮食总产量1.4447万亿斤",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "詹姆斯再现双手滑翔暴扣",
+      "platforms": [
+        "douyin"
       ],
       "category": "其他"
     }
   ],
   "news": [
+    "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+    "11月音乐精选：听这6张专辑，开启新的缘分",
+    "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+    "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
     "淘宝开店两年多，我开始用 AI 打理自己的生意",
     "趁着年底，我们把几款复古周边做成了盲盒",
     "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
-    "派早报：Google 发布决策模型 Gemini Decision 2 等",
-    "有关后量子加密，你值得了解的这些事",
-    "在寒冷的冬天，来一碗热乎乎的汤面吧",
-    "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-    "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等"
+    "派早报：Google 发布决策模型 Gemini Decision 2 等"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "大牙 || 27考研政治——分析题抄材料教程！",
-      "author": "大牙考研",
-      "play": 1461087
+      "title": "《人间异想计划》序章：缝补的爱与未达之愿 | 首测招募开启",
+      "author": "人间异想计划",
+      "play": 1221185
     },
     {
-      "title": "律师盲选大挑战！大家觉得我选的实习律师怎么样？",
-      "author": "郭庆梓律师",
-      "play": 1048806
+      "title": "《我家闹人了》",
+      "author": "Flicker2045",
+      "play": 806747
     },
     {
-      "title": "慌啥嘛，车都不要了",
-      "author": "AKG大手办",
-      "play": 608471
+      "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
+      "author": "时命AIGC",
+      "play": 331784
     },
     {
-      "title": "【独家】《第一序列 第二季》第1集 滴水之恩【12月国创】",
+      "title": "【独家】《第一序列 第二季》第2集 齐天大圣【12月国创】",
       "author": "哔哩哔哩国创",
-      "play": 691403
+      "play": 856955
     },
     {
-      "title": "《蓝色星原：旅谣》源千代PV | 此身此刃",
-      "author": "蓝色星原旅谣",
-      "play": 1865914
+      "title": "taffy什么都不会！但是taffy可以学！",
+      "author": "永雏塔菲",
+      "play": 481632
     },
     {
-      "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
-      "author": "真誠最高",
-      "play": 518769
+      "title": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
+      "author": "Crazy-face",
+      "play": 1378852
     },
     {
-      "title": "网暴！人肉！【后会友期】这场闹剧什么时候停止？如果你是个好人，你会体会到最深的恶意！",
-      "author": "北极小狐2",
-      "play": 69438
+      "title": "《鸣潮》共鸣者战斗演示 | 安娜",
+      "author": "鸣潮",
+      "play": 366077
     },
     {
-      "title": "毁灭博士，为什么你要骗我！！！【复联5搞笑二创】",
-      "author": "明灯-专注脑洞一百年",
-      "play": 868801
+      "title": "以色列新总理何许人也",
+      "author": "燕三嘤嘤嘤",
+      "play": 417379
     }
   ],
   "zhihu_daily": [
     {
-      "title": "现在的互联网上还有哪些 20 年前的遗迹？"
+      "title": "给熊化个熊猫妆，能从外貌上分辨出来不是熊猫吗？"
     },
     {
-      "title": "为什么清朝古宫殿内部这么简陋阴暗毫无美感？"
+      "title": "自助餐这种餐饮形式最早起源于哪里？"
     },
     {
-      "title": "和驴相比，马都有什么优点？"
+      "title": "为啥没有人说散装河北？"
     },
     {
       "title": "瞎扯 · 如何正确地吐槽"
