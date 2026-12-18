@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "total": 136,
-  "available": 76,
-  "available_rate": 55.9,
+  "available": 78,
+  "available_rate": 57.4,
   "categories": {
     "online_video": 54,
     "video_app": 7,
@@ -77,10 +77,6 @@
     },
     {
       "name": "字幕库",
-      "status": "unreachable"
-    },
-    {
-      "name": "小马",
       "status": "unreachable"
     },
     {
