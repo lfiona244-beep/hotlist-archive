@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T15:44:13.541359+08:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T15:27:34.999755+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,23 +8,23 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-18T15:30",
+    "fetched_at": "2026-12-19T15:15",
     "current": {
-      "temperature": 16.6,
-      "feels_like": 16.1,
-      "humidity": 84,
+      "temperature": 10.9,
+      "feels_like": 7.9,
+      "humidity": 78,
       "condition": "毛毛雨",
-      "weather_code": 53,
-      "wind_speed": 11.7,
-      "wind_direction": 346
+      "weather_code": 51,
+      "wind_speed": 15.4,
+      "wind_direction": 354
     },
     "today": {
-      "temp_min": 11.9,
-      "temp_max": 17.2,
-      "precipitation_probability": 73,
-      "uv_index": 1.15,
-      "sunrise": "2026-12-18T07:01",
-      "sunset": "2026-12-18T17:45"
+      "temp_min": 8.1,
+      "temp_max": 13.4,
+      "precipitation_probability": 90,
+      "uv_index": 0.65,
+      "sunrise": "2026-12-19T07:02",
+      "sunset": "2026-12-19T17:45"
     }
   },
   "fuel": [
@@ -48,74 +48,74 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "本周看什么 | 最近值得一看的 9 部作品",
+    "具透 Plus：近期你可能感兴趣的小众硬件和外设",
     "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
     "11月音乐精选：听这6张专辑，开启新的缘分",
     "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
     "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
     "淘宝开店两年多，我开始用 AI 打理自己的生意",
-    "趁着年底，我们把几款复古周边做成了盲盒",
-    "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
-    "派早报：Google 发布决策模型 Gemini Decision 2 等"
+    "趁着年底，我们把几款复古周边做成了盲盒"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "吴宜泽4:0张安达"
+      "title": "“尊界V800事件”调查结果发布"
     },
     {
       "platform": "抖音",
-      "title": "苹果收紧Apple账户限制"
+      "title": "特朗普警告韩国不给钱就撤军"
     },
     {
       "platform": "抖音",
-      "title": "今年粮食总产量1.4447万亿斤"
+      "title": "中央农村工作会议释放三个信号"
     },
     {
       "platform": "抖音",
-      "title": "詹姆斯再现双手滑翔暴扣"
+      "title": "江汽集团致歉"
     },
     {
       "platform": "抖音",
-      "title": "就好像你曾在我隔壁的班级"
+      "title": "2027考研开考"
     },
     {
       "platform": "头条",
-      "title": "今冬首个暴雪橙警来了"
+      "title": "1块刹车踏板江淮汽车交了200亿学费"
     },
     {
       "platform": "头条",
-      "title": "李斌：明年计划部署近200家线下门店"
+      "title": "吉林：发生重大事故县党政一把手停职"
     },
     {
       "platform": "头条",
-      "title": "沃野“耕”新好“丰”景"
+      "title": "把基础筑牢 向农业强国迈进"
     },
     {
       "platform": "头条",
-      "title": "日本通过新版“安保三文件”"
+      "title": "人民日报评尊界事件"
     },
     {
       "platform": "头条",
-      "title": "人民日报谈百万捐款实为1毛"
+      "title": "广东加入全国下雪群聊"
     },
     {
       "platform": "百度",
-      "title": "2026年中美元首互动的重要时刻"
+      "title": "千里沃野 向“新”而生"
     }
   ],
   "today_in_history": [
     {
-      "year": "1865",
-      "title": "美国废除奴隶制"
+      "year": "1280",
+      "title": "元朝颁行著名天文学家郭守敬的《授时历》"
     },
     {
-      "year": "1882",
-      "title": "中国近代民主革命家、军事家蔡锷出生"
+      "year": "1742",
+      "title": "瑞典著名化学家舍勒出生"
     },
     {
-      "year": "1939",
-      "title": "昆仑关战役开始，中国军队击败日本军队"
+      "year": "1898",
+      "title": "中国作家、文学史家郑振铎出生"
     }
   ]
 }

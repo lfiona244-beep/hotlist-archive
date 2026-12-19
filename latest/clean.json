@@ -1,128 +1,154 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T15:44:25.309312+08:00",
-  "total_raw": 59,
-  "total_cleaned": 58,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T15:27:44.634766+08:00",
+  "total_raw": 60,
+  "total_cleaned": 56,
   "category_stats": {
-    "其他": 45,
-    "科技": 3,
-    "生活": 1,
-    "娱乐": 1,
-    "社会": 7,
-    "财经": 1
+    "科技": 5,
+    "其他": 37,
+    "社会": 4,
+    "生活": 3,
+    "娱乐": 6,
+    "体育": 1
   },
   "hotspot": [
     {
-      "title": "日本通过新版“安保三文件”",
+      "title": "“尊界V800事件”调查结果发布",
       "platforms": [
-        "toutiao",
+        "douyin",
         "baidu"
-      ],
-      "category": "其他"
-    }
-  ],
-  "top_trending": [
-    {
-      "title": "今冬首个暴雪橙警来了",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "李斌：明年计划部署近200家线下门店",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "沃野“耕”新好“丰”景",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "日本通过新版“安保三文件”",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "人民日报谈百万捐款实为1毛",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "离婚没谈拢男子踹死妻子抛尸",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "娱乐"
-    },
-    {
-      "title": "卢卡申科：西方企图在俄开辟第二战线",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "央企高管泄露内幕给准女婿双双获刑",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "卢拉称去趟洗手间回来宣言就通过了",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "男子上厕所突发主动脉夹层",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "编造涉地震谣言 多人被处罚",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "吴宜泽4:0张安达",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "苹果收紧Apple账户限制",
-      "platforms": [
-        "douyin"
       ],
       "category": "科技"
     },
     {
-      "title": "今年粮食总产量1.4447万亿斤",
+      "title": "江汽集团致歉",
+      "platforms": [
+        "douyin",
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "人民日报评尊界事件",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "女大学生泼咖啡 高校通报为何难服众",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "社会"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "1块刹车踏板江淮汽车交了200亿学费",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "生活"
+    },
+    {
+      "title": "吉林：发生重大事故县党政一把手停职",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "“尊界V800事件”调查结果发布",
+      "platforms": [
+        "douyin",
+        "baidu"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "特朗普警告韩国不给钱就撤军",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "詹姆斯再现双手滑翔暴扣",
+      "title": "把基础筑牢 向农业强国迈进",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "中央农村工作会议释放三个信号",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "江汽集团致歉",
+      "platforms": [
+        "douyin",
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "2027考研开考",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "小个子的跨年穿搭",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "生活"
+    },
+    {
+      "title": "人民日报评尊界事件",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "广东加入全国下雪群聊",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "周末熟人见面不咕嘟",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "今年考研政治难吗",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "雪中徐家军全员硬骨头",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "10后最强小孩哥硬碰许涛",
       "platforms": [
         "douyin"
       ],
@@ -130,70 +156,70 @@
     }
   ],
   "news": [
+    "本周看什么 | 最近值得一看的 9 部作品",
+    "具透 Plus：近期你可能感兴趣的小众硬件和外设",
     "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
     "11月音乐精选：听这6张专辑，开启新的缘分",
     "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
     "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
     "淘宝开店两年多，我开始用 AI 打理自己的生意",
-    "趁着年底，我们把几款复古周边做成了盲盒",
-    "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
-    "派早报：Google 发布决策模型 Gemini Decision 2 等"
+    "趁着年底，我们把几款复古周边做成了盲盒"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "《人间异想计划》序章：缝补的爱与未达之愿 | 首测招募开启",
-      "author": "人间异想计划",
-      "play": 1221185
-    },
-    {
-      "title": "《我家闹人了》",
+      "title": "《你看我像啥》",
       "author": "Flicker2045",
-      "play": 806747
+      "play": 3519033
     },
     {
-      "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
-      "author": "时命AIGC",
-      "play": 331784
+      "title": "雾失楼台渡迷津丨江南全新区域「姑苏泽」12月25日上线",
+      "author": "燕云十六声官方",
+      "play": 588230
     },
     {
-      "title": "【独家】《第一序列 第二季》第2集 齐天大圣【12月国创】",
+      "title": "“雨爱，但是冻雨”",
+      "author": "十五的月亮廿九圆",
+      "play": 2966926
+    },
+    {
+      "title": "【独家】《凡人修仙传之慕兰之战》第29集【总第205集】",
       "author": "哔哩哔哩国创",
-      "play": 856955
+      "play": 2346641
     },
     {
-      "title": "taffy什么都不会！但是taffy可以学！",
-      "author": "永雏塔菲",
-      "play": 481632
+      "title": "承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】",
+      "author": "在下老酷",
+      "play": 1013227
     },
     {
-      "title": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
-      "author": "Crazy-face",
-      "play": 1378852
+      "title": "-30°C中俄边境，东北人vs俄罗斯人，没想到倒霉的是我...",
+      "author": "盗月社食遇记",
+      "play": 637935
     },
     {
-      "title": "《鸣潮》共鸣者战斗演示 | 安娜",
-      "author": "鸣潮",
-      "play": 366077
+      "title": "2026年的3D打印，进化成什么样了？",
+      "author": "影视飓风",
+      "play": 2116433
     },
     {
-      "title": "以色列新总理何许人也",
-      "author": "燕三嘤嘤嘤",
-      "play": 417379
+      "title": "我做了一个裸眼3D体感游戏，对战DeepSeek大肥鱼！",
+      "author": "epcdiy",
+      "play": 632819
     }
   ],
   "zhihu_daily": [
     {
-      "title": "给熊化个熊猫妆，能从外貌上分辨出来不是熊猫吗？"
+      "title": "为什么大部分科幻作品里，飞船的舰桥、指挥室、驾驶室这些重要部位都是外露而且很明显？"
     },
     {
-      "title": "自助餐这种餐饮形式最早起源于哪里？"
+      "title": "你无意间做过哪些好事？"
     },
     {
-      "title": "为啥没有人说散装河北？"
+      "title": "为什么中国人能占据着世界最好的一块土地？"
     },
     {
-      "title": "瞎扯 · 如何正确地吐槽"
+      "title": "为什么栏杆上堆起的雪是周期性的？"
     }
   ]
 }
