@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-18",
-  "total": 136,
-  "available": 78,
-  "available_rate": 57.4,
+  "date": "2026-12-19",
+  "total": 137,
+  "available": 75,
+  "available_rate": 54.7,
   "categories": {
-    "online_video": 54,
+    "online_video": 55,
     "video_app": 7,
     "subtitles": 4,
     "player": 8,
@@ -80,11 +80,23 @@
       "status": "unreachable"
     },
     {
+      "name": "肥猫",
+      "status": "unreachable"
+    },
+    {
+      "name": "肥猫",
+      "status": "unreachable"
+    },
+    {
       "name": "创享影视",
       "status": "unreachable"
     },
     {
-      "name": "BD电影首发",
+      "name": "饭搭子影视",
+      "status": "unreachable"
+    },
+    {
+      "name": "简云影视",
       "status": "unreachable"
     },
     {
@@ -93,14 +105,6 @@
     },
     {
       "name": "歪比巴卜",
-      "status": "unreachable"
-    },
-    {
-      "name": "开心影院",
-      "status": "unreachable"
-    },
-    {
-      "name": "可可影视",
       "status": "unreachable"
     }
   ]
