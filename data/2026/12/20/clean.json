@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T15:36:03.859898+08:00",
+  "total_raw": 60,
+  "total_cleaned": 57,
+  "category_stats": {
+    "社会": 3,
+    "其他": 44,
+    "体育": 2,
+    "娱乐": 5,
+    "科技": 1,
+    "生活": 2
+  },
+  "hotspot": [
+    {
+      "title": "养老金明年将适当提高",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "全球农产品出口商青睐中国大市场",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "女子坐绿皮车劝阻吸烟被列车长驳回",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "考研数学结束",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "湖人114:106战胜掘金",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "“冰雪热”解锁新玩法",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "全网沦陷雪中悍刀行",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "澳门回归祖国27周年",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "晴西湖雨西湖又见雪西湖",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "跨年烟花去哪看",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "弗拉格48分率独行侠大胜公牛",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "吴宜泽6:5希金斯晋级决赛",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "体育"
+    },
+    {
+      "title": "抖音落日合唱派对宁波场直播",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "特鲁索娃产后复出夺全俄冠军",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "体育"
+    },
+    {
+      "title": "曼城2:1赫尔城",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "热敏纸经常摸会致癌吗",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "2026南宁马拉松开跑",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "歌手伍佳丽病逝年仅40岁",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "娱乐"
+    }
+  ],
+  "news": [
+    "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+    "装了啥：少数派编辑部的年度应用",
+    "中国古代寺庙认神指南",
+    "本周看什么 | 最近值得一看的 9 部作品",
+    "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+    "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+    "11月音乐精选：听这6张专辑，开启新的缘分",
+    "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
+      "author": "崩坏星穹铁道",
+      "play": 1070758
+    },
+    {
+      "title": "扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】",
+      "author": "邱哥爱剪辑",
+      "play": 1411855
+    },
+    {
+      "title": "在宿舍举办了一场校运会！",
+      "author": "小叮当的伙伴们",
+      "play": 4715525
+    },
+    {
+      "title": "【独家】牧神记 第114集 父与子",
+      "author": "哔哩哔哩国创",
+      "play": 918921
+    },
+    {
+      "title": "《鸣潮》共鸣者「安娜」PV | 筹码",
+      "author": "鸣潮",
+      "play": 444299
+    },
+    {
+      "title": "小时候我就这样打架",
+      "author": "乐吔chckW7X",
+      "play": 791580
+    },
+    {
+      "title": "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】",
+      "author": "王与也行",
+      "play": 928650
+    },
+    {
+      "title": "保持安静，直到好运来",
+      "author": "W47-可爱者甚凡",
+      "play": 986155
+    }
+  ],
+  "zhihu_daily": [
+    {
+      "title": "其实冷冻也可以杀菌为什么大家都在喝高温杀菌的水，很少有人喝冷冻杀菌的水？"
+    },
+    {
+      "title": "发卫星时为什么不把卫星做成炮弹，一炮打上太空?"
+    },
+    {
+      "title": "武汉一公园请五十只「打工鸭」上岗，专吃福寿螺，园方呼吁游客切勿投喂以免鸭群偷懒，效果咋样？能吃干净吗？"
+    },
+    {
+      "title": "《我的叔叔于勒》里为什么说吃牡蛎非常优雅高贵?"
+    }
+  ]
+}

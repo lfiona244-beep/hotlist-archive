@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T15:27:34.999755+08:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T15:35:53.653571+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,23 +8,23 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-19T15:15",
+    "fetched_at": "2026-12-20T15:30",
     "current": {
-      "temperature": 10.9,
-      "feels_like": 7.9,
-      "humidity": 78,
-      "condition": "毛毛雨",
-      "weather_code": 51,
-      "wind_speed": 15.4,
-      "wind_direction": 354
+      "temperature": 11.8,
+      "feels_like": 7.4,
+      "humidity": 55,
+      "condition": "晴",
+      "weather_code": 0,
+      "wind_speed": 18.6,
+      "wind_direction": 2
     },
     "today": {
-      "temp_min": 8.1,
-      "temp_max": 13.4,
-      "precipitation_probability": 90,
-      "uv_index": 0.65,
-      "sunrise": "2026-12-19T07:02",
-      "sunset": "2026-12-19T17:45"
+      "temp_min": 6.1,
+      "temp_max": 11.7,
+      "precipitation_probability": 47,
+      "uv_index": 5.4,
+      "sunrise": "2026-12-20T07:02",
+      "sunset": "2026-12-20T17:45"
     }
   },
   "fuel": [
@@ -48,74 +48,74 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+    "装了啥：少数派编辑部的年度应用",
+    "中国古代寺庙认神指南",
     "本周看什么 | 最近值得一看的 9 部作品",
     "具透 Plus：近期你可能感兴趣的小众硬件和外设",
     "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
     "11月音乐精选：听这6张专辑，开启新的缘分",
-    "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
-    "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
-    "淘宝开店两年多，我开始用 AI 打理自己的生意",
-    "趁着年底，我们把几款复古周边做成了盲盒"
+    "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "“尊界V800事件”调查结果发布"
+      "title": "考研数学结束"
     },
     {
       "platform": "抖音",
-      "title": "特朗普警告韩国不给钱就撤军"
+      "title": "湖人114:106战胜掘金"
     },
     {
       "platform": "抖音",
-      "title": "中央农村工作会议释放三个信号"
+      "title": "“冰雪热”解锁新玩法"
     },
     {
       "platform": "抖音",
-      "title": "江汽集团致歉"
+      "title": "全网沦陷雪中悍刀行"
     },
     {
       "platform": "抖音",
-      "title": "2027考研开考"
+      "title": "澳门回归祖国27周年"
     },
     {
       "platform": "头条",
-      "title": "1块刹车踏板江淮汽车交了200亿学费"
+      "title": "养老金明年将适当提高"
     },
     {
       "platform": "头条",
-      "title": "吉林：发生重大事故县党政一把手停职"
+      "title": "挣2.7亿发1.8亿老板：我来了就发钱"
     },
     {
       "platform": "头条",
-      "title": "把基础筑牢 向农业强国迈进"
+      "title": "全球农产品出口商青睐中国大市场"
     },
     {
       "platform": "头条",
-      "title": "人民日报评尊界事件"
+      "title": "脑瘫女孩被帅小伙倒追已结婚怀孕"
     },
     {
       "platform": "头条",
-      "title": "广东加入全国下雪群聊"
+      "title": "全网最爱发钱老板回应避税质疑"
     },
     {
       "platform": "百度",
-      "title": "千里沃野 向“新”而生"
+      "title": "勇立潮头共扬帆"
     }
   ],
   "today_in_history": [
     {
-      "year": "1280",
-      "title": "元朝颁行著名天文学家郭守敬的《授时历》"
+      "year": "753",
+      "title": "唐代高僧鉴真东渡日本"
     },
     {
-      "year": "1742",
-      "title": "瑞典著名化学家舍勒出生"
+      "year": "1722",
+      "title": "清朝第四位皇帝圣祖仁皇帝爱新觉罗·玄烨驾崩"
     },
     {
-      "year": "1898",
-      "title": "中国作家、文学史家郑振铎出生"
+      "year": "1876",
+      "title": "美国天文学家沃尔特·西德尼·亚当斯出生"
     }
   ]
 }
