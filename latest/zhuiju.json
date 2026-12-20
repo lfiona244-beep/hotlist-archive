@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "total": 137,
-  "available": 75,
-  "available_rate": 54.7,
+  "available": 78,
+  "available_rate": 56.9,
   "categories": {
     "online_video": 55,
     "video_app": 7,
@@ -80,14 +80,6 @@
       "status": "unreachable"
     },
     {
-      "name": "肥猫",
-      "status": "unreachable"
-    },
-    {
-      "name": "肥猫",
-      "status": "unreachable"
-    },
-    {
       "name": "创享影视",
       "status": "unreachable"
     },
@@ -96,15 +88,19 @@
       "status": "unreachable"
     },
     {
-      "name": "简云影视",
-      "status": "unreachable"
-    },
-    {
       "name": "追影",
       "status": "unreachable"
     },
     {
       "name": "歪比巴卜",
+      "status": "unreachable"
+    },
+    {
+      "name": "开心影院",
+      "status": "unreachable"
+    },
+    {
+      "name": "可可影视",
       "status": "unreachable"
     }
   ]
