@@ -1,27 +1,19 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T15:36:03.859898+08:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T16:23:45.116570+08:00",
   "total_raw": 60,
-  "total_cleaned": 57,
+  "total_cleaned": 58,
   "category_stats": {
-    "社会": 3,
-    "其他": 44,
-    "体育": 2,
-    "娱乐": 5,
-    "科技": 1,
-    "生活": 2
+    "其他": 42,
+    "科技": 3,
+    "社会": 6,
+    "生活": 4,
+    "财经": 2,
+    "娱乐": 1
   },
   "hotspot": [
     {
-      "title": "养老金明年将适当提高",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "社会"
-    },
-    {
-      "title": "全球农产品出口商青睐中国大市场",
+      "title": "新郎新娘伴郎伴娘个个肌肉扎实",
       "platforms": [
         "toutiao",
         "baidu"
@@ -29,186 +21,174 @@
       "category": "其他"
     },
     {
-      "title": "女子坐绿皮车劝阻吸烟被列车长驳回",
+      "title": "毛宁向世界分享AI复原后的圆明园",
       "platforms": [
         "toutiao",
         "baidu"
       ],
-      "category": "其他"
+      "category": "科技"
     }
   ],
   "top_trending": [
     {
-      "title": "考研数学结束",
+      "title": "中国篮协2人被查",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "台南竟给安倍晋三立铜像",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "新质生产力等重点领域投资较快增长",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "跟着节气过日子：冬至阴极一阳生",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "87版红楼梦晴雯扮演者安雯去世",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "湖人114:106战胜掘金",
+      "title": "上海清退几万辆网约车？官方回应",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "吴宜泽9:3击败周跃龙夺冠",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "“冰雪热”解锁新玩法",
+      "title": "住房消费政策组合拳持续发力",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "勇士116:101逆转雄鹿",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "全网沦陷雪中悍刀行",
+      "title": "阿森纳3:2击败曼联",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "澳门回归祖国27周年",
+      "title": "年末聚会穿搭没有对手",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "生活"
+    },
+    {
+      "title": "新郎新娘伴郎伴娘个个肌肉扎实",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "87版红楼梦宝玉转幕后 宝钗赴海外",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "送一杯奶茶给2026收个官",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "晴西湖雨西湖又见雪西湖",
+      "title": "江寻千学习竹海飞人",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
-    },
-    {
-      "title": "跨年烟花去哪看",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "弗拉格48分率独行侠大胜公牛",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "吴宜泽6:5希金斯晋级决赛",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "体育"
-    },
-    {
-      "title": "抖音落日合唱派对宁波场直播",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "特鲁索娃产后复出夺全俄冠军",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "体育"
-    },
-    {
-      "title": "曼城2:1赫尔城",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "热敏纸经常摸会致癌吗",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "2026南宁马拉松开跑",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "歌手伍佳丽病逝年仅40岁",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "娱乐"
     }
   ],
   "news": [
+    "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+    "一起盘算盘算，2026 到底哪家盘划算？",
+    "派早报：Anthropic 宣布扩大 Claude 安全限制",
     "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
     "装了啥：少数派编辑部的年度应用",
     "中国古代寺庙认神指南",
     "本周看什么 | 最近值得一看的 9 部作品",
-    "具透 Plus：近期你可能感兴趣的小众硬件和外设",
-    "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-    "11月音乐精选：听这6张专辑，开启新的缘分",
-    "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等"
+    "具透 Plus：近期你可能感兴趣的小众硬件和外设"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
-      "author": "崩坏星穹铁道",
-      "play": 1070758
+      "title": "“再来一次”",
+      "author": "不存在的86丶",
+      "play": 713924
     },
     {
-      "title": "扎啤者联盟5（速通剧情mj宇宙版）【AI整活放映厅】",
-      "author": "邱哥爱剪辑",
-      "play": 1411855
+      "title": "超人嘘嘘模拟器",
+      "author": "拧不动啊真拧不动",
+      "play": 2402290
     },
     {
-      "title": "在宿舍举办了一场校运会！",
-      "author": "小叮当的伙伴们",
-      "play": 4715525
+      "title": "根本没有这样的联动方式！！！！！",
+      "author": "浑身头疼口牙",
+      "play": 722218
     },
     {
-      "title": "【独家】牧神记 第114集 父与子",
-      "author": "哔哩哔哩国创",
-      "play": 918921
+      "title": "天理看好了，打个响指你不炸了么？",
+      "author": "白银新手",
+      "play": 711265
     },
     {
-      "title": "《鸣潮》共鸣者「安娜」PV | 筹码",
-      "author": "鸣潮",
-      "play": 444299
+      "title": "【汪汪队立大功大电影3：勇闯恐龙岛】汪汪队是驯龙高手！",
+      "author": "哔哩哔哩电影",
+      "play": 295921
     },
     {
-      "title": "小时候我就这样打架",
-      "author": "乐吔chckW7X",
-      "play": 791580
+      "title": "捡的石头，雕刻完，希望能助我激活系统",
+      "author": "小梨家的和田玉",
+      "play": 557210
     },
     {
-      "title": "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】",
-      "author": "王与也行",
-      "play": 928650
+      "title": "倘若我分别不用笔、墨、纸、砚、手写字呢？",
+      "author": "千屿安-",
+      "play": 1853884
     },
     {
-      "title": "保持安静，直到好运来",
-      "author": "W47-可爱者甚凡",
-      "play": 986155
+      "title": "脑婆，你带我走吧带我走吧！！！【泛式】",
+      "author": "泛式",
+      "play": 1608023
     }
   ],
-  "zhihu_daily": [
-    {
-      "title": "其实冷冻也可以杀菌为什么大家都在喝高温杀菌的水，很少有人喝冷冻杀菌的水？"
-    },
-    {
-      "title": "发卫星时为什么不把卫星做成炮弹，一炮打上太空?"
-    },
-    {
-      "title": "武汉一公园请五十只「打工鸭」上岗，专吃福寿螺，园方呼吁游客切勿投喂以免鸭群偷懒，效果咋样？能吃干净吗？"
-    },
-    {
-      "title": "《我的叔叔于勒》里为什么说吃牡蛎非常优雅高贵?"
-    }
-  ]
+  "zhihu_daily": []
 }

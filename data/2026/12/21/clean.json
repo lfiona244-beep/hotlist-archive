@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T16:23:45.116570+08:00",
+  "total_raw": 60,
+  "total_cleaned": 58,
+  "category_stats": {
+    "其他": 42,
+    "科技": 3,
+    "社会": 6,
+    "生活": 4,
+    "财经": 2,
+    "娱乐": 1
+  },
+  "hotspot": [
+    {
+      "title": "新郎新娘伴郎伴娘个个肌肉扎实",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "毛宁向世界分享AI复原后的圆明园",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "科技"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "中国篮协2人被查",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "台南竟给安倍晋三立铜像",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "新质生产力等重点领域投资较快增长",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "跟着节气过日子：冬至阴极一阳生",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "87版红楼梦晴雯扮演者安雯去世",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "上海清退几万辆网约车？官方回应",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "吴宜泽9:3击败周跃龙夺冠",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "住房消费政策组合拳持续发力",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "勇士116:101逆转雄鹿",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "阿森纳3:2击败曼联",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "年末聚会穿搭没有对手",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "生活"
+    },
+    {
+      "title": "新郎新娘伴郎伴娘个个肌肉扎实",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "87版红楼梦宝玉转幕后 宝钗赴海外",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "送一杯奶茶给2026收个官",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "江寻千学习竹海飞人",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+    "一起盘算盘算，2026 到底哪家盘划算？",
+    "派早报：Anthropic 宣布扩大 Claude 安全限制",
+    "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+    "装了啥：少数派编辑部的年度应用",
+    "中国古代寺庙认神指南",
+    "本周看什么 | 最近值得一看的 9 部作品",
+    "具透 Plus：近期你可能感兴趣的小众硬件和外设"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "“再来一次”",
+      "author": "不存在的86丶",
+      "play": 713924
+    },
+    {
+      "title": "超人嘘嘘模拟器",
+      "author": "拧不动啊真拧不动",
+      "play": 2402290
+    },
+    {
+      "title": "根本没有这样的联动方式！！！！！",
+      "author": "浑身头疼口牙",
+      "play": 722218
+    },
+    {
+      "title": "天理看好了，打个响指你不炸了么？",
+      "author": "白银新手",
+      "play": 711265
+    },
+    {
+      "title": "【汪汪队立大功大电影3：勇闯恐龙岛】汪汪队是驯龙高手！",
+      "author": "哔哩哔哩电影",
+      "play": 295921
+    },
+    {
+      "title": "捡的石头，雕刻完，希望能助我激活系统",
+      "author": "小梨家的和田玉",
+      "play": 557210
+    },
+    {
+      "title": "倘若我分别不用笔、墨、纸、砚、手写字呢？",
+      "author": "千屿安-",
+      "play": 1853884
+    },
+    {
+      "title": "脑婆，你带我走吧带我走吧！！！【泛式】",
+      "author": "泛式",
+      "play": 1608023
+    }
+  ],
+  "zhihu_daily": []
+}

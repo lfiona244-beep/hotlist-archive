@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T16:23:25.878263+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-21T16:15",
+    "current": {
+      "temperature": 13.0,
+      "feels_like": 10.9,
+      "humidity": 54,
+      "condition": "晴",
+      "weather_code": 0,
+      "wind_speed": 4.5,
+      "wind_direction": 360
+    },
+    "today": {
+      "temp_min": 4.1,
+      "temp_max": 13.1,
+      "precipitation_probability": 0,
+      "uv_index": 5.4,
+      "sunrise": "2026-12-21T07:03",
+      "sunset": "2026-12-21T17:46"
+    }
+  },
+  "fuel": null,
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+    "一起盘算盘算，2026 到底哪家盘划算？",
+    "派早报：Anthropic 宣布扩大 Claude 安全限制",
+    "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+    "装了啥：少数派编辑部的年度应用",
+    "中国古代寺庙认神指南",
+    "本周看什么 | 最近值得一看的 9 部作品",
+    "具透 Plus：近期你可能感兴趣的小众硬件和外设"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "87版红楼梦晴雯扮演者安雯去世"
+    },
+    {
+      "platform": "抖音",
+      "title": "吴宜泽9:3击败周跃龙夺冠"
+    },
+    {
+      "platform": "抖音",
+      "title": "住房消费政策组合拳持续发力"
+    },
+    {
+      "platform": "抖音",
+      "title": "勇士116:101逆转雄鹿"
+    },
+    {
+      "platform": "抖音",
+      "title": "阿森纳3:2击败曼联"
+    },
+    {
+      "platform": "头条",
+      "title": "中国篮协2人被查"
+    },
+    {
+      "platform": "头条",
+      "title": "台南竟给安倍晋三立铜像"
+    },
+    {
+      "platform": "头条",
+      "title": "新质生产力等重点领域投资较快增长"
+    },
+    {
+      "platform": "头条",
+      "title": "跟着节气过日子：冬至阴极一阳生"
+    },
+    {
+      "platform": "头条",
+      "title": "上海清退几万辆网约车？官方回应"
+    },
+    {
+      "platform": "百度",
+      "title": "让愿担当、敢担当、善担当蔚然成风"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1897",
+      "title": "中国近代教育家罗家伦出生"
+    },
+    {
+      "year": "1908",
+      "title": "阿拉伯国家最早创办的大学——开罗大学成立"
+    },
+    {
+      "year": "1908",
+      "title": "植物病理学家、农业教育家魏景超出生"
+    }
+  ]
+}
