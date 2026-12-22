@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "total": 137,
-  "available": 79,
-  "available_rate": 57.7,
+  "available": 83,
+  "available_rate": 60.6,
   "categories": {
     "online_video": 55,
     "video_app": 7,
@@ -54,25 +54,21 @@
       "status": "受限 HTTP 403"
     },
     {
-      "name": "影猫仓库",
-      "status": "受限 HTTP 403"
-    },
-    {
       "name": "Kodi",
       "status": "受限 HTTP 403"
     },
     {
       "name": "BtGoogle",
       "status": "受限 HTTP 403"
+    },
+    {
+      "name": "BD影视聚合",
+      "status": "受限 HTTP 403"
     }
   ],
   "broken": [
     {
       "name": "白嫖者联盟",
-      "status": "unreachable"
-    },
-    {
-      "name": "好好看",
       "status": "unreachable"
     },
     {
@@ -97,10 +93,6 @@
     },
     {
       "name": "开心影院",
-      "status": "unreachable"
-    },
-    {
-      "name": "可可影视",
       "status": "unreachable"
     }
   ]
