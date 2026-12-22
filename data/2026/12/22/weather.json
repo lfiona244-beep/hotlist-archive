@@ -1,0 +1,26 @@
+{
+  "source": "open-meteo",
+  "location": {
+    "name": "广州",
+    "lat": 23.13,
+    "lon": 113.26
+  },
+  "fetched_at": "2026-12-22T16:15",
+  "current": {
+    "temperature": 14.9,
+    "feels_like": 13.3,
+    "humidity": 65,
+    "condition": "阴",
+    "weather_code": 3,
+    "wind_speed": 7.5,
+    "wind_direction": 349
+  },
+  "today": {
+    "temp_min": 9.0,
+    "temp_max": 15.0,
+    "precipitation_probability": 12,
+    "uv_index": 5.45,
+    "sunrise": "2026-12-22T07:03",
+    "sunset": "2026-12-22T17:46"
+  }
+}

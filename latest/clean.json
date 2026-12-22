@@ -1,114 +1,37 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T16:23:45.116570+08:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T16:28:32.247240+08:00",
   "total_raw": 60,
-  "total_cleaned": 58,
+  "total_cleaned": 59,
   "category_stats": {
-    "其他": 42,
-    "科技": 3,
-    "社会": 6,
-    "生活": 4,
-    "财经": 2,
-    "娱乐": 1
+    "其他": 49,
+    "游戏": 1,
+    "社会": 4,
+    "体育": 1,
+    "财经": 1,
+    "科技": 1,
+    "娱乐": 2
   },
   "hotspot": [
     {
-      "title": "新郎新娘伴郎伴娘个个肌肉扎实",
+      "title": "俄罗斯已邀请泽连斯基赴莫斯科",
       "platforms": [
         "toutiao",
         "baidu"
       ],
       "category": "其他"
-    },
-    {
-      "title": "毛宁向世界分享AI复原后的圆明园",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "科技"
     }
   ],
   "top_trending": [
     {
-      "title": "中国篮协2人被查",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "台南竟给安倍晋三立铜像",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "新质生产力等重点领域投资较快增长",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "财经"
-    },
-    {
-      "title": "跟着节气过日子：冬至阴极一阳生",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "87版红楼梦晴雯扮演者安雯去世",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "上海清退几万辆网约车？官方回应",
+      "title": "银行回应存12万点钞机震落1700元",
       "platforms": [
         "toutiao"
       ],
       "category": "社会"
     },
     {
-      "title": "吴宜泽9:3击败周跃龙夺冠",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "住房消费政策组合拳持续发力",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "社会"
-    },
-    {
-      "title": "勇士116:101逆转雄鹿",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "阿森纳3:2击败曼联",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "年末聚会穿搭没有对手",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "生活"
-    },
-    {
-      "title": "新郎新娘伴郎伴娘个个肌肉扎实",
+      "title": "俄罗斯已邀请泽连斯基赴莫斯科",
       "platforms": [
         "toutiao",
         "baidu"
@@ -116,21 +39,91 @@
       "category": "其他"
     },
     {
-      "title": "87版红楼梦宝玉转幕后 宝钗赴海外",
+      "title": "“三农”向好传暖意",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "送一杯奶茶给2026收个官",
+      "title": "41名员工替公司背贷5000万",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "刘国梁现场观看女儿比赛",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "体育"
+    },
+    {
+      "title": "台南安倍铜像放山上区 刺客也姓山上",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "美特斯邦威面临退市危机",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "冬至四不做五不吃",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "杨瀚森复出砍4分2篮板2助攻",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "江寻千学习竹海飞人",
+      "title": "耐克终止与杜兰特合作",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "我国快递年业务量突破2000亿件",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "星舰第16次试飞发射成功",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "河南造摩托卖到全世界",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "冬至我就这样发",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "白昼最短幸福最长",
       "platforms": [
         "douyin"
       ],
@@ -138,56 +131,56 @@
     }
   ],
   "news": [
+    "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+    "回顾 2026 这一年，我的远程工作、开源与商业化",
+    "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+    "派评 | 近期值得关注的 App",
     "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
     "一起盘算盘算，2026 到底哪家盘划算？",
     "派早报：Anthropic 宣布扩大 Claude 安全限制",
-    "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
-    "装了啥：少数派编辑部的年度应用",
-    "中国古代寺庙认神指南",
-    "本周看什么 | 最近值得一看的 9 部作品",
-    "具透 Plus：近期你可能感兴趣的小众硬件和外设"
+    "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "“再来一次”",
-      "author": "不存在的86丶",
-      "play": 713924
+      "title": "为什么水渍干了总会留个圈？水：我画地为牢啊毕导",
+      "author": "毕的二阶导",
+      "play": 462399
     },
     {
-      "title": "超人嘘嘘模拟器",
-      "author": "拧不动啊真拧不动",
-      "play": 2402290
+      "title": "《七界梦谭》公测定档1月8日 | 请神赴会，此生无忧",
+      "author": "七界梦谭",
+      "play": 1541244
     },
     {
-      "title": "根本没有这样的联动方式！！！！！",
-      "author": "浑身头疼口牙",
-      "play": 722218
+      "title": "《万家一巷》第一回｜一根面，三百里",
+      "author": "令狐本狐ovo",
+      "play": 1956789
     },
     {
-      "title": "天理看好了，打个响指你不炸了么？",
-      "author": "白银新手",
-      "play": 711265
+      "title": "妈妈，只求你平安喜乐：",
+      "author": "龙女仆加的小林酱",
+      "play": 1166516
     },
     {
-      "title": "【汪汪队立大功大电影3：勇闯恐龙岛】汪汪队是驯龙高手！",
-      "author": "哔哩哔哩电影",
-      "play": 295921
+      "title": "STN 收钱办事游戏大奖",
+      "author": "STN工作室",
+      "play": 628691
     },
     {
-      "title": "捡的石头，雕刻完，希望能助我激活系统",
-      "author": "小梨家的和田玉",
-      "play": 557210
+      "title": "《全自动考试》",
+      "author": "伤心欲茄222",
+      "play": 279098
     },
     {
-      "title": "倘若我分别不用笔、墨、纸、砚、手写字呢？",
-      "author": "千屿安-",
-      "play": 1853884
+      "title": "【终末地】2.0新版本玩法首曝！模拟经营+破碎协议     |魔法Zc目录",
+      "author": "魔法Zc目录",
+      "play": 330511
     },
     {
-      "title": "脑婆，你带我走吧带我走吧！！！【泛式】",
-      "author": "泛式",
-      "play": 1608023
+      "title": "逆天小游戏2438",
+      "author": "小白云玩游戏",
+      "play": 1481549
     }
   ],
   "zhihu_daily": []

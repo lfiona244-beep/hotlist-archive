@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T16:23:25.878263+08:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T16:28:14.278469+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,97 +8,97 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-21T16:15",
+    "fetched_at": "2026-12-22T16:15",
     "current": {
-      "temperature": 13.0,
-      "feels_like": 10.9,
-      "humidity": 54,
-      "condition": "晴",
-      "weather_code": 0,
-      "wind_speed": 4.5,
-      "wind_direction": 360
+      "temperature": 14.9,
+      "feels_like": 13.3,
+      "humidity": 65,
+      "condition": "阴",
+      "weather_code": 3,
+      "wind_speed": 7.5,
+      "wind_direction": 349
     },
     "today": {
-      "temp_min": 4.1,
-      "temp_max": 13.1,
-      "precipitation_probability": 0,
-      "uv_index": 5.4,
-      "sunrise": "2026-12-21T07:03",
-      "sunset": "2026-12-21T17:46"
+      "temp_min": 9.0,
+      "temp_max": 15.0,
+      "precipitation_probability": 12,
+      "uv_index": 5.45,
+      "sunrise": "2026-12-22T07:03",
+      "sunset": "2026-12-22T17:46"
     }
   },
   "fuel": null,
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+    "回顾 2026 这一年，我的远程工作、开源与商业化",
+    "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+    "派评 | 近期值得关注的 App",
     "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
     "一起盘算盘算，2026 到底哪家盘划算？",
     "派早报：Anthropic 宣布扩大 Claude 安全限制",
-    "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
-    "装了啥：少数派编辑部的年度应用",
-    "中国古代寺庙认神指南",
-    "本周看什么 | 最近值得一看的 9 部作品",
-    "具透 Plus：近期你可能感兴趣的小众硬件和外设"
+    "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "87版红楼梦晴雯扮演者安雯去世"
+      "title": "杨瀚森复出砍4分2篮板2助攻"
     },
     {
       "platform": "抖音",
-      "title": "吴宜泽9:3击败周跃龙夺冠"
+      "title": "耐克终止与杜兰特合作"
     },
     {
       "platform": "抖音",
-      "title": "住房消费政策组合拳持续发力"
+      "title": "我国快递年业务量突破2000亿件"
     },
     {
       "platform": "抖音",
-      "title": "勇士116:101逆转雄鹿"
+      "title": "星舰第16次试飞发射成功"
     },
     {
       "platform": "抖音",
-      "title": "阿森纳3:2击败曼联"
+      "title": "冬至我就这样发"
     },
     {
       "platform": "头条",
-      "title": "中国篮协2人被查"
+      "title": "银行回应存12万点钞机震落1700元"
     },
     {
       "platform": "头条",
-      "title": "台南竟给安倍晋三立铜像"
+      "title": "俄罗斯已邀请泽连斯基赴莫斯科"
     },
     {
       "platform": "头条",
-      "title": "新质生产力等重点领域投资较快增长"
+      "title": "“三农”向好传暖意"
     },
     {
       "platform": "头条",
-      "title": "跟着节气过日子：冬至阴极一阳生"
+      "title": "41名员工替公司背贷5000万"
     },
     {
       "platform": "头条",
-      "title": "上海清退几万辆网约车？官方回应"
+      "title": "刘国梁现场观看女儿比赛"
     },
     {
       "platform": "百度",
-      "title": "让愿担当、敢担当、善担当蔚然成风"
+      "title": "踏雪送暖"
     }
   ],
   "today_in_history": [
     {
-      "year": "1897",
-      "title": "中国近代教育家罗家伦出生"
+      "year": "1808",
+      "title": "贝多芬第五交响曲在维也纳剧院首演"
     },
     {
-      "year": "1908",
-      "title": "阿拉伯国家最早创办的大学——开罗大学成立"
+      "year": "1823",
+      "title": "法国昆虫学家让-亨利·卡西米尔·法布尔出生"
     },
     {
-      "year": "1908",
-      "title": "植物病理学家、农业教育家魏景超出生"
+      "year": "1858",
+      "title": "意大利歌剧作家吉亚卡摩·普契尼出生"
     }
   ]
 }
