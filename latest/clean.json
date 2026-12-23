@@ -1,129 +1,118 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T16:28:32.247240+08:00",
-  "total_raw": 60,
-  "total_cleaned": 59,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T16:19:29.342767+08:00",
+  "total_raw": 58,
+  "total_cleaned": 58,
   "category_stats": {
+    "娱乐": 1,
+    "体育": 2,
     "其他": 49,
-    "游戏": 1,
-    "社会": 4,
-    "体育": 1,
-    "财经": 1,
-    "科技": 1,
-    "娱乐": 2
+    "科技": 2,
+    "生活": 3,
+    "社会": 1
   },
-  "hotspot": [
-    {
-      "title": "俄罗斯已邀请泽连斯基赴莫斯科",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "其他"
-    }
-  ],
+  "hotspot": [],
   "top_trending": [
     {
-      "title": "银行回应存12万点钞机震落1700元",
+      "title": "记者：中国半导体产业不再抱幻想",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "潘石屹夫人被点名申报个税",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "美国著名演员伊斯特伍德去世",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "娱乐"
+    },
+    {
+      "title": "信仰，是奔赴一线的坐标",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "NBA新球队落户拉斯维加斯",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "体育"
+    },
+    {
+      "title": "一分钟见证中国力量",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "Coke杯参赛选手公布",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "商务部回应处罚两家在华日资企业",
       "platforms": [
         "toutiao"
       ],
       "category": "社会"
     },
     {
-      "title": "俄罗斯已邀请泽连斯基赴莫斯科",
+      "title": "蒯曼战胜郭芮辰晋级决赛",
       "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "“三农”向好传暖意",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "41名员工替公司背贷5000万",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "刘国梁现场观看女儿比赛",
-      "platforms": [
-        "toutiao"
+        "douyin"
       ],
       "category": "体育"
     },
     {
-      "title": "台南安倍铜像放山上区 刺客也姓山上",
+      "title": "武切维奇被捕如何影响局势",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "沪指失守3600",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "美特斯邦威面临退市危机",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "冬至四不做五不吃",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "杨瀚森复出砍4分2篮板2助攻",
+      "title": "马拉多纳死亡案宣判",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "耐克终止与杜兰特合作",
+      "title": "喜羊羊与灰太狼的年终回信",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "我国快递年业务量突破2000亿件",
+      "title": "2026最会用AI的普通人出现了",
       "platforms": [
         "douyin"
       ],
-      "category": "其他"
+      "category": "科技"
     },
     {
-      "title": "星舰第16次试飞发射成功",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "河南造摩托卖到全世界",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "冬至我就这样发",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "白昼最短幸福最长",
+      "title": "潘张欣等5人被提醒报税",
       "platforms": [
         "douyin"
       ],
@@ -131,57 +120,70 @@
     }
   ],
   "news": [
+    "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+    "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+    "派早报：《塞尔达传说》真人电影预告公布等",
+    "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
     "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
     "回顾 2026 这一年，我的远程工作、开源与商业化",
     "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
-    "派评 | 近期值得关注的 App",
-    "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
-    "一起盘算盘算，2026 到底哪家盘划算？",
-    "派早报：Anthropic 宣布扩大 Claude 安全限制",
-    "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点"
+    "派评 | 近期值得关注的 App"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "为什么水渍干了总会留个圈？水：我画地为牢啊毕导",
-      "author": "毕的二阶导",
-      "play": 462399
+      "title": "根本没有这样的复联😭【复联5平行宇宙】",
+      "author": "茶咩cc",
+      "play": 1704053
     },
     {
-      "title": "《七界梦谭》公测定档1月8日 | 请神赴会，此生无忧",
-      "author": "七界梦谭",
-      "play": 1541244
-    },
-    {
-      "title": "《万家一巷》第一回｜一根面，三百里",
+      "title": "《万家一巷》第二回｜狮子坐头排",
       "author": "令狐本狐ovo",
-      "play": 1956789
+      "play": 506871
     },
     {
-      "title": "妈妈，只求你平安喜乐：",
-      "author": "龙女仆加的小林酱",
-      "play": 1166516
+      "title": "如果异种病毒入侵世界，十二星座决定你的专属变身 第一期 （中）",
+      "author": "Aismr_",
+      "play": 707398
     },
     {
-      "title": "STN 收钱办事游戏大奖",
-      "author": "STN工作室",
-      "play": 628691
+      "title": "【独家】《三体短篇集：平行之境》第1集 一天【12月国创】",
+      "author": "哔哩哔哩国创",
+      "play": 756412
     },
     {
-      "title": "《全自动考试》",
-      "author": "伤心欲茄222",
-      "play": 279098
+      "title": "当灭霸想请一天病假，贾维斯直接给他销户了【AI整活放映厅】",
+      "author": "头条号1960765322160",
+      "play": 2063756
     },
     {
-      "title": "【终末地】2.0新版本玩法首曝！模拟经营+破碎协议     |魔法Zc目录",
-      "author": "魔法Zc目录",
-      "play": 330511
+      "title": "微光原创寓言·古埃及系列｜替法老疼的人",
+      "author": "微光丨Glimmer",
+      "play": 1580045
     },
     {
-      "title": "逆天小游戏2438",
-      "author": "小白云玩游戏",
-      "play": 1481549
+      "title": "我妈结婚那天【AI全民制作人】",
+      "author": "哼我超凶的哦",
+      "play": 942682
+    },
+    {
+      "title": "印度还有地位吗？",
+      "author": "燕三嘤嘤嘤",
+      "play": 485398
     }
   ],
-  "zhihu_daily": []
+  "zhihu_daily": [
+    {
+      "title": "古建筑上一排小动物和各种脊兽，都是什么？用来做什么的？"
+    },
+    {
+      "title": "双黄蛋里面能孵出两只小鸡吗？"
+    },
+    {
+      "title": "为什么有的博物馆的玻璃一点也不反光？"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽"
+    }
+  ]
 }

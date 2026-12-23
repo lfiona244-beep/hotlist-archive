@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T16:19:16.476907+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-23T16:15",
+    "current": {
+      "temperature": 20.6,
+      "feels_like": 21.1,
+      "humidity": 71,
+      "condition": "多云",
+      "weather_code": 1,
+      "wind_speed": 7.9,
+      "wind_direction": 344
+    },
+    "today": {
+      "temp_min": 10.7,
+      "temp_max": 20.9,
+      "precipitation_probability": 89,
+      "uv_index": 4.1,
+      "sunrise": "2026-12-23T07:04",
+      "sunset": "2026-12-23T17:47"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "8.04"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.71"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.71"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.69"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+    "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+    "派早报：《塞尔达传说》真人电影预告公布等",
+    "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+    "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+    "回顾 2026 这一年，我的远程工作、开源与商业化",
+    "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+    "派评 | 近期值得关注的 App"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "美国著名演员伊斯特伍德去世"
+    },
+    {
+      "platform": "抖音",
+      "title": "NBA新球队落户拉斯维加斯"
+    },
+    {
+      "platform": "抖音",
+      "title": "一分钟见证中国力量"
+    },
+    {
+      "platform": "抖音",
+      "title": "Coke杯参赛选手公布"
+    },
+    {
+      "platform": "抖音",
+      "title": "蒯曼战胜郭芮辰晋级决赛"
+    },
+    {
+      "platform": "头条",
+      "title": "记者：中国半导体产业不再抱幻想"
+    },
+    {
+      "platform": "头条",
+      "title": "潘石屹夫人被点名申报个税"
+    },
+    {
+      "platform": "头条",
+      "title": "信仰，是奔赴一线的坐标"
+    },
+    {
+      "platform": "头条",
+      "title": "商务部回应处罚两家在华日资企业"
+    },
+    {
+      "platform": "头条",
+      "title": "沪指失守3600"
+    },
+    {
+      "platform": "百度",
+      "title": "听取述职报告 习主席牵挂港澳发展"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "208",
+      "title": "周瑜火烧赤壁"
+    },
+    {
+      "year": "1777",
+      "title": "俄罗斯帝国皇帝亚历山大一世出生"
+    },
+    {
+      "year": "1872",
+      "title": "李鸿章奏请试办轮船招商局"
+    }
+  ]
+}
