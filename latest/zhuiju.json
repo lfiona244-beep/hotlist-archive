@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "total": 137,
-  "available": 83,
-  "available_rate": 60.6,
+  "available": 80,
+  "available_rate": 58.4,
   "categories": {
     "online_video": 55,
     "video_app": 7,
@@ -16,13 +16,13 @@
   },
   "available_samples": [
     "多多影视",
-    "好片严选",
     "看看鸭",
     "搜TV啦",
     "APP影院",
     "爱电影",
     "Auete影视",
-    "电影人生"
+    "电影人生",
+    "奈菲影视"
   ],
   "restricted": [
     {
@@ -54,19 +54,23 @@
       "status": "受限 HTTP 403"
     },
     {
+      "name": "影猫仓库",
+      "status": "受限 HTTP 403"
+    },
+    {
       "name": "Kodi",
       "status": "受限 HTTP 403"
     },
     {
       "name": "BtGoogle",
       "status": "受限 HTTP 403"
-    },
-    {
-      "name": "BD影视聚合",
-      "status": "受限 HTTP 403"
     }
   ],
   "broken": [
+    {
+      "name": "好片严选",
+      "status": "unreachable"
+    },
     {
       "name": "白嫖者联盟",
       "status": "unreachable"
