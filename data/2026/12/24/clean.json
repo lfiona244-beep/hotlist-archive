@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T16:18:22.890128+08:00",
+  "total_raw": 60,
+  "total_cleaned": 57,
+  "category_stats": {
+    "其他": 41,
+    "娱乐": 2,
+    "财经": 4,
+    "生活": 1,
+    "科技": 3,
+    "动漫": 2,
+    "社会": 3,
+    "体育": 1
+  },
+  "hotspot": [
+    {
+      "title": "山西新绛已撤离2000余人",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "江苏一车辆高架飙车189km/h系谣言",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "一级演员赵丽颖：乌龙没影响到自己",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "娱乐"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "今晚调油价 系年内第8次下降",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "山西新绛已撤离2000余人",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "看中国大工程够硬核也够暖",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "今晚24时油价将下调",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "125名志愿军战斗姿势冻死在阵地",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "俄乌节日停火正式启动",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "生活"
+    },
+    {
+      "title": "2026年全年粮食收购量达4亿吨",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "杜兰特率火箭大胜76人",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "爆炸化工厂曾求助当地警方培训",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "我的年度美味结算画面",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "我再也不愿见你在27年疲惫",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "美财长宣布中美关系前所未有说明啥",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "我的年度大小事",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "2026最会用AI的普通人出现了",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "定格一张2026绝版照片",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+    "震惊瘫坐之余，我们如何思考 AI「神迹」",
+    "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+    "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+    "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+    "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+    "派早报：《塞尔达传说》真人电影预告公布等",
+    "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "搞政变为什么不能砍预算？【奇葩小国54】",
+      "author": "小约翰可汗",
+      "play": 558509
+    },
+    {
+      "title": "复联五观后感",
+      "author": "抽象生活先生",
+      "play": 1363861
+    },
+    {
+      "title": "2027羊年福字来啦！简单又好看，适合带孩子一起画。#新年福字 #羊年福字 #写福字",
+      "author": "千寻简笔画102",
+      "play": 1147172
+    },
+    {
+      "title": "当豌豆射手模仿寒冰?【动画】",
+      "author": "青默ya",
+      "play": 536339
+    },
+    {
+      "title": "《猫咪代码开源》",
+      "author": "龙馍馍",
+      "play": 543266
+    },
+    {
+      "title": "消失这么久我去复活仓鼠店了",
+      "author": "百花街萌鼠屋",
+      "play": 514002
+    },
+    {
+      "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
+      "author": "影视飓风",
+      "play": 1988248
+    },
+    {
+      "title": "就你小子叫胖虎啊？【AI MV大赛】",
+      "author": "Raymondsese",
+      "play": 1795407
+    }
+  ],
+  "zhihu_daily": []
+}
