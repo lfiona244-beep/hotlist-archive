@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T16:34:15.293934+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-25T16:30",
+    "current": {
+      "temperature": 12.5,
+      "feels_like": 9.1,
+      "humidity": 66,
+      "condition": "阴",
+      "weather_code": 3,
+      "wind_speed": 16.9,
+      "wind_direction": 7
+    },
+    "today": {
+      "temp_min": 9.8,
+      "temp_max": 15.3,
+      "precipitation_probability": 74,
+      "uv_index": 1.35,
+      "sunrise": "2026-12-25T07:05",
+      "sunset": "2026-12-25T17:48"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "8.04"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.71"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.71"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.69"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "城市漫步指南：如果在神户悠闲地「生活」一天",
+    "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+    "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+    "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+    "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+    "震惊瘫坐之余，我们如何思考 AI「神迹」",
+    "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+    "从习惯养成的视角，重新设计 2027 年的「年度计划」"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "鸣潮二创已经卷到做电影了"
+    },
+    {
+      "platform": "抖音",
+      "title": "蒙古国11省遭遇白灾极端天气"
+    },
+    {
+      "platform": "抖音",
+      "title": "平陆运河通航百日亮眼成绩单"
+    },
+    {
+      "platform": "抖音",
+      "title": "浙大孙俊涵发布JEPA最新成果"
+    },
+    {
+      "platform": "抖音",
+      "title": "北民大学生讲述高速救火经过"
+    },
+    {
+      "platform": "头条",
+      "title": "若美方芯片法案生效 中方必将反制"
+    },
+    {
+      "platform": "头条",
+      "title": "上海C罗雕像被连夜拆除"
+    },
+    {
+      "platform": "头条",
+      "title": "多地全力保障冬季果蔬供应"
+    },
+    {
+      "platform": "头条",
+      "title": "特朗普为何不否决最严芯片法案"
+    },
+    {
+      "platform": "头条",
+      "title": "京东2026年终奖公告"
+    },
+    {
+      "platform": "百度",
+      "title": "近观2026 自立自强"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1758",
+      "title": "哈雷彗星第一次在人们预言的时间里出现"
+    },
+    {
+      "year": "1887",
+      "title": "美国希尔顿饭店创始人康拉德·希尔顿出生"
+    },
+    {
+      "year": "1915",
+      "title": "蔡锷组织护国军，讨袁战争开始，又称“护国运动”"
+    }
+  ]
+}

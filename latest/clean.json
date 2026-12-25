@@ -1,146 +1,128 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T16:18:22.890128+08:00",
-  "total_raw": 60,
-  "total_cleaned": 57,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T16:34:24.749969+08:00",
+  "total_raw": 59,
+  "total_cleaned": 58,
   "category_stats": {
-    "其他": 41,
-    "娱乐": 2,
-    "财经": 4,
+    "其他": 43,
+    "娱乐": 1,
     "生活": 1,
-    "科技": 3,
-    "动漫": 2,
-    "社会": 3,
-    "体育": 1
+    "科技": 5,
+    "财经": 4,
+    "社会": 4
   },
   "hotspot": [
     {
-      "title": "山西新绛已撤离2000余人",
+      "title": "上海C罗雕像被连夜拆除",
       "platforms": [
         "toutiao",
         "baidu"
       ],
       "category": "其他"
-    },
-    {
-      "title": "江苏一车辆高架飙车189km/h系谣言",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "一级演员赵丽颖：乌龙没影响到自己",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "娱乐"
     }
   ],
   "top_trending": [
     {
-      "title": "今晚调油价 系年内第8次下降",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "财经"
-    },
-    {
-      "title": "山西新绛已撤离2000余人",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "看中国大工程够硬核也够暖",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "今晚24时油价将下调",
+      "title": "鸣潮二创已经卷到做电影了",
       "platforms": [
         "douyin"
       ],
-      "category": "财经"
+      "category": "娱乐"
     },
     {
-      "title": "125名志愿军战斗姿势冻死在阵地",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "俄乌节日停火正式启动",
+      "title": "蒙古国11省遭遇白灾极端天气",
       "platforms": [
         "douyin"
       ],
       "category": "生活"
     },
     {
-      "title": "2026年全年粮食收购量达4亿吨",
+      "title": "平陆运河通航百日亮眼成绩单",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "杜兰特率火箭大胜76人",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "爆炸化工厂曾求助当地警方培训",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "社会"
-    },
-    {
-      "title": "我的年度美味结算画面",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "我再也不愿见你在27年疲惫",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "美财长宣布中美关系前所未有说明啥",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "我的年度大小事",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "2026最会用AI的普通人出现了",
+      "title": "浙大孙俊涵发布JEPA最新成果",
       "platforms": [
         "douyin"
       ],
       "category": "科技"
     },
     {
-      "title": "定格一张2026绝版照片",
+      "title": "北民大学生讲述高速救火经过",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "查看你的抖音2026年度回忆",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "临时停火前夕俄乌多线激战",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "希拉里：特朗普将对古巴采取行动",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "若美方芯片法案生效 中方必将反制",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "孟加拉国官宣采购歼10CE",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "用一篇长文回顾我的2026",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "上海C罗雕像被连夜拆除",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "全网都在找豆包做年度总结",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "2027年经济向好的底气在哪儿",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "财经"
+    },
+    {
+      "title": "长沙勇胜连胜惨遭终结",
       "platforms": [
         "douyin"
       ],
@@ -148,57 +130,70 @@
     }
   ],
   "news": [
+    "城市漫步指南：如果在神户悠闲地「生活」一天",
+    "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+    "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+    "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
     "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
     "震惊瘫坐之余，我们如何思考 AI「神迹」",
     "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-    "从习惯养成的视角，重新设计 2027 年的「年度计划」",
-    "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
-    "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
-    "派早报：《塞尔达传说》真人电影预告公布等",
-    "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据"
+    "从习惯养成的视角，重新设计 2027 年的「年度计划」"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "搞政变为什么不能砍预算？【奇葩小国54】",
-      "author": "小约翰可汗",
-      "play": 558509
+      "title": "沈腾·斯内普与魁地奇比赛",
+      "author": "岩罗Crv",
+      "play": 2120590
     },
     {
-      "title": "复联五观后感",
-      "author": "抽象生活先生",
-      "play": 1363861
+      "title": "鬼畜导演的拍摄日常",
+      "author": "洛温阿特金森",
+      "play": 430020
     },
     {
-      "title": "2027羊年福字来啦！简单又好看，适合带孩子一起画。#新年福字 #羊年福字 #写福字",
-      "author": "千寻简笔画102",
-      "play": 1147172
+      "title": "2027春晚小品《心病》- 烂梗篇",
+      "author": "正橘级",
+      "play": 1384314
     },
     {
-      "title": "当豌豆射手模仿寒冰?【动画】",
-      "author": "青默ya",
-      "play": 536339
+      "title": "【独家】《镇魂街 第五季》第4集 西楚霸王【12月国创】",
+      "author": "哔哩哔哩国创",
+      "play": 410955
     },
     {
-      "title": "《猫咪代码开源》",
-      "author": "龙馍馍",
-      "play": 543266
+      "title": "【王昭君-梦江南】皮肤PV上线，邀请林俊杰为皮肤创作特别版《江南》！",
+      "author": "王者荣耀",
+      "play": 603229
     },
     {
-      "title": "消失这么久我去复活仓鼠店了",
-      "author": "百花街萌鼠屋",
-      "play": 514002
+      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
+      "author": "特效小哥studio",
+      "play": 2104565
     },
     {
-      "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
-      "author": "影视飓风",
-      "play": 1988248
+      "title": "树 ？！",
+      "author": "这是烟树嘞",
+      "play": 781912
     },
     {
-      "title": "就你小子叫胖虎啊？【AI MV大赛】",
-      "author": "Raymondsese",
-      "play": 1795407
+      "title": "也就是说...",
+      "author": "Mythend",
+      "play": 760702
     }
   ],
-  "zhihu_daily": []
+  "zhihu_daily": [
+    {
+      "title": "麦田怪圈的真相是什么？"
+    },
+    {
+      "title": "虎皮鹦鹉为什么在中国野外没有形成种群？"
+    },
+    {
+      "title": "明朝状元试卷 2460 字无一涂改，古代的状元放到如今，是什么水平？"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽"
+    }
+  ]
 }
