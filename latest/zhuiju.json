@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "total": 137,
-  "available": 78,
-  "available_rate": 56.9,
+  "available": 80,
+  "available_rate": 58.4,
   "categories": {
     "online_video": 55,
     "video_app": 7,
@@ -76,15 +76,7 @@
       "status": "unreachable"
     },
     {
-      "name": "小马",
-      "status": "unreachable"
-    },
-    {
       "name": "创享影视",
-      "status": "unreachable"
-    },
-    {
-      "name": "嗷呜",
       "status": "unreachable"
     },
     {
