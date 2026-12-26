@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T16:09:27.463534+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-26T16:00",
+    "current": {
+      "temperature": 13.4,
+      "feels_like": 8.5,
+      "humidity": 35,
+      "condition": "多云",
+      "weather_code": 1,
+      "wind_speed": 17.2,
+      "wind_direction": 13
+    },
+    "today": {
+      "temp_min": 7.1,
+      "temp_max": 13.6,
+      "precipitation_probability": 5,
+      "uv_index": 5.45,
+      "sunrise": "2026-12-26T07:05",
+      "sunset": "2026-12-26T17:49"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "7.82"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.47"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.47"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.46"
+    }
+  ],
+  "fuel_changed": true,
+  "fuel_change_detail": "{'广东92#汽油': '8.04', '广东95#汽油': '8.71', '广东98#汽油': '10.71', '广东0#柴油': '7.69'} → {'广东92#汽油': '7.82', '广东95#汽油': '8.47', '广东98#汽油': '10.47', '广东0#柴油': '7.46'}",
+  "news": [
+    "99 元，给新的一年留一点惊喜",
+    "本周看什么 | 最近值得一看的 10 部作品",
+    "城市漫步指南：如果在神户悠闲地「生活」一天",
+    "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+    "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+    "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+    "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+    "震惊瘫坐之余，我们如何思考 AI「神迹」"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "NBA首次上演詹姆斯父子对决"
+    },
+    {
+      "platform": "抖音",
+      "title": "掘金116:108战胜勇士"
+    },
+    {
+      "platform": "抖音",
+      "title": "惠民生增后劲"
+    },
+    {
+      "platform": "抖音",
+      "title": "TES官宣369离队"
+    },
+    {
+      "platform": "抖音",
+      "title": "秋冬女生的年度风格穿搭"
+    },
+    {
+      "platform": "头条",
+      "title": "中国AI公司拒绝向Anthropic授权"
+    },
+    {
+      "platform": "头条",
+      "title": "荷兰光刻机巨头为何急着自救"
+    },
+    {
+      "platform": "头条",
+      "title": "2026这些突破振奋人心"
+    },
+    {
+      "platform": "头条",
+      "title": "中纪委指导县级查办一批小官大贪"
+    },
+    {
+      "platform": "头条",
+      "title": "毛主席孙媳诵读“我失杨花君失柳”"
+    },
+    {
+      "platform": "百度",
+      "title": "步履不停 民生为要"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1791",
+      "title": "英国数学家查尔斯·巴贝奇出生"
+    },
+    {
+      "year": "1837",
+      "title": "美国海军特级上将乔治·杜威出生"
+    },
+    {
+      "year": "1891",
+      "title": "美国作家亨利·米勒出生"
+    }
+  ]
+}

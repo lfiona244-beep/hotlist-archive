@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T16:09:43.140035+08:00",
+  "total_raw": 60,
+  "total_cleaned": 59,
+  "category_stats": {
+    "其他": 48,
+    "体育": 1,
+    "社会": 2,
+    "生活": 2,
+    "游戏": 1,
+    "科技": 2,
+    "娱乐": 3
+  },
+  "hotspot": [
+    {
+      "title": "TES官宣369离队",
+      "platforms": [
+        "douyin",
+        "baidu"
+      ],
+      "category": "其他"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "中国AI公司拒绝向Anthropic授权",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "NBA首次上演詹姆斯父子对决",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "体育"
+    },
+    {
+      "title": "掘金116:108战胜勇士",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "惠民生增后劲",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "TES官宣369离队",
+      "platforms": [
+        "douyin",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "荷兰光刻机巨头为何急着自救",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "秋冬女生的年度风格穿搭",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "生活"
+    },
+    {
+      "title": "你失约的威海我替你去了",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "2026这些突破振奋人心",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "普京签署总统令征兵28.6万人",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "王者荣耀S46新赛季优化汇总",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "游戏"
+    },
+    {
+      "title": "2027年公历与2021年完全重合",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "你不必衣锦也可以还乡",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "庆祝2026的每一个时刻",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "查看你的抖音2026年度回忆",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "99 元，给新的一年留一点惊喜",
+    "本周看什么 | 最近值得一看的 10 部作品",
+    "城市漫步指南：如果在神户悠闲地「生活」一天",
+    "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+    "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+    "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+    "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+    "震惊瘫坐之余，我们如何思考 AI「神迹」"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "【独家】《凡人修仙传之慕兰之战》第30集【总第206集】",
+      "author": "哔哩哔哩国创",
+      "play": 2813745
+    },
+    {
+      "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+      "author": "爱神北海",
+      "play": 883986
+    },
+    {
+      "title": "《旋转の餐厅》",
+      "author": "伤心欲茄222",
+      "play": 1859140
+    },
+    {
+      "title": "史诗级农村大片！化形大妖大战农民！",
+      "author": "神奇的老皮",
+      "play": 2355971
+    },
+    {
+      "title": "假如你的爸爸是观察者，你的妈妈是静听者",
+      "author": "烟墨JIMOJI",
+      "play": 2537161
+    },
+    {
+      "title": "侠客行",
+      "author": "Xshan-AIGC",
+      "play": 509866
+    },
+    {
+      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
+      "author": "影视飓风",
+      "play": 1589300
+    },
+    {
+      "title": "深空拾荒，可能是黑户！【up动画】",
+      "author": "咕哝咕哝鸡",
+      "play": 202727
+    }
+  ],
+  "zhihu_daily": [
+    {
+      "title": "把红楼梦前 80 回喂给DeepSeek，它会写出如何的后续？"
+    },
+    {
+      "title": "有没有哪些东西是学的晚就不用学了的？"
+    },
+    {
+      "title": "黄土高原地区为什么要住窑洞？"
+    },
+    {
+      "title": "牛吃草的时候，会不会把毛毛虫吃下去？"
+    }
+  ]
+}

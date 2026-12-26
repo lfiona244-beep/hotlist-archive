@@ -1,21 +1,22 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T16:34:24.749969+08:00",
-  "total_raw": 59,
-  "total_cleaned": 58,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T16:09:43.140035+08:00",
+  "total_raw": 60,
+  "total_cleaned": 59,
   "category_stats": {
-    "其他": 43,
-    "娱乐": 1,
-    "生活": 1,
-    "科技": 5,
-    "财经": 4,
-    "社会": 4
+    "其他": 48,
+    "体育": 1,
+    "社会": 2,
+    "生活": 2,
+    "游戏": 1,
+    "科技": 2,
+    "娱乐": 3
   },
   "hotspot": [
     {
-      "title": "上海C罗雕像被连夜拆除",
+      "title": "TES官宣369离队",
       "platforms": [
-        "toutiao",
+        "douyin",
         "baidu"
       ],
       "category": "其他"
@@ -23,35 +24,99 @@
   ],
   "top_trending": [
     {
-      "title": "鸣潮二创已经卷到做电影了",
+      "title": "中国AI公司拒绝向Anthropic授权",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "NBA首次上演詹姆斯父子对决",
       "platforms": [
         "douyin"
       ],
-      "category": "娱乐"
+      "category": "体育"
     },
     {
-      "title": "蒙古国11省遭遇白灾极端天气",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "生活"
-    },
-    {
-      "title": "平陆运河通航百日亮眼成绩单",
+      "title": "掘金116:108战胜勇士",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "浙大孙俊涵发布JEPA最新成果",
+      "title": "惠民生增后劲",
       "platforms": [
         "douyin"
       ],
-      "category": "科技"
+      "category": "社会"
     },
     {
-      "title": "北民大学生讲述高速救火经过",
+      "title": "TES官宣369离队",
+      "platforms": [
+        "douyin",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "荷兰光刻机巨头为何急着自救",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "秋冬女生的年度风格穿搭",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "生活"
+    },
+    {
+      "title": "你失约的威海我替你去了",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "2026这些突破振奋人心",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "普京签署总统令征兵28.6万人",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "王者荣耀S46新赛季优化汇总",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "游戏"
+    },
+    {
+      "title": "2027年公历与2021年完全重合",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "你不必衣锦也可以还乡",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "庆祝2026的每一个时刻",
       "platforms": [
         "douyin"
       ],
@@ -63,137 +128,73 @@
         "douyin"
       ],
       "category": "其他"
-    },
-    {
-      "title": "临时停火前夕俄乌多线激战",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "希拉里：特朗普将对古巴采取行动",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "若美方芯片法案生效 中方必将反制",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "科技"
-    },
-    {
-      "title": "孟加拉国官宣采购歼10CE",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "用一篇长文回顾我的2026",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "上海C罗雕像被连夜拆除",
-      "platforms": [
-        "toutiao",
-        "baidu"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "全网都在找豆包做年度总结",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "2027年经济向好的底气在哪儿",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "财经"
-    },
-    {
-      "title": "长沙勇胜连胜惨遭终结",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
     }
   ],
   "news": [
+    "99 元，给新的一年留一点惊喜",
+    "本周看什么 | 最近值得一看的 10 部作品",
     "城市漫步指南：如果在神户悠闲地「生活」一天",
     "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
     "派早报：腾讯混元发布 Hy4.1 flash 模型等",
     "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
     "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
-    "震惊瘫坐之余，我们如何思考 AI「神迹」",
-    "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-    "从习惯养成的视角，重新设计 2027 年的「年度计划」"
+    "震惊瘫坐之余，我们如何思考 AI「神迹」"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "沈腾·斯内普与魁地奇比赛",
-      "author": "岩罗Crv",
-      "play": 2120590
-    },
-    {
-      "title": "鬼畜导演的拍摄日常",
-      "author": "洛温阿特金森",
-      "play": 430020
-    },
-    {
-      "title": "2027春晚小品《心病》- 烂梗篇",
-      "author": "正橘级",
-      "play": 1384314
-    },
-    {
-      "title": "【独家】《镇魂街 第五季》第4集 西楚霸王【12月国创】",
+      "title": "【独家】《凡人修仙传之慕兰之战》第30集【总第206集】",
       "author": "哔哩哔哩国创",
-      "play": 410955
+      "play": 2813745
     },
     {
-      "title": "【王昭君-梦江南】皮肤PV上线，邀请林俊杰为皮肤创作特别版《江南》！",
-      "author": "王者荣耀",
-      "play": 603229
+      "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+      "author": "爱神北海",
+      "play": 883986
     },
     {
-      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
-      "author": "特效小哥studio",
-      "play": 2104565
+      "title": "《旋转の餐厅》",
+      "author": "伤心欲茄222",
+      "play": 1859140
     },
     {
-      "title": "树 ？！",
-      "author": "这是烟树嘞",
-      "play": 781912
+      "title": "史诗级农村大片！化形大妖大战农民！",
+      "author": "神奇的老皮",
+      "play": 2355971
     },
     {
-      "title": "也就是说...",
-      "author": "Mythend",
-      "play": 760702
+      "title": "假如你的爸爸是观察者，你的妈妈是静听者",
+      "author": "烟墨JIMOJI",
+      "play": 2537161
+    },
+    {
+      "title": "侠客行",
+      "author": "Xshan-AIGC",
+      "play": 509866
+    },
+    {
+      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
+      "author": "影视飓风",
+      "play": 1589300
+    },
+    {
+      "title": "深空拾荒，可能是黑户！【up动画】",
+      "author": "咕哝咕哝鸡",
+      "play": 202727
     }
   ],
   "zhihu_daily": [
     {
-      "title": "麦田怪圈的真相是什么？"
+      "title": "把红楼梦前 80 回喂给DeepSeek，它会写出如何的后续？"
     },
     {
-      "title": "虎皮鹦鹉为什么在中国野外没有形成种群？"
+      "title": "有没有哪些东西是学的晚就不用学了的？"
     },
     {
-      "title": "明朝状元试卷 2460 字无一涂改，古代的状元放到如今，是什么水平？"
+      "title": "黄土高原地区为什么要住窑洞？"
     },
     {
-      "title": "瞎扯 · 如何正确地吐槽"
+      "title": "牛吃草的时候，会不会把毛毛虫吃下去？"
     }
   ]
 }

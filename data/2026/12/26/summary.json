@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-26",
+  "fetched_at": "2026-12-26T16:09:27.463534+08:00",
+  "has_hotlist": true,
+  "has_news": true,
+  "has_weather": true,
+  "has_fuel": true,
+  "fuel_changed": true,
+  "fuel_change_detail": "{'广东92#汽油': '8.04', '广东95#汽油': '8.71', '广东98#汽油': '10.71', '广东0#柴油': '7.69'} → {'广东92#汽油': '7.82', '广东95#汽油': '8.47', '广东98#汽油': '10.47', '广东0#柴油': '7.46'}",
+  "has_zhihu_daily": true,
+  "has_bilibili": true
+}
