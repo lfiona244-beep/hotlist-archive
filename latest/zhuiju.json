@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "total": 137,
-  "available": 80,
-  "available_rate": 58.4,
+  "available": 78,
+  "available_rate": 56.9,
   "categories": {
     "online_video": 55,
     "video_app": 7,
@@ -76,6 +76,10 @@
       "status": "unreachable"
     },
     {
+      "name": "小马",
+      "status": "unreachable"
+    },
+    {
       "name": "创享影视",
       "status": "unreachable"
     },
@@ -93,6 +97,10 @@
     },
     {
       "name": "开心影院",
+      "status": "unreachable"
+    },
+    {
+      "name": "大黄鸭影院",
       "status": "unreachable"
     }
   ]
