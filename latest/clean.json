@@ -1,21 +1,36 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T16:11:38.059464+08:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T17:21:05.852015+08:00",
   "total_raw": 60,
-  "total_cleaned": 59,
+  "total_cleaned": 57,
   "category_stats": {
-    "其他": 48,
-    "体育": 4,
+    "其他": 47,
+    "科技": 4,
+    "社会": 4,
     "游戏": 1,
-    "生活": 2,
-    "娱乐": 3,
-    "社会": 1
+    "娱乐": 1
   },
   "hotspot": [
     {
-      "title": "“西安城墙没有老砖”不实",
+      "title": "美国打击古巴",
       "platforms": [
         "douyin",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "特朗普称古巴所有进攻性武器均被摧毁",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "在古巴华人：基本未听到打击声音",
+      "platforms": [
+        "toutiao",
         "baidu"
       ],
       "category": "其他"
@@ -23,91 +38,28 @@
   ],
   "top_trending": [
     {
-      "title": "俄乌停火结束恢复互袭",
+      "title": "美国出动F-35战机打击古巴",
       "platforms": [
-        "douyin"
+        "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "TES官宣JackeyLove离队",
+      "title": "特朗普：所有人都视台湾为中国一部分",
       "platforms": [
-        "douyin"
+        "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "2026年世界记住哪些中国词",
+      "title": "政策“含金量”提升发展获得感",
       "platforms": [
-        "douyin"
+        "toutiao"
       ],
-      "category": "其他"
+      "category": "社会"
     },
     {
-      "title": "弗拉格41分率独行侠逆转太阳",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "2026年的最后一个周末",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "交换一个被真心打动的时刻",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "王楚钦梁靖崑2:1胜温瑞博向鹏",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "捷龙三号海上发射任务圆满成功",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "开拓者队记质疑杨瀚森出场安排",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "王楚钦谈奥运前心路历程",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "体育"
-    },
-    {
-      "title": "王者荣耀瑶霜冬藏皮肤设计解析",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "游戏"
-    },
-    {
-      "title": "陈伯王者全民狙击赛",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "“西安城墙没有老砖”不实",
+      "title": "美国打击古巴",
       "platforms": [
         "douyin",
         "baidu"
@@ -115,14 +67,77 @@
       "category": "其他"
     },
     {
-      "title": "青稚总决赛首日伤害贡献双第一",
+      "title": "一口烟火味总结这一年",
       "platforms": [
         "douyin"
       ],
-      "category": "体育"
+      "category": "其他"
     },
     {
-      "title": "那英与海来阿木合唱只要有你",
+      "title": "特朗普发多张疑似古巴哈瓦那港照片",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "国产工业软件加速突破",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "晒晒我的年度妆容盘点",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "海南省长：必须查清谁在通风报信",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "特朗普称古巴进攻性武器均被摧毁",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "李柯回应马斯克曾嘲笑比亚迪",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "我的年度运动大结果",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "专家解读美军打击古巴",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "外交部：美方应当慎重处理台湾问题",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "电子版捏捏乐",
       "platforms": [
         "douyin"
       ],
@@ -130,70 +145,70 @@
     }
   ],
   "news": [
+    "教育的新目标，绝不是换套题来做",
+    "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+    "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
     "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
     "99 元，给新的一年留一点惊喜",
     "本周看什么 | 最近值得一看的 10 部作品",
     "城市漫步指南：如果在神户悠闲地「生活」一天",
-    "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-    "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-    "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-    "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？"
+    "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "TES.JackeyLove断开连接",
-      "author": "滔搏电子竞技俱乐部",
-      "play": 560232
+      "title": "复联5这么拍！影院炸了我都夸它响！",
+      "author": "特效小哥studio",
+      "play": 2646866
     },
     {
-      "title": "做题王被困在了那年苦夏【可灵AI动画百万挑战赛】",
-      "author": "暴风城老鼠",
-      "play": 580782
+      "title": "假如你成了古偶剧里被连累的九族【AI全民制作人】",
+      "author": "古事新谈ovo",
+      "play": 1488376
     },
     {
-      "title": "不该让奶奶看b站的",
-      "author": "逗比的雀巢",
-      "play": 1654433
+      "title": "《绝区零》卡芙卡角色展示 | 蛛丝码迹",
+      "author": "绝区零",
+      "play": 572799
     },
     {
-      "title": "【纪录片】守护大三巴 01 共处之城",
-      "author": "哔哩哔哩纪录片",
-      "play": 2213117
+      "title": "【亚某爆料时间】【喜羊羊与灰太狼】S46赛季战令爆料来袭！",
+      "author": "王者荣耀",
+      "play": 1014786
     },
     {
-      "title": "【试炼之塔】第2集  同床异梦",
-      "author": "DL_狄凌",
-      "play": 478888
+      "title": "【亚某爆料时间】喜羊羊与灰太狼联动史诗限定孙权喜羊羊爆料",
+      "author": "王者荣耀",
+      "play": 857702
     },
     {
-      "title": "大力出奇迹",
-      "author": "佐悠-Leisurely",
-      "play": 1019231
+      "title": "【亚某爆料时间】喜羊羊与灰太狼联动史诗限定嫦娥美羊羊爆料",
+      "author": "王者荣耀",
+      "play": 729445
     },
     {
-      "title": "假如《电锯人》圣诞特辑大放送！！圣诞快乐",
-      "author": "洛川晒太阳",
-      "play": 626913
+      "title": "高市早苗这下玩大了",
+      "author": "燕三嘤嘤嘤",
+      "play": 531591
     },
     {
-      "title": "《思念の小曲》你听得到“有谁能比我知道 你的温柔像羽毛”",
-      "author": "XFinds寻宝",
-      "play": 1201051
+      "title": "手绘785张！跑起来吧鸣人！",
+      "author": "棕与灰9",
+      "play": 1455413
     }
   ],
   "zhihu_daily": [
     {
-      "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？"
+      "title": "花椒的味道那么奇怪，为什么古代最高级别的宠爱会叫「椒房之宠」呢？"
     },
     {
-      "title": "范进中举那么风光，为什么贾雨村是举人却连进京赶考的钱都没?"
+      "title": "自然界是否存在捕食者被被捕食者反杀的案例？"
     },
     {
-      "title": "为什么很多文化都把「一起吃饭」当成关系变近的标志？"
+      "title": "一个地名的由来有多少种？"
     },
     {
-      "title": "有哪些城市历史上是府、市级，现在降成县级？"
+      "title": "瞎扯 · 如何正确地吐槽"
     }
   ]
 }

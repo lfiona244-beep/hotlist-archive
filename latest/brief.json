@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T16:11:25.786756+08:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T17:20:55.957277+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,23 +8,23 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-27T16:00",
+    "fetched_at": "2026-12-28T17:15",
     "current": {
-      "temperature": 13.1,
-      "feels_like": 9.1,
-      "humidity": 38,
+      "temperature": 14.2,
+      "feels_like": 12.5,
+      "humidity": 50,
       "condition": "晴",
       "weather_code": 0,
-      "wind_speed": 11.2,
-      "wind_direction": 6
+      "wind_speed": 1.9,
+      "wind_direction": 131
     },
     "today": {
-      "temp_min": 4.7,
-      "temp_max": 13.1,
+      "temp_min": 5.1,
+      "temp_max": 15.1,
       "precipitation_probability": 0,
       "uv_index": 5.45,
-      "sunrise": "2026-12-27T07:06",
-      "sunset": "2026-12-27T17:49"
+      "sunrise": "2026-12-28T07:06",
+      "sunset": "2026-12-28T17:50"
     }
   },
   "fuel": [
@@ -48,74 +48,74 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "教育的新目标，绝不是换套题来做",
+    "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+    "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
     "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
     "99 元，给新的一年留一点惊喜",
     "本周看什么 | 最近值得一看的 10 部作品",
     "城市漫步指南：如果在神户悠闲地「生活」一天",
-    "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-    "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-    "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-    "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？"
+    "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm"
   ],
   "news_tip": null,
   "hot_topics": [
     {
       "platform": "抖音",
-      "title": "俄乌停火结束恢复互袭"
+      "title": "美国打击古巴"
     },
     {
       "platform": "抖音",
-      "title": "TES官宣JackeyLove离队"
+      "title": "一口烟火味总结这一年"
     },
     {
       "platform": "抖音",
-      "title": "2026年世界记住哪些中国词"
+      "title": "国产工业软件加速突破"
     },
     {
       "platform": "抖音",
-      "title": "弗拉格41分率独行侠逆转太阳"
+      "title": "晒晒我的年度妆容盘点"
     },
     {
       "platform": "抖音",
-      "title": "2026年的最后一个周末"
+      "title": "特朗普称古巴进攻性武器均被摧毁"
     },
     {
       "platform": "头条",
-      "title": "幽门螺杆菌致癌量排第一"
+      "title": "美国出动F-35战机打击古巴"
     },
     {
       "platform": "头条",
-      "title": "美国为何60年来极限施压古巴"
+      "title": "特朗普：所有人都视台湾为中国一部分"
     },
     {
       "platform": "头条",
-      "title": "新场景新业态 北方冰雪游持续升温"
+      "title": "政策“含金量”提升发展获得感"
     },
     {
       "platform": "头条",
-      "title": "前高官：乌克兰人口较战前减近一半"
+      "title": "特朗普发多张疑似古巴哈瓦那港照片"
     },
     {
       "platform": "头条",
-      "title": "中央纪委国家监委指导县级主战场办案"
+      "title": "海南省长：必须查清谁在通风报信"
     },
     {
       "platform": "百度",
-      "title": "习近平主席的2026外交足迹"
+      "title": "总书记的2026 一瞬一帧的印记"
     }
   ],
   "today_in_history": [
     {
-      "year": "232",
-      "title": "三国时期文学家曹植逝世"
+      "year": "1867",
+      "title": "美国对中途岛提出领土要求"
     },
     {
-      "year": "1571",
-      "title": "德国天文学家开普勒出生"
+      "year": "1882",
+      "title": "英国天体物理学家、数学家爱丁顿出生"
     },
     {
-      "year": "1814",
-      "title": "法国前总理朱尔·西蒙出生"
+      "year": "1885",
+      "title": "印度国民大会党成立"
     }
   ]
 }
