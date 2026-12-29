@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T17:05:45.091816+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-29T17:00",
+    "current": {
+      "temperature": 16.7,
+      "feels_like": 16.2,
+      "humidity": 61,
+      "condition": "阴",
+      "weather_code": 3,
+      "wind_speed": 1.7,
+      "wind_direction": 221
+    },
+    "today": {
+      "temp_min": 9.9,
+      "temp_max": 16.8,
+      "precipitation_probability": 0,
+      "uv_index": 4.55,
+      "sunrise": "2026-12-29T07:06",
+      "sunset": "2026-12-29T17:50"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "7.82"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.47"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.47"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.46"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+    "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+    "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+    "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+    "派评 | 近期值得关注的 App",
+    "教育的新目标，绝不是换套题来做",
+    "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+    "派早报：国补带动销售超 2.4 万亿，将优化实施机制"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "晒晒我的年度妆容盘点"
+    },
+    {
+      "platform": "抖音",
+      "title": "跨年夜跟着烟花环游世界"
+    },
+    {
+      "platform": "抖音",
+      "title": "回顾2026中国航天高燃瞬间"
+    },
+    {
+      "platform": "抖音",
+      "title": "47岁大叔把砍柴拍成武侠片"
+    },
+    {
+      "platform": "抖音",
+      "title": "晒出你写的年终总结"
+    },
+    {
+      "platform": "头条",
+      "title": "北面3398元露肚脐羽绒服遭吐槽"
+    },
+    {
+      "platform": "头条",
+      "title": "马克龙谴责美空袭古巴遭特朗普嘲讽"
+    },
+    {
+      "platform": "头条",
+      "title": "这一年那些令人感动的“重逢”"
+    },
+    {
+      "platform": "头条",
+      "title": "2027年元旦将冷冷冷冷开场"
+    },
+    {
+      "platform": "头条",
+      "title": "古巴局势走到哪一步了"
+    },
+    {
+      "platform": "百度",
+      "title": "中国将长期成为各国可靠的合作伙伴"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1773",
+      "title": "清代政治家刘统勋逝世"
+    },
+    {
+      "year": "1808",
+      "title": "美国总统安德鲁·约翰逊出生"
+    },
+    {
+      "year": "1809",
+      "title": "英国首相威廉·尤尔特·格莱斯顿出生"
+    }
+  ]
+}

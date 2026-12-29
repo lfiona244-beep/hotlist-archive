@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T17:20:55.957277+08:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T17:05:45.091816+08:00",
   "weather": {
     "source": "open-meteo",
     "location": {
@@ -8,23 +8,23 @@
       "lat": 23.13,
       "lon": 113.26
     },
-    "fetched_at": "2026-12-28T17:15",
+    "fetched_at": "2026-12-29T17:00",
     "current": {
-      "temperature": 14.2,
-      "feels_like": 12.5,
-      "humidity": 50,
-      "condition": "晴",
-      "weather_code": 0,
-      "wind_speed": 1.9,
-      "wind_direction": 131
+      "temperature": 16.7,
+      "feels_like": 16.2,
+      "humidity": 61,
+      "condition": "阴",
+      "weather_code": 3,
+      "wind_speed": 1.7,
+      "wind_direction": 221
     },
     "today": {
-      "temp_min": 5.1,
-      "temp_max": 15.1,
+      "temp_min": 9.9,
+      "temp_max": 16.8,
       "precipitation_probability": 0,
-      "uv_index": 5.45,
-      "sunrise": "2026-12-28T07:06",
-      "sunset": "2026-12-28T17:50"
+      "uv_index": 4.55,
+      "sunrise": "2026-12-29T07:06",
+      "sunset": "2026-12-29T17:50"
     }
   },
   "fuel": [
@@ -48,74 +48,74 @@
   "fuel_changed": false,
   "fuel_change_detail": "",
   "news": [
+    "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+    "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+    "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+    "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+    "派评 | 近期值得关注的 App",
     "教育的新目标，绝不是换套题来做",
     "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
-    "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-    "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
-    "99 元，给新的一年留一点惊喜",
-    "本周看什么 | 最近值得一看的 10 部作品",
-    "城市漫步指南：如果在神户悠闲地「生活」一天",
-    "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm"
+    "派早报：国补带动销售超 2.4 万亿，将优化实施机制"
   ],
   "news_tip": null,
   "hot_topics": [
-    {
-      "platform": "抖音",
-      "title": "美国打击古巴"
-    },
-    {
-      "platform": "抖音",
-      "title": "一口烟火味总结这一年"
-    },
-    {
-      "platform": "抖音",
-      "title": "国产工业软件加速突破"
-    },
     {
       "platform": "抖音",
       "title": "晒晒我的年度妆容盘点"
     },
     {
       "platform": "抖音",
-      "title": "特朗普称古巴进攻性武器均被摧毁"
+      "title": "跨年夜跟着烟花环游世界"
+    },
+    {
+      "platform": "抖音",
+      "title": "回顾2026中国航天高燃瞬间"
+    },
+    {
+      "platform": "抖音",
+      "title": "47岁大叔把砍柴拍成武侠片"
+    },
+    {
+      "platform": "抖音",
+      "title": "晒出你写的年终总结"
     },
     {
       "platform": "头条",
-      "title": "美国出动F-35战机打击古巴"
+      "title": "北面3398元露肚脐羽绒服遭吐槽"
     },
     {
       "platform": "头条",
-      "title": "特朗普：所有人都视台湾为中国一部分"
+      "title": "马克龙谴责美空袭古巴遭特朗普嘲讽"
     },
     {
       "platform": "头条",
-      "title": "政策“含金量”提升发展获得感"
+      "title": "这一年那些令人感动的“重逢”"
     },
     {
       "platform": "头条",
-      "title": "特朗普发多张疑似古巴哈瓦那港照片"
+      "title": "2027年元旦将冷冷冷冷开场"
     },
     {
       "platform": "头条",
-      "title": "海南省长：必须查清谁在通风报信"
+      "title": "古巴局势走到哪一步了"
     },
     {
       "platform": "百度",
-      "title": "总书记的2026 一瞬一帧的印记"
+      "title": "中国将长期成为各国可靠的合作伙伴"
     }
   ],
   "today_in_history": [
     {
-      "year": "1867",
-      "title": "美国对中途岛提出领土要求"
+      "year": "1773",
+      "title": "清代政治家刘统勋逝世"
     },
     {
-      "year": "1882",
-      "title": "英国天体物理学家、数学家爱丁顿出生"
+      "year": "1808",
+      "title": "美国总统安德鲁·约翰逊出生"
     },
     {
-      "year": "1885",
-      "title": "印度国民大会党成立"
+      "year": "1809",
+      "title": "英国首相威廉·尤尔特·格莱斯顿出生"
     }
   ]
 }

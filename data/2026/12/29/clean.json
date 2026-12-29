@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T17:05:56.757361+08:00",
+  "total_raw": 60,
+  "total_cleaned": 60,
+  "category_stats": {
+    "其他": 48,
+    "生活": 1,
+    "社会": 6,
+    "科技": 2,
+    "娱乐": 2,
+    "财经": 1
+  },
+  "hotspot": [],
+  "top_trending": [
+    {
+      "title": "北面3398元露肚脐羽绒服遭吐槽",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "马克龙谴责美空袭古巴遭特朗普嘲讽",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "这一年那些令人感动的“重逢”",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "2027年元旦将冷冷冷冷开场",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "古巴局势走到哪一步了",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "总台羊年春晚分会场发布",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "科技"
+    },
+    {
+      "title": "王毅再谈台湾问题",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "中方：美方应立即停止对古巴军事行动",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "媒体评女教师遭多名男生围堵",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "10万股民深陷美邦服饰",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "辟谣宣传笃学求实 点亮学子识谣慧眼",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "中戏演员王大卫转行送外卖",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "娱乐"
+    },
+    {
+      "title": "张馨予自曝得了松子口综合征",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "孙楠早年走穴为省钱睡大街",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "美国打击古巴前61个新账户精准下注",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+    "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+    "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+    "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+    "派评 | 近期值得关注的 App",
+    "教育的新目标，绝不是换套题来做",
+    "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+    "派早报：国补带动销售超 2.4 万亿，将优化实施机制"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
+      "author": "原神",
+      "play": 807009
+    },
+    {
+      "title": "Молчание",
+      "author": "没劲做饭",
+      "play": 1345970
+    },
+    {
+      "title": "我把千问大小姐做到了MC里",
+      "author": "老丹Daniel",
+      "play": 1580033
+    },
+    {
+      "title": "假如耄耋每次哈气智力翻倍",
+      "author": "百年基米_Official",
+      "play": 924998
+    },
+    {
+      "title": "【模组预告】什么叫万丈高楼平地起？！！",
+      "author": "栗子爱mc",
+      "play": 362507
+    },
+    {
+      "title": "利维坦：一场跨越十四年的深海重逢",
+      "author": "-小大象-",
+      "play": 1908183
+    },
+    {
+      "title": "这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO",
+      "author": "HOPICO",
+      "play": 566333
+    },
+    {
+      "title": "《医闹失败》",
+      "author": "伤心欲茄222",
+      "play": 2287990
+    }
+  ],
+  "zhihu_daily": [
+    {
+      "title": "电影中人仰马翻的镜头是如何拍摄的，为此造成真马伤亡的可能性大不大？"
+    },
+    {
+      "title": "长江口的水是淡水还是海水？"
+    },
+    {
+      "title": "你见过什么很搞笑的文物？"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽"
+    }
+  ]
+}
