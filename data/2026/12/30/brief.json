@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T16:58:35.614909+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-30T16:45",
+    "current": {
+      "temperature": 20.1,
+      "feels_like": 22.0,
+      "humidity": 80,
+      "condition": "阴",
+      "weather_code": 2,
+      "wind_speed": 2.4,
+      "wind_direction": 253
+    },
+    "today": {
+      "temp_min": 12.9,
+      "temp_max": 20.2,
+      "precipitation_probability": 2,
+      "uv_index": 2.25,
+      "sunrise": "2026-12-30T07:07",
+      "sunset": "2026-12-30T17:51"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "7.82"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.47"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.47"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.46"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+    "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+    "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+    "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+    "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+    "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+    "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+    "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "浓眉加盟勇士"
+    },
+    {
+      "platform": "抖音",
+      "title": "过年气氛组炒货已就位"
+    },
+    {
+      "platform": "抖音",
+      "title": "我国财政金融促内需组合拳来了"
+    },
+    {
+      "platform": "抖音",
+      "title": "明年哪些消费能享“国补”"
+    },
+    {
+      "platform": "抖音",
+      "title": "小蛋糕才是糕手跨年硬通货"
+    },
+    {
+      "platform": "头条",
+      "title": "人社部明确2027年工资发放要求"
+    },
+    {
+      "platform": "头条",
+      "title": "金正恩以最强烈措辞谴责美国"
+    },
+    {
+      "platform": "头条",
+      "title": "数说中国经济新动能"
+    },
+    {
+      "platform": "头条",
+      "title": "金正恩：日本已成为东北亚和平毒瘤"
+    },
+    {
+      "platform": "头条",
+      "title": "福建省纪委原书记魏晓奎被查"
+    },
+    {
+      "platform": "百度",
+      "title": "2026总书记治国理政的难忘瞬间"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1691",
+      "title": "英国化学家罗伯特·波义耳逝世"
+    },
+    {
+      "year": "1865",
+      "title": "英国作家吉卜林出生"
+    },
+    {
+      "year": "1878",
+      "title": "无产阶级革命家、教育家吴玉章出生"
+    }
+  ]
+}
