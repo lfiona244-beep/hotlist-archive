@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "total": 137,
   "available": 79,
   "available_rate": 57.7,
@@ -42,6 +42,10 @@
       "status": "受限 HTTP 403"
     },
     {
+      "name": "厂长资源",
+      "status": "受限 HTTP 403"
+    },
+    {
       "name": "LIBVIO",
       "status": "受限 HTTP 403"
     },
@@ -60,19 +64,11 @@
     {
       "name": "BtGoogle",
       "status": "受限 HTTP 403"
-    },
-    {
-      "name": "BD影视聚合",
-      "status": "受限 HTTP 403"
     }
   ],
   "broken": [
     {
       "name": "白嫖者联盟",
-      "status": "unreachable"
-    },
-    {
-      "name": "厂长资源",
       "status": "unreachable"
     },
     {
