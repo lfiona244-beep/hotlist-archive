@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T16:57:16.239088+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2026-12-31T16:45",
+    "current": {
+      "temperature": 22.4,
+      "feels_like": 23.2,
+      "humidity": 72,
+      "condition": "阴",
+      "weather_code": 2,
+      "wind_speed": 11.4,
+      "wind_direction": 353
+    },
+    "today": {
+      "temp_min": 15.0,
+      "temp_max": 24.3,
+      "precipitation_probability": 63,
+      "uv_index": 2.9,
+      "sunrise": "2026-12-31T07:07",
+      "sunset": "2026-12-31T17:51"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "7.82"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.47"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.47"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.46"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "告别 2026，用这些数据回顾这一年",
+    "城市漫游指南：在神户、在山与海之间散步",
+    "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+    "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+    "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+    "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+    "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+    "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "2027全国两会召开时间"
+    },
+    {
+      "platform": "抖音",
+      "title": "2026年最后一天"
+    },
+    {
+      "platform": "抖音",
+      "title": "节前消费市场热起来了"
+    },
+    {
+      "platform": "抖音",
+      "title": "我的2026年终总结"
+    },
+    {
+      "platform": "抖音",
+      "title": "2027就要吃喝玩乐喜羊羊"
+    },
+    {
+      "platform": "头条",
+      "title": "2027年全国两会召开时间公布"
+    },
+    {
+      "platform": "头条",
+      "title": "中方回应“特朗普签署中国汽车禁令”"
+    },
+    {
+      "platform": "头条",
+      "title": "八组数据感受中国经济脉动"
+    },
+    {
+      "platform": "头条",
+      "title": "多地禁烧冥币纸钱将被纠错"
+    },
+    {
+      "platform": "头条",
+      "title": "德媒：欧洲车企明年将向中国拜师学艺"
+    },
+    {
+      "platform": "百度",
+      "title": "新年贺词里的中国"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1600",
+      "title": "英国东印度公司成立"
+    },
+    {
+      "year": "1869",
+      "title": "法国画家、野兽派创始人亨利·马蒂斯出生"
+    },
+    {
+      "year": "1876",
+      "title": "中国现代金石学家、甲骨学家王襄出生"
+    }
+  ]
+}

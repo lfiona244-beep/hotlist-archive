@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T16:57:24.384697+08:00",
+  "total_raw": 59,
+  "total_cleaned": 57,
+  "category_stats": {
+    "社会": 1,
+    "其他": 46,
+    "生活": 3,
+    "体育": 1,
+    "科技": 5,
+    "财经": 1
+  },
+  "hotspot": [
+    {
+      "title": "中方回应“特朗普签署中国汽车禁令”",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "杭州辟谣“商场氢气球发生爆炸”",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "2027全国两会召开时间",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "2026年最后一天",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "节前消费市场热起来了",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "我的2026年终总结",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "2027就要吃喝玩乐喜羊羊",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "听永乐大钟108响迎新年",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "好好生活的你就很了不起",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "外国大使游遍中国多地还想再去",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "2026这本书读到了结尾",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "用十二颗葡萄打开各地跨年美食",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "生活"
+    },
+    {
+      "title": "跨年的烟火绽放天空",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "湖南耒阳供水注入有害物质系谣言",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "勇士1分险胜火箭",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "大家一起喜洋洋手势舞",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "2026年度回忆录",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "告别 2026，用这些数据回顾这一年",
+    "城市漫游指南：在神户、在山与海之间散步",
+    "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+    "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+    "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+    "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+    "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+    "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "在你首页上躺一会",
+      "author": "逗比的雀巢",
+      "play": 2400437
+    },
+    {
+      "title": "卡芙卡的新艾利都奇遇：等等，你们这儿挨打的时候还能躲？！妈妈可爱捏~",
+      "author": "学长18号",
+      "play": 658386
+    },
+    {
+      "title": "羊村第六季（1）",
+      "author": "小潮院长",
+      "play": 2072391
+    },
+    {
+      "title": "【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】",
+      "author": "哔哩哔哩国创",
+      "play": 242613
+    },
+    {
+      "title": "【IGN独家】《鸣潮》共鸣者「哀莫西什」演示",
+      "author": "IGN中国",
+      "play": 1735033
+    },
+    {
+      "title": "《猫咪代码详解》",
+      "author": "龙馍馍",
+      "play": 597896
+    },
+    {
+      "title": "【机械动力版】什么叫万丈高楼平地起?!!",
+      "author": "栗子爱mc",
+      "play": 724474
+    },
+    {
+      "title": "一部温暖又治愈的法国佳作，我们总以为自己看懂了世界，却常常看不清身边最亲近的人",
+      "author": "光影记-",
+      "play": 684848
+    }
+  ],
+  "zhihu_daily": [
+    {
+      "title": "目前有正在发生生殖隔离的某个物种吗？"
+    },
+    {
+      "title": "我有一个疑问，人类连太阳系都没有飞出，是如何绘制出银河系的全貌的？"
+    },
+    {
+      "title": "有哪些文字正在逐渐消失？"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽"
+    }
+  ]
+}
