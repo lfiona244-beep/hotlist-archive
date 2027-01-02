@@ -1,14 +1,13 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T17:18:18.512291+08:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T16:47:45.409842+08:00",
   "total_raw": 60,
-  "total_cleaned": 57,
+  "total_cleaned": 55,
   "category_stats": {
-    "其他": 47,
-    "科技": 3,
-    "娱乐": 4,
-    "社会": 2,
-    "生活": 1
+    "其他": 48,
+    "科技": 1,
+    "社会": 3,
+    "娱乐": 3
   },
   "hotspot": [
     {
@@ -21,117 +20,132 @@
       "category": "其他"
     },
     {
-      "title": "中国最高薪本科专业已易主",
+      "title": "以色列认为穆杰塔巴已身亡",
+      "platforms": [
+        "douyin",
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "伊朗第一副总统发表声明",
       "platforms": [
         "toutiao",
         "baidu"
       ],
       "category": "其他"
+    },
+    {
+      "title": "韦东奕7年一剑论文差点被AI抢发",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "科技"
     }
   ],
   "top_trending": [
     {
-      "title": "2026硬核成绩单",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "军人家属证正式启用",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "辞旧迎新的最美画卷",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "羊年当然要做小羊美甲",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "新年贺词金句来了",
+      "title": "伊朗议长称将对敌人实施毁灭性打击",
       "platforms": [
         "toutiao"
       ],
       "category": "其他"
     },
     {
-      "title": "2027年的第一条祝福",
+      "title": "伊朗第一副总统发表声明",
       "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "2027新年贺词金句",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "天安门放飞10000羽和平鸽",
-      "platforms": [
-        "toutiao"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "写给你的新年信",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "我的法庭观察日记",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "交换新年旅行愿望清单",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "常念乡音无改 最是故乡月明",
-      "platforms": [
-        "douyin"
-      ],
-      "category": "其他"
-    },
-    {
-      "title": "新年启新程 开篇先清朗",
-      "platforms": [
-        "douyin",
         "toutiao",
         "baidu"
       ],
       "category": "其他"
     },
     {
-      "title": "2027年元旦祝福语",
+      "title": "各地新年仪式感“溢出屏幕”",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "曝特朗普新年前夜已决定袭击伊朗",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "王传福向经销商发放近10亿元红包",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "国足终于不是养老院了",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "美以此次袭击为何想一窝端伊朗高官",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "龙芯3B6600首次公开",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "挪威司机拒载中国游客撂话我说了算",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "美媒披露美以袭击伊朗内幕",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "南大碎尸案嫌疑人已招供？警方回应",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "美军对伊朗使用“炸弹之母”",
       "platforms": [
         "douyin"
       ],
       "category": "其他"
     },
     {
-      "title": "在冰雪世界迎接新的2027年",
+      "title": "伊朗称摧毁以色列国防部建筑",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "伊朗对美以发动第4波打击",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "大冬会火炬传递",
       "platforms": [
         "douyin"
       ],
@@ -139,70 +153,70 @@
     }
   ],
   "news": [
+    "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
     "本周看什么 | 最近值得一看的 9 部作品",
     "新玩意 258｜少数派的编辑们最近买了啥？",
     "告别 2026，用这些数据回顾这一年",
     "城市漫游指南：在神户、在山与海之间散步",
     "派早报：阿里巴巴推出 Qwen 系列新款模型等",
     "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
-    "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
-    "《明日公园·少数派播客》特辑已经上线，欢迎订阅"
+    "看什么·特别篇 | 为你的 2026 年度最佳颁个奖"
   ],
   "news_tip": null,
   "bilibili": [
     {
-      "title": "这样的文物根本不存在...",
-      "author": "人类观察所",
-      "play": 3433300
+      "title": "《千万别报恩》「开番了!可灵原创动画大赛」",
+      "author": "Flicker2045",
+      "play": 659246
     },
     {
-      "title": "“出生那年，我80岁”——《如果人生反着过》",
-      "author": "纽毕斯",
-      "play": 2605362
+      "title": "《真正の信息位》",
+      "author": "伤心欲茄222",
+      "play": 2242706
     },
     {
-      "title": "【水浒】打死过老虎的武松，一条手巾，学了一整个冬天",
-      "author": "在学ai的芯芯",
-      "play": 763930
+      "title": "🐔替宗主\"你干嘛\"的坤🐔【鬼畜星探】",
+      "author": "浪迹天涯的小光",
+      "play": 868164
     },
     {
-      "title": "第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
-      "author": "哔哩哔哩晚会",
-      "play": 1106117
+      "title": "【独家】《凡人修仙传之慕兰之战》第31集【总第207集】",
+      "author": "哔哩哔哩国创",
+      "play": 2910539
     },
     {
-      "title": "欲买桂花同载酒，终不似少年游",
-      "author": "三金啊GC",
-      "play": 445627
+      "title": "为什么今年很有年味呢，因为这些全都是我们00后的童年【AI全民制作人】",
+      "author": "QQ软糖丫",
+      "play": 2486009
     },
     {
-      "title": "《猫咪代码详解》",
-      "author": "龙馍馍",
-      "play": 4676918
+      "title": "【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】",
+      "author": "兰斯的画室LanceStudio",
+      "play": 883400
     },
     {
-      "title": "在高中元旦联欢会上跳宅舞是什么感觉？",
-      "author": "兔安团",
-      "play": 1539055
+      "title": "嫉妒是自卑的外化",
+      "author": "清源唯心",
+      "play": 294202
     },
     {
-      "title": "地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长",
-      "author": "瞎通不设计了",
-      "play": 2724327
+      "title": "《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】",
+      "author": "爱神北海",
+      "play": 882054
     }
   ],
   "zhihu_daily": [
     {
-      "title": "有网友发现 2027 年日历和 2021 年一模一样，为啥会出现这种情况？有多罕见？"
+      "title": "百草枯致死的原理是什么？"
     },
     {
-      "title": "人类是怎么确定从0℃到1℃的那一度，和从99℃到100℃的那一度是相等的？"
+      "title": "华裔杂技演员「顶碗大妈」牛蓉入选奈史密斯篮球名人堂候选，她有什么故事，为何她能得到提名？"
     },
     {
-      "title": "生物圈内，有灭绝的生态位吗？"
+      "title": "为什么葡萄酒在中国火不起来？"
     },
     {
-      "title": "有哪些看似微不足道的科学发现，却挽救了数千万人的生命？"
+      "title": "为什么都想着把四川盆地变成湖，而不是把塔里木盆地变成湖?"
     }
   ]
 }

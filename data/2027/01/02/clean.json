@@ -1,0 +1,222 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T16:47:45.409842+08:00",
+  "total_raw": 60,
+  "total_cleaned": 55,
+  "category_stats": {
+    "其他": 48,
+    "科技": 1,
+    "社会": 3,
+    "娱乐": 3
+  },
+  "hotspot": [
+    {
+      "title": "新年启新程 开篇先清朗",
+      "platforms": [
+        "douyin",
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "以色列认为穆杰塔巴已身亡",
+      "platforms": [
+        "douyin",
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "伊朗第一副总统发表声明",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "韦东奕7年一剑论文差点被AI抢发",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "科技"
+    }
+  ],
+  "top_trending": [
+    {
+      "title": "伊朗议长称将对敌人实施毁灭性打击",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "伊朗第一副总统发表声明",
+      "platforms": [
+        "toutiao",
+        "baidu"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "各地新年仪式感“溢出屏幕”",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "曝特朗普新年前夜已决定袭击伊朗",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "王传福向经销商发放近10亿元红包",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "国足终于不是养老院了",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "美以此次袭击为何想一窝端伊朗高官",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "龙芯3B6600首次公开",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "挪威司机拒载中国游客撂话我说了算",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "美媒披露美以袭击伊朗内幕",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "南大碎尸案嫌疑人已招供？警方回应",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "社会"
+    },
+    {
+      "title": "美军对伊朗使用“炸弹之母”",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "伊朗称摧毁以色列国防部建筑",
+      "platforms": [
+        "toutiao"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "伊朗对美以发动第4波打击",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    },
+    {
+      "title": "大冬会火炬传递",
+      "platforms": [
+        "douyin"
+      ],
+      "category": "其他"
+    }
+  ],
+  "news": [
+    "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+    "本周看什么 | 最近值得一看的 9 部作品",
+    "新玩意 258｜少数派的编辑们最近买了啥？",
+    "告别 2026，用这些数据回顾这一年",
+    "城市漫游指南：在神户、在山与海之间散步",
+    "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+    "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+    "看什么·特别篇 | 为你的 2026 年度最佳颁个奖"
+  ],
+  "news_tip": null,
+  "bilibili": [
+    {
+      "title": "《千万别报恩》「开番了!可灵原创动画大赛」",
+      "author": "Flicker2045",
+      "play": 659246
+    },
+    {
+      "title": "《真正の信息位》",
+      "author": "伤心欲茄222",
+      "play": 2242706
+    },
+    {
+      "title": "🐔替宗主\"你干嘛\"的坤🐔【鬼畜星探】",
+      "author": "浪迹天涯的小光",
+      "play": 868164
+    },
+    {
+      "title": "【独家】《凡人修仙传之慕兰之战》第31集【总第207集】",
+      "author": "哔哩哔哩国创",
+      "play": 2910539
+    },
+    {
+      "title": "为什么今年很有年味呢，因为这些全都是我们00后的童年【AI全民制作人】",
+      "author": "QQ软糖丫",
+      "play": 2486009
+    },
+    {
+      "title": "【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】",
+      "author": "兰斯的画室LanceStudio",
+      "play": 883400
+    },
+    {
+      "title": "嫉妒是自卑的外化",
+      "author": "清源唯心",
+      "play": 294202
+    },
+    {
+      "title": "《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】",
+      "author": "爱神北海",
+      "play": 882054
+    }
+  ],
+  "zhihu_daily": [
+    {
+      "title": "百草枯致死的原理是什么？"
+    },
+    {
+      "title": "华裔杂技演员「顶碗大妈」牛蓉入选奈史密斯篮球名人堂候选，她有什么故事，为何她能得到提名？"
+    },
+    {
+      "title": "为什么葡萄酒在中国火不起来？"
+    },
+    {
+      "title": "为什么都想着把四川盆地变成湖，而不是把塔里木盆地变成湖?"
+    }
+  ]
+}

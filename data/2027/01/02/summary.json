@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T16:47:35.879406+08:00",
+  "has_hotlist": true,
+  "has_news": true,
+  "has_weather": true,
+  "has_fuel": true,
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "has_zhihu_daily": true,
+  "has_bilibili": true
+}

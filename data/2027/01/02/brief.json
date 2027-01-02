@@ -1,0 +1,121 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T16:47:35.879406+08:00",
+  "weather": {
+    "source": "open-meteo",
+    "location": {
+      "name": "广州",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    "fetched_at": "2027-01-02T16:45",
+    "current": {
+      "temperature": 13.1,
+      "feels_like": 10.4,
+      "humidity": 55,
+      "condition": "阴",
+      "weather_code": 3,
+      "wind_speed": 8.7,
+      "wind_direction": 352
+    },
+    "today": {
+      "temp_min": 10.6,
+      "temp_max": 13.5,
+      "precipitation_probability": 10,
+      "uv_index": 1.95,
+      "sunrise": "2027-01-02T07:08",
+      "sunset": "2027-01-02T17:53"
+    }
+  },
+  "fuel": [
+    {
+      "name": "广东92#汽油",
+      "price": "7.82"
+    },
+    {
+      "name": "广东95#汽油",
+      "price": "8.47"
+    },
+    {
+      "name": "广东98#汽油",
+      "price": "10.47"
+    },
+    {
+      "name": "广东0#柴油",
+      "price": "7.46"
+    }
+  ],
+  "fuel_changed": false,
+  "fuel_change_detail": "",
+  "news": [
+    "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+    "本周看什么 | 最近值得一看的 9 部作品",
+    "新玩意 258｜少数派的编辑们最近买了啥？",
+    "告别 2026，用这些数据回顾这一年",
+    "城市漫游指南：在神户、在山与海之间散步",
+    "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+    "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+    "看什么·特别篇 | 为你的 2026 年度最佳颁个奖"
+  ],
+  "news_tip": null,
+  "hot_topics": [
+    {
+      "platform": "抖音",
+      "title": "美军对伊朗使用“炸弹之母”"
+    },
+    {
+      "platform": "抖音",
+      "title": "伊朗对美以发动第4波打击"
+    },
+    {
+      "platform": "抖音",
+      "title": "大冬会火炬传递"
+    },
+    {
+      "platform": "抖音",
+      "title": "独行侠战胜火箭"
+    },
+    {
+      "platform": "抖音",
+      "title": "一夜过去伊朗局势怎么样"
+    },
+    {
+      "platform": "头条",
+      "title": "伊朗议长称将对敌人实施毁灭性打击"
+    },
+    {
+      "platform": "头条",
+      "title": "伊朗第一副总统发表声明"
+    },
+    {
+      "platform": "头条",
+      "title": "各地新年仪式感“溢出屏幕”"
+    },
+    {
+      "platform": "头条",
+      "title": "曝特朗普新年前夜已决定袭击伊朗"
+    },
+    {
+      "platform": "头条",
+      "title": "王传福向经销商发放近10亿元红包"
+    },
+    {
+      "platform": "百度",
+      "title": "习近平同乌兹别克斯坦总统互致贺电"
+    }
+  ],
+  "today_in_history": [
+    {
+      "year": "1492",
+      "title": "西班牙军队攻下格拉纳达"
+    },
+    {
+      "year": "1822",
+      "title": "热力学的奠基人之一鲁道夫·克劳修斯出生"
+    },
+    {
+      "year": "1860",
+      "title": "奥本勒维耶宣布发现了“祝融星”"
+    }
+  ]
+}
