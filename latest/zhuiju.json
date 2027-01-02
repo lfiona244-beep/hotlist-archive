@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "total": 137,
   "available": 78,
   "available_rate": 56.9,
@@ -19,10 +19,10 @@
     "好片严选",
     "看看鸭",
     "搜TV啦",
-    "APP影院",
     "爱电影",
     "Auete影视",
-    "电影人生"
+    "电影人生",
+    "奈菲影视"
   ],
   "restricted": [
     {
@@ -35,6 +35,10 @@
     },
     {
       "name": "蛋蛋魔法",
+      "status": "受限 HTTP 403"
+    },
+    {
+      "name": "APP影院",
       "status": "受限 HTTP 403"
     },
     {
@@ -60,10 +64,6 @@
     {
       "name": "Kodi",
       "status": "受限 HTTP 403"
-    },
-    {
-      "name": "BtGoogle",
-      "status": "受限 HTTP 403"
     }
   ],
   "broken": [
@@ -76,11 +76,11 @@
       "status": "unreachable"
     },
     {
-      "name": "小马",
+      "name": "4k观影",
       "status": "unreachable"
     },
     {
-      "name": "饭搭子影视",
+      "name": "剧踪影院",
       "status": "unreachable"
     },
     {
